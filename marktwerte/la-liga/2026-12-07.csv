@@ -1,0 +1,531 @@
+Spieler-ID;Spieler;Verein;Vereinsname;Position;Marktwert
+6072;Lamine Yamal;FCB;FC Barcelona;4;55849264
+7708;Mbappé;RMA;Real Madrid;4;55274180
+4261;Raphinha;FCB;FC Barcelona;4;53646273
+4034;Pedri;FCB;FC Barcelona;3;53327950
+3753;Vinicius Jr.;RMA;Real Madrid;4;49675032
+2845;Bellingham;RMA;Real Madrid;3;48931186
+7267;Cubarsí;FCB;FC Barcelona;2;48865818
+8018;Rodri;FCB;FC Barcelona;3;45443239
+3738;Valverde;RMA;Real Madrid;3;40972018
+6310;Güler;RMA;Real Madrid;3;40258750
+6173;Grimaldo;ATM;Atlético Madrid;2;36443741
+6762;Fermín López;FCB;FC Barcelona;3;33518892
+7956;Gordon;FCB;FC Barcelona;4;33450356
+10055;Antony;BET;Real Betis;4;33055248
+10771;Diomande;RMA;Real Madrid;4;30730609
+7423;Martín;FCB;FC Barcelona;2;30288458
+9506;Álvarez;ATM;Atlético Madrid;4;29579386
+8016;Cucurella;RMA;Real Madrid;2;28275878
+10597;Huijsen;RMA;Real Madrid;2;28145632
+3861;Llorente;ATM;Atlético Madrid;3;27620651
+4628;Cancelo;FCB;FC Barcelona;2;27494639
+4135;Joan García;FCB;FC Barcelona;1;27161360
+4035;Eric García;FCB;FC Barcelona;2;26916639
+6744;Simeone;ATM;Atlético Madrid;3;26804476
+3983;Álex Baena;ATM;Atlético Madrid;3;26649265
+2776;Olmo;FCB;FC Barcelona;3;26417279
+2056;Konaté;RMA;Real Madrid;2;26411447
+7782;Hancko;ATM;Atlético Madrid;2;26094215
+7528;Fornals;BET;Real Betis;3;26023697
+3482;Adeyemi;FCB;FC Barcelona;4;25957359
+3717;Nico Williams;ATH;Athletic Club;4;25432847
+3752;Tchouaméni;RMA;Real Madrid;3;24841390
+3939;Oyarzabal;RSO;Real Sociedad;4;24291346
+3744;Courtois;RMA;Real Madrid;1;24031643
+3906;Kang-In;ATM;Atlético Madrid;3;21995417
+3586;Koundé;FCB;FC Barcelona;2;20998069
+9529;Natan;BET;Real Betis;2;20825099
+4643;Renato Veiga;VIL;Villarreal CF;2;19935330
+3843;Oblak;ATM;Atlético Madrid;1;19903210
+4443;Marcos Alonso;CEL;RC Celta;2;19498236
+3668;Budimir;OSA;CA Osasuna;4;19387502
+4045;Ez Abde;BET;Real Betis;4;19372098
+6272;Valles;BET;Real Betis;1;18084966
+4359;Isco;BET;Real Betis;3;18018806
+3721;Yuri Berchiche;ATH;Athletic Club;2;17603127
+3831;Pubill;ATM;Atlético Madrid;2;17483997
+4477;Barrios;ATM;Atlético Madrid;3;17024855
+7824;Bernardo Silva;RMA;Real Madrid;3;16993646
+4638;Gueye;VIL;Villarreal CF;3;16915898
+3716;Unai Simón;ATH;Athletic Club;1;16830994
+8017;Laporte;ATH;Athletic Club;2;16514770
+3685;Fran García;BET;Real Betis;2;16442400
+4120;Soler;RSO;Real Sociedad;3;16241875
+6243;Moleiro;VIL;Villarreal CF;3;15889412
+14485;Jonathan David;ATM;Atlético Madrid;4;15841191
+9424;Pépé;VIL;Villarreal CF;4;15479008
+2910;Marc Roca;BET;Real Betis;3;15104176
+23;Rüdiger;RMA;Real Madrid;2;15102383
+3776;Lejeune;RAY;Rayo Vallecano;2;14644252
+14815;Vicente;RAC;Real Racing Club;4;14610803
+3727;Iñaki Williams;ATH;Athletic Club;4;14603984
+7695;Sucic;RSO;Real Sociedad;3;14599093
+1904;Bartra;BET;Real Betis;2;14500986
+4279;Kike Salas;SEV;Sevilla FC;2;14456048
+8003;Mikautadze;VIL;Villarreal CF;4;14316164
+7940;Alexander-Arnold;RMA;Real Madrid;2;14114424
+7456;Agoumé;SEV;Sevilla FC;3;14079821
+3840;Soriano;DEP;RC Deportivo;3;14014102
+14233;Romero;ATM;Atlético Madrid;2;13507697
+17351;Gabriel Jesus;FCB;FC Barcelona;4;13305613
+4360;Edu Expósito;ESP;RCD Espanyol;3;13237619
+3710;Unai López;RAY;Rayo Vallecano;3;13196155
+12041;Xavi Espart;FCB;FC Barcelona;2;13134579
+4306;De la Fuente;LEV;Levante UD;2;13043884
+705;Aubameyang;DEP;RC Deportivo;4;12930793
+3729;Berenguer;ATH;Athletic Club;3;12673192
+16615;Zabiri;RAC;Real Racing Club;4;12604657
+3620;David Soria;GET;Getafe CF;1;12491725
+10027;Roberto Fernández;ESP;RCD Espanyol;4;12425165
+4058;de Jong;FCB;FC Barcelona;3;12222236
+11518;Suazo;SEV;Sevilla FC;2;12039846
+7160;Martín;RSO;Real Sociedad;2;12010442
+3712;Agirrezabala;RAC;Real Racing Club;1;11771715
+9381;Bernal;FCB;FC Barcelona;3;11661606
+4139;Cabrera;ESP;RCD Espanyol;2;11621900
+3834;Brugué;LEV;Levante UD;4;11491121
+3599;Iglesias;SEV;Sevilla FC;2;11446248
+3839;Camello;RAY;Rayo Vallecano;4;11341079
+4438;Bellerín;BET;Real Betis;2;11041150
+7713;Fofana;SEV;Sevilla FC;3;11028994
+17327;Félix Correia;SEV;Sevilla FC;3;11023042
+3951;Álex Remiro ;RSO;Real Sociedad;1;11021049
+3863;Koke;ATM;Atlético Madrid;3;10987824
+4009;Chust;ELC;Elche CF;2;10872254
+2205;Sergio Gómez;RSO;Real Sociedad;2;10744608
+4386;El Hilali;ESP;RCD Espanyol;2;10659092
+3796;Sivera;ALA;Deportivo Alavés;1;10657989
+4071;Canales;RAC;Real Racing Club;3;10590081
+3762;Camavinga;RMA;Real Madrid;3;10490071
+7265;Ratiu;RAY;Rayo Vallecano;2;10466923
+12388;Pérez;ALA;Deportivo Alavés;2;10446725
+2189;Lookman;ATM;Atlético Madrid;4;10440629
+12391;Freeman;VIL;Villarreal CF;2;10399449
+3788;Tenaglia;ALA;Deportivo Alavés;2;10323766
+3880;Boyé;ALA;Deportivo Alavés;4;10234173
+746;Vlachodimos;SEV;Sevilla FC;1;10210486
+4057;Gavi;FCB;FC Barcelona;3;10180250
+11213;Radu;CEL;RC Celta;1;10145197
+3926;Valera;ELC;Elche CF;3;10135922
+1896;Gulácsi;VIL;Villarreal CF;1;10103029
+17345;Revivo;ELC;Elche CF;2;10076209
+7726;Dumfries;RMA;Real Madrid;2;9938071
+3690;Dimitrievski;VAL;Valencia CF;1;9910804
+4102;Guedes;RSO;Real Sociedad;4;9813993
+4370;Paredes;ATH;Athletic Club;2;9622673
+13435;Koski;ALA;Deportivo Alavés;2;9593116
+3810;Pepelu;VAL;Valencia CF;3;9528235
+3933;Ryan;LEV;Levante UD;1;9423109
+3850;Giménez;DEP;RC Deportivo;2;9299736
+4384;Fortuño;ESP;RCD Espanyol;1;9180956
+14824;Salinas;RAC;Real Racing Club;2;8940566
+7876;Hjulmand;ATM;Atlético Madrid;3;8777285
+3140;Moriba;CEL;RC Celta;3;8691274
+12344;Satriano;GET;Getafe CF;4;8471026
+8239;Ramón;RAC;Real Racing Club;2;8412382
+10128;Cucho;BET;Real Betis;4;8395919
+7295;Carreras;RMA;Real Madrid;2;8349183
+3974;Fer Niño;ELC;Elche CF;4;8303067
+3728;Sancet;ATH;Athletic Club;3;8100331
+3701;Catena;OSA;CA Osasuna;2;8002145
+1732;Christensen;FCB;FC Barcelona;2;7863397
+3931;Navarro;ATH;Athletic Club;3;7679491
+4094;Tárrega;VAL;Valencia CF;2;7597251
+10109;Buchanan;VIL;Villarreal CF;3;7475651
+3677;Ibáñez;ALA;Deportivo Alavés;3;7445342
+7361;Rincón;ATH;Athletic Club;2;7425198
+7365;Javi Rodríguez;CEL;RC Celta;2;7405321
+3929;Olasagasti;LEV;Levante UD;3;7402637
+8225;Belocian;RAC;Real Racing Club;2;7381404
+7329;Niño;MAL;Málaga CF;4;7350714
+4146;Pedrosa;RAY;Rayo Vallecano;2;7231206
+11137;Dituro;ELC;Elche CF;1;7217712
+9971;Castrín;SEV;Sevilla FC;2;7024669
+3750;Militão;RMA;Real Madrid;2;7004702
+4109;Javi Guerra;VAL;Valencia CF;3;6458321
+7429;Johnny Cardoso;ATM;Atlético Madrid;3;6384405
+17366;Audero;RAY;Rayo Vallecano;1;6349498
+3742;Blanco;ALA;Deportivo Alavés;3;6294141
+3930;Le Normand;ATM;Atlético Madrid;2;6106292
+4070;Guido Rodríguez;VAL;Valencia CF;3;6040601
+4537;Romero;VIL;Villarreal CF;2;6007440
+3901;Román;DEP;RC Deportivo;1;5954014
+3681;Ciss;RAY;Rayo Vallecano;3;5889244
+14668;Quagliata;DEP;RC Deportivo;2;5842617
+9575;Costa;VIL;Villarreal CF;2;5809727
+4195;Terrats;GET;Getafe CF;3;5712074
+14722;Loureiro;DEP;RC Deportivo;2;5627200
+4052;Balde;FCB;FC Barcelona;2;5588941
+7587;Yoel Lago;CEL;RC Celta;2;5553811
+14734;Yeremay;DEP;RC Deportivo;4;5537204
+3864;Riquelme;BET;Real Betis;3;5495041
+3828;De Frutos;RAY;Rayo Vallecano;4;5427707
+8169;Boyomo;OSA;CA Osasuna;2;5403722
+11115;Espí;RMA;Real Madrid;4;5355646
+15235;Hartman;ESP;RCD Espanyol;2;5332597
+3982;Moi Gómez;OSA;CA Osasuna;3;5277771
+3886;Mojica;GET;Getafe CF;2;5261903
+4211;Iván Martín;RAC;Real Racing Club;3;5132005
+13839;Sarr;RSO;Real Sociedad;2;5113103
+3610;Enes Ünal;GET;Getafe CF;4;4946715
+3723;Vivian;ATH;Athletic Club;2;4917616
+15646;Fariñas;FCB;FC Barcelona;3;4885707
+4098;Gayà;VAL;Valencia CF;2;4852757
+3735;Yeray;ATH;Athletic Club;2;4838588
+11655;Valentín Gómez;BET;Real Betis;2;4801567
+11240;Jonny Otto;ALA;Deportivo Alavés;2;4796377
+14170;Cáceres;CEL;RC Celta;2;4778461
+14785;Herrero;MAL;Málaga CF;1;4733980
+14791;Larrubia;MAL;Málaga CF;3;4732717
+13622;Morcillo;ELC;Elche CF;3;4714435
+17125;Parrott;BET;Real Betis;4;4665674
+6248;Cardona;VIL;Villarreal CF;2;4663021
+2235;Maffeo;VAL;Valencia CF;2;4653654
+8315;Rosier;OSA;CA Osasuna;2;4653378
+9648;Óskarsson;RSO;Real Sociedad;4;4645357
+17227;Prati;RAC;Real Racing Club;3;4644638
+3981;Foyth;VIL;Villarreal CF;2;4582540
+17339;Sadick;RAY;Rayo Vallecano;2;4569987
+3756;Rodrygo;RMA;Real Madrid;4;4559696
+3641;Zaragoza;ESP;RCD Espanyol;3;4521450
+4642;Ayoze Pérez;VIL;Villarreal CF;4;4518471
+6313;Mouriño;VIL;Villarreal CF;2;4480909
+12315;Fernández;LEV;Levante UD;3;4476013
+593;Carvajal;GET;Getafe CF;2;4403994
+14677;Nsongo;DEP;RC Deportivo;4;4388129
+4578;Villar;ELC;Elche CF;3;4334724
+3670;Rubén García;OSA;CA Osasuna;3;4300997
+9511;Canales;ATH;Athletic Club;3;4265828
+3973;Gerard Moreno;VIL;Villarreal CF;4;4235025
+2049;Mangala;GET;Getafe CF;3;4228937
+3672;Sergio Herrera;OSA;CA Osasuna;1;4159008
+8181;Hernández;ESP;RCD Espanyol;3;4151335
+13453;Sangaré;ELC;Elche CF;2;4097409
+17330;Stassin;SEV;Sevilla FC;4;3989207
+3576;Romero;LEV;Levante UD;4;3960574
+4032;Casadó;DEP;RC Deportivo;3;3952169
+6103;Fort;RSO;Real Sociedad;2;3887442
+4291;Copete;VAL;Valencia CF;2;3865475
+15259;Amatucci;DEP;RC Deportivo;3;3861541
+18236;Santiago ;ESP;RCD Espanyol;3;3859332
+3679;Moncayola;OSA;CA Osasuna;3;3825638
+3700;Santi Comesaña;VIL;Villarreal CF;3;3682787
+3739;Kubo;RSO;Real Sociedad;3;3675376
+6226;Brahim;RMA;Real Madrid;4;3646177
+4480;Dotor;MAL;Málaga CF;3;3642613
+3949;Turrientes;RSO;Real Sociedad;3;3639487
+11898;Nacho Pérez;LEV;Levante UD;2;3621946
+11545;Gorrotxategi;RSO;Real Sociedad;3;3529142
+14767;Recio;MAL;Málaga CF;2;3485355
+7364;Aramburu;RSO;Real Sociedad;2;3461807
+12383;Cepeda;ELC;Elche CF;3;3302369
+9614;Martínez;ALA;Deportivo Alavés;4;3260884
+4275;Luismi Cruz;DEP;RC Deportivo;4;3224703
+6681;Isaac Romero;SEV;Sevilla FC;4;3204299
+4142;Lozano;ESP;RCD Espanyol;3;3181367
+8353;Llorente;BET;Real Betis;2;3103898
+15358;García;GET;Getafe CF;2;3095250
+9866;Román;CEL;RC Celta;3;3088173
+8379;Endrick;RMA;Real Madrid;4;3067486
+12351;Romero;GET;Getafe CF;2;3027664
+3868;Lemar;ELC;Elche CF;3;3024688
+3574;Gudelj;GET;Getafe CF;3;2972968
+4338;Aimar Oroz;OSA;CA Osasuna;3;2946864
+16414;Pedro Felipe;RAC;Real Racing Club;2;2944036
+14755;Murillo;MAL;Málaga CF;2;2933318
+3924;Zubeldia;RSO;Real Sociedad;2;2912341
+2664;Vargas;SEV;Sevilla FC;4;2903929
+17161;Ndukwe;LEV;Levante UD;2;2882501
+10524;Hinojo;ESP;RCD Espanyol;2;2838016
+3984;Mandi;LEV;Levante UD;2;2828701
+7164;Requena;LEV;Levante UD;3;2822923
+9425;Pedro Díaz;RAY;Rayo Vallecano;3;2736622
+14764;Lorenzo;MAL;Málaga CF;3;2717594
+9509;Gerenabarrena;ATH;Athletic Club;3;2692743
+3960;Carreira;CEL;RC Celta;2;2689615
+14740;Rafita Garrido;MAL;Málaga CF;2;2675710
+3763;Mariano;ALA;Deportivo Alavés;4;2587027
+3945;Diego Rico;OSA;CA Osasuna;2;2575792
+12304;Luque ;RAC;Real Racing Club;3;2561181
+8215;Bretones;OSA;CA Osasuna;2;2550364
+3693;Álvaro García;RAY;Rayo Vallecano;4;2548268
+4493;Hugo Álvarez;CEL;RC Celta;4;2531022
+14719;Villares;DEP;RC Deportivo;3;2423074
+3978;Danjuma;VAL;Valencia CF;4;2394169
+3872;Pere Milla;ESP;RCD Espanyol;4;2388063
+4198;Arnau Martínez;VAL;Valencia CF;2;2310464
+6228;Salinas;MAL;Málaga CF;2;2300354
+3969;Swedberg;CEL;RC Celta;3;2275257
+8394;García;RAC;Real Racing Club;4;2274803
+11650;Dolan;ESP;RCD Espanyol;4;2273225
+3956;Javi Galán;CEL;RC Celta;2;2199265
+4337;Herrando;OSA;CA Osasuna;2;2190288
+3746;Mendy;RMA;Real Madrid;2;2168561
+3686;Isi Palazón;RAY;Rayo Vallecano;3;2128277
+3779;Rioja;VAL;Valencia CF;3;2072930
+3905;Ruiz de Galarreta;ATH;Athletic Club;3;2068396
+6285;Rebbach;ALA;Deportivo Alavés;3;2054148
+4249;Sadiq;VAL;Valencia CF;4;2054127
+2905;Sørloth;ATM;Atlético Madrid;4;2018576
+3954;Denis Suárez;ALA;Deportivo Alavés;3;1905592
+3608;Djené;GET;Getafe CF;2;1894968
+12233;Macià;VIL;Villarreal CF;3;1841154
+14743;Enríquez;MAL;Málaga CF;3;1814417
+3730;Unai Núñez;ESP;RCD Espanyol;2;1802912
+4350;Etta Eyong;LEV;Levante UD;4;1801113
+15217;Bernal;BET;Real Betis;3;1709683
+3867;Manu Sánchez;LEV;Levante UD;2;1708292
+7261;Dani Martinez;ATM;Atlético Madrid;2;1673955
+9978;Enríquez;ALA;Deportivo Alavés;2;1663884
+11902;Sierra;SEV;Sevilla FC;3;1630175
+3836;Pablo Martínez;MAL;Málaga CF;3;1623826
+14797;Galilea;MAL;Málaga CF;2;1571388
+11144;Álvaro Nuñez;CEL;RC Celta;2;1562317
+11139;Febas;CEL;RC Celta;3;1543825
+4410;André Almeida;RAC;Real Racing Club;3;1527095
+11879;Redondo;ELC;Elche CF;3;1513713
+14776;Puga;MAL;Málaga CF;2;1473144
+3967;Iago Aspas;CEL;RC Celta;4;1466609
+4401;Lo Celso;BET;Real Betis;3;1456062
+8170;Moro;OSA;CA Osasuna;4;1450857
+11935;Oluwaseyi;VIL;Villarreal CF;4;1428727
+3650;Aitor Fernández;OSA;CA Osasuna;1;1399906
+3617;Aleñá;ALA;Deportivo Alavés;3;1391008
+16579;Ure;SEV;Sevilla FC;4;1370466
+3765;Ceballos;BET;Real Betis;3;1353586
+3922;Barrenetxea;RSO;Real Sociedad;3;1254586
+6760;Altimira;DEP;RC Deportivo;3;1236831
+16921;Santos ;LEV;Levante UD;2;1228232
+13858;Hamza Abdelkarim;FCB;FC Barcelona;4;1206280
+11565;Firpo;BET;Real Betis;2;1192619
+3792;Guridi;SEV;Sevilla FC;3;1174442
+11715;Neto;ELC;Elche CF;3;1174119
+3233;Riedel;ESP;RCD Espanyol;2;1166469
+7406;Jauregizar;ATH;Athletic Club;3;1157873
+9861;Valou;GET;Getafe CF;2;1157763
+7545;Arguibide;OSA;CA Osasuna;2;1142759
+4463;Durán;CEL;RC Celta;4;1132807
+11176;Jutglà;CEL;RC Celta;4;1125905
+3814;Kochorashvili;SEV;Sevilla FC;3;1114710
+17236;Adama Traoré;DEP;RC Deportivo;4;1110750
+16489;Valentini;ALA;Deportivo Alavés;2;1083307
+15028;de Haas;VAL;Valencia CF;2;1002769
+7440;Aznou;MAL;Málaga CF;2;1002689
+4650;Iker Muñoz;OSA;CA Osasuna;3;998373
+12153;Burcio;CEL;RC Celta;3;989158
+9883;Ortiz;BET;Real Betis;2;986597
+11750;Deossa;BET;Real Betis;3;971881
+3653;Kike Barja ;OSA;CA Osasuna;4;950698
+4326;Kiko Femenía;GET;Getafe CF;2;940860
+12350;Boselli;GET;Getafe CF;2;927202
+4084;Iglesias;CEL;RC Celta;4;890634
+14752;Chupete;MAL;Málaga CF;4;878723
+8081;Drkusic;ESP;RCD Espanyol;2;866959
+14728;Noubi;DEP;RC Deportivo;2;854185
+15007;Sangante;SEV;Sevilla FC;2;838319
+17348;Cajuste;MAL;Málaga CF;3;833805
+11181;Tape;LEV;Levante UD;2;825257
+8188;Bauza;ESP;RCD Espanyol;3;814289
+7237;Diallo Diallo;ALA;Deportivo Alavés;3;812407
+14665;Barcia;DEP;RC Deportivo;2;806769
+4134;Jofre Carreras;ESP;RCD Espanyol;3;782090
+8356;Peque Fernández;SEV;Sevilla FC;3;780488
+4041;Akhomach;VIL;Villarreal CF;3;771523
+7689;Livakovic;FCB;FC Barcelona;1;770976
+12352;Ochieng;RSO;Real Sociedad;4;769804
+15232;Sato;VAL;Valencia CF;3;753965
+13680;Guillén;SEV;Sevilla FC;3;753737
+8304;Pelayo Fernández;RAY;Rayo Vallecano;2;733933
+3584;Dmitrovic;ESP;RCD Espanyol;1;723222
+11163;Faye;CEL;RC Celta;2;723177
+6223;Prados;ATH;Athletic Club;3;713291
+3565;Ejuke;SEV;Sevilla FC;3;699844
+9553;Navarro;VIL;Villarreal CF;2;696324
+16375;Bisiwu;FCB;FC Barcelona;3;690835
+8185;Serred;ESP;RCD Espanyol;1;690761
+4510;Fernández;ESP;RCD Espanyol;4;687610
+4182;Víctor Gárcia;LEV;Levante UD;3;673461
+9560;Luiz Júnior;VIL;Villarreal CF;1;671950
+12226;Mañas;ALA;Deportivo Alavés;4;671045
+2322;Aarón Martín;RAC;Real Racing Club;2;662552
+3882;Josan;ELC;Elche CF;3;654576
+11952;Diangana;ELC;Elche CF;3;651937
+16408;Bouare ;RAY;Rayo Vallecano;3;647990
+13496;Mayol;VAL;Valencia CF;3;646470
+11869;Vertrouwd;RAY;Rayo Vallecano;2;630271
+4128;Calero;MAL;Málaga CF;2;629557
+3943;Aihen Muñoz;RSO;Real Sociedad;2;615495
+7399;Otorbi;VAL;Valencia CF;3;613571
+14758;Merino;MAL;Málaga CF;3;608182
+4096;González;CEL;RC Celta;3;586864
+14845;Mantilla;RAC;Real Racing Club;2;582196
+17354;Elliott;VAL;Valencia CF;3;576291
+13456;Fidalgo;BET;Real Betis;3;575981
+3699;Nteka;RAY;Rayo Vallecano;4;558150
+9852;Gómez;VIL;Villarreal CF;1;555566
+11970;Cardoso;SEV;Sevilla FC;2;552504
+7899;Szczesny;FCB;FC Barcelona;1;551521
+3775;Ximo Navarro;DEP;RC Deportivo;2;547122
+4079;Ruibal;BET;Real Betis;3;535168
+15244;Moscardo;ESP;RCD Espanyol;3;531867
+14803;Rodríguez;MAL;Málaga CF;3;522128
+11871;Pitarch;RMA;Real Madrid;3;518139
+6283;Benavídez;ALA;Deportivo Alavés;2;503195
+3566;Marcāo;SEV;Sevilla FC;2;500000
+4273;Carmona;SEV;Sevilla FC;2;500000
+4540;Manu Bueno;SEV;Sevilla FC;3;500000
+6096;González;SEV;Sevilla FC;1;500000
+6232;Alfon;SEV;Sevilla FC;4;500000
+7398;Romero;SEV;Sevilla FC;1;500000
+12303;Julio Díaz;SEV;Sevilla FC;3;500000
+1922;Mayoral;GET;Getafe CF;4;500000
+3795;Abqar;GET;Getafe CF;2;500000
+4083;Juanmi;GET;Getafe CF;4;500000
+4574;Martín;GET;Getafe CF;3;500000
+8237;Uche;GET;Getafe CF;4;500000
+8362;Letácek;GET;Getafe CF;1;500000
+11249;Davinchi;GET;Getafe CF;2;500000
+16390;Sazonov;GET;Getafe CF;2;500000
+16957;Serrano;GET;Getafe CF;3;500000
+17333;Azón;GET;Getafe CF;4;500000
+2280;Torró;OSA;CA Osasuna;3;500000
+6238;Raúl García;OSA;CA Osasuna;4;500000
+7554;Osambela;OSA;CA Osasuna;2;500000
+8196;Dubasin;OSA;CA Osasuna;3;500000
+11904;Echegoyen;OSA;CA Osasuna;3;500000
+12255;Unai Santos;OSA;CA Osasuna;2;500000
+16588;Yeboah;OSA;CA Osasuna;2;500000
+17336;Del Castillo;OSA;CA Osasuna;3;500000
+3695;Óscar Valentín;RAY;Rayo Vallecano;3;500000
+3702;Balliu;RAY;Rayo Vallecano;2;500000
+3821;Cárdenas;RAY;Rayo Vallecano;1;500000
+4089;Luiz Felipe ;RAY;Rayo Vallecano;2;500000
+4157;Raúl de Tomás;RAY;Rayo Vallecano;4;500000
+4263;Fran Pérez;RAY;Rayo Vallecano;3;500000
+7432;Batalla;RAY;Rayo Vallecano;1;500000
+7552;Belaid;RAY;Rayo Vallecano;4;500000
+7991;Kumbulla;RAY;Rayo Vallecano;2;500000
+7996;Tsitaishvili;RAY;Rayo Vallecano;3;500000
+8204;Alemão;RAY;Rayo Vallecano;4;500000
+3663;Areso;ATH;Athletic Club;2;500000
+3713;Guruzeta;ATH;Athletic Club;4;500000
+4289;Serrano;ATH;Athletic Club;4;500000
+4373;Padilla;ATH;Athletic Club;1;500000
+8238;Djaló;ATH;Athletic Club;4;500000
+10104;Sannadi;ATH;Athletic Club;4;500000
+10910;Rego;ATH;Athletic Club;3;500000
+11744;Johaneko;ATH;Athletic Club;2;500000
+3740;Lunin;RMA;Real Madrid;1;500000
+9400;Asencio;RMA;Real Madrid;2;500000
+12239;Cestero;RMA;Real Madrid;3;500000
+16324;Ciria;RMA;Real Madrid;3;500000
+2868;Novoa;ALA;Deportivo Alavés;3;500000
+3787;Rodríguez;ALA;Deportivo Alavés;1;500000
+3944;Guevara;ALA;Deportivo Alavés;3;500000
+4383;Miguel Rodríguez;ALA;Deportivo Alavés;3;500000
+9943;Rodriguez;ALA;Deportivo Alavés;3;500000
+10062;Swiderski;ALA;Deportivo Alavés;1;500000
+12225;Oláiz;ALA;Deportivo Alavés;2;500000
+156;Toljan;LEV;Levante UD;2;500000
+3808;Campos;LEV;Levante UD;1;500000
+3819;Primo;LEV;Levante UD;1;500000
+4652;Sotelo;LEV;Levante UD;3;500000
+7657;Ratkov;LEV;Levante UD;4;500000
+11113;Rey;LEV;Levante UD;3;500000
+11116;Cabello;LEV;Levante UD;2;500000
+11895;Cortés;LEV;Levante UD;4;500000
+15025;Bardeli;LEV;Levante UD;3;500000
+16372;Musuayi;LEV;Levante UD;4;500000
+4496;Mendoza;ATM;Atlético Madrid;3;500000
+8266;Ortiz;ATM;Atlético Madrid;4;500000
+9599;Musso;ATM;Atlético Madrid;1;500000
+11121;Esquivel;ATM;Atlético Madrid;1;500000
+12027;Castillo;ATM;Atlético Madrid;3;500000
+12552;Vargas;ATM;Atlético Madrid;3;500000
+16558;Domínguez;ATM;Atlético Madrid;2;500000
+3871;Tete Morente;ELC;Elche CF;3;500000
+3875;Bigas;ELC;Elche CF;2;500000
+3881;Ponce;ELC;Elche CF;4;500000
+4133;Rubén Sánchez;ELC;Elche CF;2;500000
+4449;Iturbe;ELC;Elche CF;1;500000
+11125;Diaby;ELC;Elche CF;2;500000
+11126;Houary;ELC;Elche CF;4;500000
+11127;Santiago;ELC;Elche CF;3;500000
+11140;Boayar;ELC;Elche CF;4;500000
+11146;Aguado;ELC;Elche CF;3;500000
+11211;Barzic;ELC;Elche CF;2;500000
+12334;Osorio;ELC;Elche CF;4;500000
+16492;Buonanotte;ELC;Elche CF;3;500000
+17342;Lomónaco;ELC;Elche CF;2;500000
+2775;Odriozola;RSO;Real Sociedad;2;500000
+3932;Pacheco;RSO;Real Sociedad;2;500000
+3938;Marrero;RSO;Real Sociedad;1;500000
+4341;Herrera;RSO;Real Sociedad;3;500000
+4466;Marín;RSO;Real Sociedad;3;500000
+7250;Fraga;RSO;Real Sociedad;1;500000
+7253;Zakharyan;RSO;Real Sociedad;3;500000
+9944;Beitia;RSO;Real Sociedad;2;500000
+3958;Villar;CEL;RC Celta;1;500000
+7220;Starfelt;CEL;RC Celta;2;500000
+7588;Rueda;CEL;RC Celta;3;500000
+7843;Bayindir;CEL;RC Celta;1;500000
+9524;Vidal;CEL;RC Celta;1;500000
+10019;El-Abdellaoui;CEL;RC Celta;4;500000
+12156;Antañón;CEL;RC Celta;3;500000
+17224;Driouech;CEL;RC Celta;3;500000
+9949;Diatta;VIL;Villarreal CF;3;500000
+13125;Saliba;VIL;Villarreal CF;3;500000
+15550;El Jmili;VIL;Villarreal CF;3;500000
+11652;Bardghji;FCB;FC Barcelona;4;500000
+3600;Conde;BET;Real Betis;1;500000
+8317;Losada;BET;Real Betis;3;500000
+4097;Diego López;VAL;Valencia CF;3;500000
+4103;Hugo Duro;VAL;Valencia CF;4;500000
+4114;Rivero;VAL;Valencia CF;1;500000
+4116;Jesús Vázquez;VAL;Valencia CF;2;500000
+4124;Diakhaby;VAL;Valencia CF;2;500000
+4127;Foulquier;VAL;Valencia CF;2;500000
+7255;Canós;VAL;Valencia CF;3;500000
+7678;Ugrinic;VAL;Valencia CF;3;500000
+8163;Raba;VAL;Valencia CF;4;500000
+8405;Córdoba;VAL;Valencia CF;2;500000
+11893;Blázquez;VAL;Valencia CF;4;500000
+15241;Dieng;VAL;Valencia CF;3;500000
+17209;van Oevelen;VAL;Valencia CF;1;500000
+3657;Kike García;ESP;RCD Espanyol;4;500000
+3934;González de Zárate;ESP;RCD Espanyol;3;500000
+3940;Gorosabel;ESP;RCD Espanyol;2;500000
+4158;Puado;ESP;RCD Espanyol;3;500000
+4532;Calatrava ;ESP;RCD Espanyol;3;500000
+2779;Angeliño;DEP;RC Deportivo;2;500000
+4426;Álvaro Fernández;DEP;RC Deportivo;1;500000
+7574;Asp Jensen;DEP;RC Deportivo;3;500000
+14671;Comas;DEP;RC Deportivo;2;500000
+14686;Mella;DEP;RC Deportivo;3;500000
+14689;Parreño;DEP;RC Deportivo;1;500000
+14710;Rodríguez;DEP;RC Deportivo;3;500000
+14713;Eddahchouri;DEP;RC Deportivo;4;500000
+14716;Carrillo ;DEP;RC Deportivo;3;500000
+15229;Ede;DEP;RC Deportivo;2;500000
+3937;Lobete;MAL;Málaga CF;4;500000
+4464;Cruz;MAL;Málaga CF;3;500000
+9556;Berrocal;MAL;Málaga CF;2;500000
+14746;Muñoz;MAL;Málaga CF;4;500000
+14749;López;MAL;Málaga CF;1;500000
+14761;Ochoa;MAL;Málaga CF;3;500000
+14770;Céspedes;MAL;Málaga CF;1;500000
+14782;Jauregi;MAL;Málaga CF;4;500000
+14794;Abaida;MAL;Málaga CF;3;500000
+14806;Pastor;MAL;Málaga CF;2;500000
+3688;Andrés Martín;RAC;Real Racing Club;4;500000
+3733;Villalibre;RAC;Real Racing Club;4;500000
+4262;González;RAC;Real Racing Club;2;500000
+9784;Guliashvili;RAC;Real Racing Club;4;500000
+14821;Eriksson;RAC;Real Racing Club;1;500000
+14827;Arana Gómez;RAC;Real Racing Club;4;500000
+14854;Sainz-Maza;RAC;Real Racing Club;3;500000
+14857;Gueye;RAC;Real Racing Club;3;500000
+14860;Vallecillo;RAC;Real Racing Club;3;500000
+14863;Manu Hernando;RAC;Real Racing Club;2;500000
+14869;Gómez;RAC;Real Racing Club;1;500000
