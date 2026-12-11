@@ -244,12 +244,17 @@ def csv_schreiben(saison_ordner, arten, vereine, kader):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--pruefen", action="store_true")
+    ap.add_argument("--wettbewerb", type=int, default=1, help="1 Bundesliga, 2 2. Bundesliga, 3 La Liga, 4 Frauen-Bundesliga")
     ap.add_argument("--neu", action="append", default=[], help="Spieltag oder Bereich, z. B. 7 oder 1-7")
     ap.add_argument("--nur", action="append", default=[], help="nur diese Spieltage holen, z. B. 8-9")
     ap.add_argument("--wartezeit", type=float, default=30)
     ap.add_argument("--kader", action="store_true", help="nur Kader inkl. Marktwerte aktualisieren")
     ap.add_argument("--csv", action="store_true", help="nur die CSV-Dateien aus den gespeicherten Spieltagen neu schreiben")
     a = ap.parse_args()
+    global WETTBEWERB, ORDNER
+    WETTBEWERB = a.wettbewerb
+    if WETTBEWERB != 1:   # eigene Ablage je Wettbewerb, Bundesliga bleibt wie bisher in aktionen/
+        ORDNER = os.path.join("aktionen", "wb%d" % WETTBEWERB)
 
     api = Api("kbl")
     now = datetime.now(timezone.utc)

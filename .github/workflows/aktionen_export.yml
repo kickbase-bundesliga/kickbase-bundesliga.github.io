@@ -9,6 +9,9 @@ on:
       spieltage:
         description: "Spieltage, z. B. 8-9"
         required: true
+      wettbewerb:
+        description: "1 Bundesliga, 2 2. Bundesliga, 4 Frauen-Bundesliga"
+        default: "1"
 
 permissions:
   contents: read
@@ -30,13 +33,14 @@ jobs:
           KBL_EMAIL: ${{ secrets.KBL_EMAIL }}
           KBL_PASSWORT: ${{ secrets.KBL_PASSWORT }}
           SPIELTAGE: ${{ inputs.spieltage }}
+          WETTBEWERB: ${{ inputs.wettbewerb }}
           PYTHONIOENCODING: utf-8
           PYTHONUNBUFFERED: "1"
-        run: python scripts/aktionen_sammeln.py --nur "$SPIELTAGE"
+        run: python scripts/aktionen_sammeln.py --wettbewerb "${WETTBEWERB:-1}" --nur "$SPIELTAGE"
       # Ausgabe gepackt im Log (Artefakt-Downloads sind aus Claudes Umgebung gesperrt);
       # Claude loescht den Lauf samt Log nach dem Abholen.
       - name: Daten ausgeben
         run: |
           echo "===DATEN-ANFANG==="
-          tar czf - aktionen/*/spieltag_*.json aktionen/*/kader.json | base64 -w 76
+          tar czf - $(find aktionen -name "spieltag_*.json" -o -name "kader.json") | base64 -w 76
           echo "===DATEN-ENDE==="
