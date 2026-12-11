@@ -42,5 +42,5 @@ jobs:
       - name: Daten ausgeben
         run: |
           echo "===DATEN-ANFANG==="
-          tar czf - $(find aktionen -name "spieltag_*.json" -o -name "kader.json") | base64 -w 76
+          tar czf - $(find aktionen -name "spieltag_*.json" -o -name "kader.json" -o -name "spielplan.json") | base64 -w 76
           echo "===DATEN-ENDE==="

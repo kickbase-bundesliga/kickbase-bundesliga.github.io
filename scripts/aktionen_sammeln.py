@@ -264,6 +264,8 @@ def main():
     erstes = min(zeit(m["dt"]) for m in spiele.values() if zeit(m["dt"]))
     saison = "%d-%02d" % (erstes.year, (erstes.year + 1) % 100)
     saison_ordner = os.path.join(ORDNER, saison)
+    os.makedirs(saison_ordner, exist_ok=True)
+    schreibe(os.path.join(saison_ordner, "spielplan.json"), spiele)   # kompletter Spielplan (auch kommende Spiele)
     ab = fertig_ab(spiele, timedelta(hours=a.wartezeit))
     vereine = {}
     for m in spiele.values():
