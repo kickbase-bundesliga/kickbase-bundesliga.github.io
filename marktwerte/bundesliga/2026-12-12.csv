@@ -1,0 +1,476 @@
+Spieler-ID;Spieler;Verein;Vereinsname;Position;Marktwert
+8329;Olise;FCB;Bayern;3;66472108
+1685;Kimmich;FCB;Bayern;3;53594241
+7226;Kane;FCB;Bayern;4;46482747
+11675;Díaz;FCB;Bayern;4;44309652
+4199;García;B04;Leverkusen;3;41698459
+6080;Pavlović;FCB;Bayern;3;39932503
+1704;Anton;BVB;Dortmund;2;36972436
+6061;Maza;B04;Leverkusen;3;35612140
+9507;Nusa;RBL;Leipzig;3;35482519
+2746;Schick;B04;Leverkusen;4;35357153
+1920;Guirassy;BVB;Dortmund;4;35200249
+1991;Upamecano;FCB;Bayern;2;34575430
+2383;Schlotterbeck;BVB;Dortmund;2;33246822
+1664;Mittelstädt;VFB;Stuttgart;2;33246593
+3069;Nmecha;BVB;Dortmund;3;33077567
+2522;Raum;RBL;Leipzig;2;33045515
+1246;Orban;RBL;Leipzig;2;32262434
+173;Tah;FCB;Bayern;2;31327041
+49;Ginter;SCF;Freiburg;2;30705413
+7158;Undav;VFB;Stuttgart;4;30292024
+2687;Nkunku;RBL;Leipzig;4;30264358
+3759;Gutiérrez;B04;Leverkusen;2;29799965
+2255;Burkardt;SGE;Frankfurt;4;29621950
+3304;Matanović;SCF;Freiburg;4;29005115
+1639;Amiri;M05;Mainz;3;28464133
+608;Füllkrug;SVW;Bremen;4;27165027
+7676;Rieder;FCA;Augsburg;3;26298739
+2783;Tapsoba;B04;Leverkusen;2;26172193
+15211;Gadou;BVB;Dortmund;2;25985138
+4596;Gruda;RBL;Leipzig;3;25808270
+10004;Ebnoutalib;SGE;Frankfurt;4;25566498
+2714;Beier;BVB;Dortmund;4;25458417
+1645;Eggestein;SCF;Freiburg;3;25284732
+2030;Tietz;M05;Mainz;4;25167129
+3543;Brown;FCB;Bayern;2;24685422
+3120;Bischof;FCB;Bayern;3;24480501
+2694;Stiller;VFB;Stuttgart;3;23839875
+7745;Coufal;TSG;Hoffenheim;2;23510443
+6081;Uzun;SGE;Frankfurt;3;23152061
+7963;Quansah;B04;Leverkusen;2;23139390
+2084;Lienhart;SCF;Freiburg;2;23105574
+8274;El Mala;KOE;Köln;3;23010508
+2172;Führich;VFB;Stuttgart;3;22518700
+10789;Karl;FCB;Bayern;3;22076508
+8227;Vandevoordt;RBL;Leipzig;1;21988215
+10115;Svensson;BVB;Dortmund;2;21945717
+11006;Suzuki;SCF;Freiburg;3;21745821
+11099;Bellingham;BVB;Dortmund;3;21615159
+11886;Rômulo;RBL;Leipzig;4;21447922
+7215;Makengo;SCF;Freiburg;2;20835788
+7224;Castello Jr.;RBL;Leipzig;2;20509229
+2144;Koch;SGE;Frankfurt;2;20497781
+1873;Kobel;BVB;Dortmund;1;20368567
+7721;Grüll;SVW;Bremen;3;20210863
+2366;Davies;FCB;Bayern;2;20054814
+15199;Moreira;B04;Leverkusen;4;20023266
+4335;Scherhant;SCF;Freiburg;3;19946694
+493;Gregoritsch;FCA;Augsburg;4;19930547
+2294;Pieper;SVW;Bremen;2;19693798
+1996;Friedl;SVW;Bremen;2;19690628
+2141;Baku;RBL;Leipzig;2;19686830
+7737;Veerman;BVB;Dortmund;3;19675604
+14249;El Aynaoui;RBL;Leipzig;3;19346799
+2300;Stanišić;FCB;Bayern;2;19060001
+2661;Diaby;B04;Leverkusen;4;18907415
+11955;El Khannouss;VFB;Stuttgart;3;18852394
+3209;Engelhardt;SCF;Freiburg;3;18771289
+3470;Caci;M05;Mainz;2;18746712
+2854;Demirović;VFB;Stuttgart;4;18470573
+17285;Brassier;SGE;Frankfurt;2;18363509
+11956;Fernández;B04;Leverkusen;3;17846180
+8307;Sano;M05;Mainz;3;17753814
+3190;Chabot;VFB;Stuttgart;2;17352394
+2977;Noll;SCP;Paderborn;1;17284827
+3158;Asllani;TSG;Hoffenheim;4;16651569
+2275;Baumgartner;RBL;Leipzig;3;16496165
+3281;Reis;SVW;Bremen;3;16301879
+3183;Kade;FCA;Augsburg;4;16301485
+10113;Gomis;RBL;Leipzig;4;16274804
+7277;Chaïbi;SGE;Frankfurt;3;16232017
+32;Karius;S04;Schalke;1;16231669
+2038;Laimer;FCB;Bayern;2;16176226
+3019;Atubolu;SGE;Frankfurt;1;16142653
+8292;Castañeda;SCP;Paderborn;3;16121072
+1671;Prömel;VFB;Stuttgart;3;16050628
+9513;Hein;SVW;Bremen;1;15683640
+11161;Machida;TSG;Hoffenheim;2;15556287
+3284;Rohr;ELV;Elversberg;2;15441589
+17288;Regeer;SVW;Bremen;3;15389622
+16378;Karetsas;BVB;Dortmund;3;15017785
+2125;Beste;SCF;Freiburg;3;15008411
+10049;Behrens;FCA;Augsburg;2;14839792
+2928;Petkov;ELV;Elversberg;3;14802229
+6209;Treu;SCF;Freiburg;2;14746020
+6668;Minjae;FCB;Bayern;2;14724515
+11008;Banzuzi;RBL;Leipzig;3;14436456
+2195;Dahmen;FCA;Augsburg;1;14414963
+2804;Musiala;FCB;Bayern;3;14406615
+2247;Sosa;KOE;Köln;2;14340779
+2988;Leweling;VFB;Stuttgart;3;14329464
+7717;Prass;TSG;Hoffenheim;3;14301657
+3350;Keidel;ELV;Elversberg;2;14291134
+8247;Hendriks;VFB;Stuttgart;2;14287387
+9698;Fábio Silva;BVB;Dortmund;4;13768667
+2395;Ryerson;BVB;Dortmund;2;13741626
+11255;Katic;S04;Schalke;2;13571174
+9605;Grønbæk;HSV;Hamburg;3;13507178
+6085;Seimen;VFB;Stuttgart;1;13433040
+2646;Becker;M05;Mainz;4;13141788
+2373;Kabak;TSG;Hoffenheim;2;12924704
+12321;Simpson-Pusey;KOE;Köln;2;12842015
+11959;Daghim;TSG;Hoffenheim;4;12746080
+11162;Avdullahu;TSG;Hoffenheim;3;12558810
+1863;Heuer Fernandes;HSV;Hamburg;1;12287620
+8166;Chuki;SVW;Bremen;3;12241007
+16369;Onyedika;SGE;Frankfurt;3;12196662
+11748;Mohya;BMG;M'gladbach;3;12096340
+524;Baumann;TSG;Hoffenheim;1;11959053
+2279;Rönnow;FCU;Union Berlin;1;11597310
+13448;Aouchiche;S04;Schalke;3;11577242
+7320;Scheller;SCP;Paderborn;2;11542901
+6292;Hansen;SCP;Paderborn;2;11500416
+2939;Dinkçi;SVW;Bremen;3;11276691
+9754;Bah;FCA;Augsburg;2;11271651
+7282;Deman;SVW;Bremen;2;11251504
+3204;Conté;TSG;Hoffenheim;4;11108829
+1590;Zentner;M05;Mainz;1;11089534
+2897;Reitz;RBL;Leipzig;3;11075398
+10122;Gruber;M05;Mainz;2;11001380
+11967;Vieira;HSV;Hamburg;3;10990090
+1961;Gnabry;FCB;Bayern;3;10952416
+3218;Backhaus;SCF;Freiburg;1;10918815
+6148;Pinckert;ELV;Elversberg;2;10760384
+2725;Bornauw;HSV;Hamburg;2;10687191
+11631;Burger;TSG;Hoffenheim;3;10670799
+6174;Arthur;SVW;Bremen;2;10622141
+7283;Brackelmann;FCA;Augsburg;2;10559474
+6168;Fellhauer;FCA;Augsburg;3;10532692
+14241;Medina;B04;Leverkusen;2;10502900
+2941;Scally;BMG;M'gladbach;2;10459084
+72;Flekken;B04;Leverkusen;1;10312947
+1809;Wolf;FCA;Augsburg;3;10147086
+577;Batz;BMG;M'gladbach;1;10143678
+1580;Schwäbe;KOE;Köln;1;10081711
+17282;Moore;KOE;Köln;3;10056800
+3279;Vušković;HSV;Hamburg;2;10018352
+11010;Diks;BMG;M'gladbach;2;10005344
+2199;Vagnoman;VFB;Stuttgart;2;9793194
+2863;Knauff;SGE;Frankfurt;3;9759920
+2015;Obermair;SCP;Paderborn;3;9654853
+3072;Urbig;FCB;Bayern;1;9611300
+9684;Claude-Maurice;FCA;Augsburg;3;9540663
+2846;Tillman;B04;Leverkusen;3;9461725
+4606;Kuruçay;S04;Schalke;2;9457148
+7723;Querfeld;FCU;Union Berlin;2;9368063
+7278;Poreba;ELV;Elversberg;3;9359568
+9642;Matsima;FCA;Augsburg;2;9357337
+2887;Dōan;SGE;Frankfurt;3;9322668
+6160;Kristof;ELV;Elversberg;1;9139368
+2201;Maina;KOE;Köln;4;8936489
+2006;Posch;M05;Mainz;2;8869581
+7349;Jeltsch;VFB;Stuttgart;2;8671457
+7325;Baum;SGE;Frankfurt;2;8590213
+7269;Tella;B04;Leverkusen;3;8501655
+6319;Honorat;BMG;M'gladbach;3;8402466
+1689;Henrichs;RBL;Leipzig;2;8158581
+6197;Curda;SCP;Paderborn;2;7873899
+2261;Neuhaus;BMG;M'gladbach;3;7790660
+11512;Capaldo;HSV;Hamburg;2;7762859
+2803;Lemperle;TSG;Hoffenheim;4;7558933
+2764;Keitel;FCA;Augsburg;3;7382326
+3336;Marino;SCP;Paderborn;4;7359722
+2552;Bülter;KOE;Köln;4;7358117
+7498;Boey;FCB;Bayern;2;7218267
+14425;Møller Wolfe;HSV;Hamburg;2;7213524
+7463;Onyeka;ELV;Elversberg;3;7206969
+3026;Günther;ELV;Elversberg;2;7126956
+10112;Jaquez;VFB;Stuttgart;2;7089490
+1553;Haberer;FCU;Union Berlin;3;6893048
+670;Karaman;S04;Schalke;4;6818970
+2736;Bensebaini;BVB;Dortmund;2;6772747
+18550;Codjo-Evora;FCB;Bayern;4;6741710
+3176;Ibrahimović;FCA;Augsburg;3;6705659
+2358;Krauß;KOE;Köln;3;6637932
+3471;Hložek;TSG;Hoffenheim;4;6588671
+14300;Okon-Engstler;KOE;Köln;3;6504953
+8252;Krattenmacher;ELV;Elversberg;3;6418964
+11513;Kofane;B04;Leverkusen;4;6411983
+7616;ter Horst;SCP;Paderborn;2;6330142
+15283;Adeline;HSV;Hamburg;3;6322937
+9995;Mokwa;ELV;Elversberg;4;6289643
+3089;Ito;FCB;Bayern;2;6223074
+11186;Maluze;SGE;Frankfurt;2;6144521
+849;Kleindienst;BMG;M'gladbach;4;6131674
+14256;El Ouahdi;HSV;Hamburg;2;6122680
+1540;Da Costa;M05;Mainz;2;6104899
+4563;Badé;B04;Leverkusen;2;6004569
+10114;Chukwuemeka;BVB;Dortmund;3;5929606
+11570;Sebulonsen;KOE;Köln;2;5870401
+15376;Estève;RBL;Leipzig;2;5752751
+14251;Saibari;FCB;Bayern;4;5743473
+13888;Doué;B04;Leverkusen;2;5726221
+11665;Potulski;M05;Mainz;2;5464299
+10120;Røssing-Lelesiit;HSV;Hamburg;4;5398472
+2498;Baack;SCP;Paderborn;3;5354166
+11752;Omari;HSV;Hamburg;2;5324382
+15472;Daka;HSV;Hamburg;4;5224321
+14917;Van den Bosch;FCU;Union Berlin;2;5189379
+118;Grifo;SCF;Freiburg;3;5114509
+2967;El-Faouzi;S04;Schalke;3;5089133
+15502;Binder;FCB;Bayern;3;4950418
+15193;Rots;TSG;Hoffenheim;2;4920117
+3277;Muheim;HSV;Hamburg;2;4833991
+2560;Sander;BMG;M'gladbach;3;4830238
+8277;Becker;S04;Schalke;2;4803057
+4296;Pejčinović;VFB;Stuttgart;4;4796124
+17309;Nwaneri;BVB;Dortmund;3;4763240
+2232;Mwene;M05;Mainz;2;4740882
+2476;Lee;M05;Mainz;3;4730253
+9683;Ilic;FCU;Union Berlin;4;4723282
+3029;Ljubičić;S04;Schalke;3;4659904
+6199;Machino;BMG;M'gladbach;4;4658788
+3453;Köhn;FCU;Union Berlin;2;4639250
+3187;Schäfer;FCU;Union Berlin;3;4626507
+12263;Schnitzer;FCA;Augsburg;3;4609077
+6183;Futkeu;ELV;Elversberg;4;4567269
+43;Weiser;SVW;Bremen;2;4546604
+2862;Castrop;BMG;M'gladbach;3;4531940
+3063;Chiarodia;BMG;M'gladbach;2;4529108
+7417;Aséko;SGE;Frankfurt;3;4525653
+2749;Tigges;SCP;Paderborn;4;4506189
+10134;Schmetgens;SVW;Bremen;2;4504226
+3124;Wimmer;TSG;Hoffenheim;3;4444547
+3228;Njinmah;SVW;Bremen;4;4442942
+7242;Gosens;S04;Schalke;2;4403474
+1954;Bernardo;TSG;Hoffenheim;2;4365269
+3081;Vidović;SCP;Paderborn;3;4350456
+2214;Karazor;VFB;Stuttgart;3;4348207
+7684;Aebischer;FCU;Union Berlin;3;4321685
+3318;Königsdörffer;M05;Mainz;4;4286674
+1815;Kramarić;TSG;Hoffenheim;3;4273766
+2120;Nartey;VFB;Stuttgart;3;4228076
+10024;Schmied;KOE;Köln;2;4105687
+2855;Ache;KOE;Köln;4;4091289
+8355;Banks;FCA;Augsburg;2;4007717
+1883;Nicolas;BMG;M'gladbach;1;3958745
+3102;Rothe;FCU;Union Berlin;2;3950914
+8001;Lochoshvili;KOE;Köln;2;3921530
+2702;Martel;M05;Mainz;3;3778708
+11556;Massengo;FCA;Augsburg;3;3752068
+15202;Uno;BMG;M'gladbach;3;3749519
+12284;Kosugi;SGE;Frankfurt;2;3705617
+2895;Nebel;M05;Mainz;3;3671936
+9776;Maksimović;RBL;Leipzig;3;3616012
+1856;Sabitzer;BVB;Dortmund;3;3544328
+1223;Friedrich;FCU;Union Berlin;2;3418501
+2864;Collins;SGE;Frankfurt;2;3388904
+12314;Ndiaye;FCB;Bayern;3;3377459
+7441;Campbell;ELV;Elversberg;3;3353838
+10916;Ayhan;S04;Schalke;2;3323428
+383;Ulreich;FCB;Bayern;1;3272838
+12297;Tanaka;S04;Schalke;3;3263474
+78;Hofmann;B04;Leverkusen;3;3185356
+663;Andrich;B04;Leverkusen;2;3184753
+8367;Sambi Lokonga;HSV;Hamburg;3;3155802
+1811;Gouweleeuw;FCA;Augsburg;2;3127136
+513;Götze;SGE;Frankfurt;3;3113291
+1955;Burke;FCU;Union Berlin;4;2950409
+8273;El Mala;KOE;Köln;4;2939822
+3193;Tiago Tomás;VFB;Stuttgart;4;2922559
+859;Gyamerah;ELV;Elversberg;2;2844800
+3041;Widmer;M05;Mainz;2;2752103
+14048;Goto;SCF;Freiburg;4;2716556
+2074;Hack;BMG;M'gladbach;3;2645642
+13433;Lemke;HSV;Hamburg;2;2565474
+4406;Dina Ebimbe;S04;Schalke;3;2540564
+13442;Bolin;BMG;M'gladbach;3;2537967
+6172;Adamu;S04;Schalke;4;2531719
+11007;Irié;SCF;Freiburg;3;2510698
+17306;Imeri;FCU;Union Berlin;3;2481223
+7219;Jóhannesson;KOE;Köln;3;2467942
+1978;Torunarigha;HSV;Hamburg;2;2451502
+12294;Amaimouni;SGE;Frankfurt;3;2380796
+17203;Moffi;HSV;Hamburg;4;2354938
+8301;Sirch;ELV;Elversberg;2;2343105
+6111;Hollerbach;M05;Mainz;4;2325447
+9283;Zeitler;SCP;Paderborn;4;2302140
+1964;Götze;SCP;Paderborn;2;2262932
+2449;Hwang;S04;Schalke;4;2255040
+7514;Le Joncour;ELV;Elversberg;2;2224581
+8222;Sylla;S04;Schalke;4;2208235
+7167;Lynen;SVW;Bremen;3;2190352
+3027;Pieringer;SCP;Paderborn;4;2189604
+7239;Finkgräfe;RBL;Leipzig;2;2168134
+11680;Eichhorn;B04;Leverkusen;3;2161759
+8235;Gantenbein;S04;Schalke;2;2158564
+2065;Uduokhai;FCU;Union Berlin;2;2116365
+2176;Höler;SCF;Freiburg;4;2100256
+2762;Becker;S04;Schalke;2;2083699
+12367;Spalt;VFB;Stuttgart;3;2072787
+9615;Al Dakhil;VFB;Stuttgart;2;2051182
+11170;Müller;SCP;Paderborn;3;2039677
+3481;Stage;SVW;Bremen;3;2026024
+9440;Mane;BVB;Dortmund;2;1975572
+51;Khedira;FCU;Union Berlin;3;1906752
+11101;Albert;BVB;Dortmund;4;1891420
+14908;Abraha;TSG;Hoffenheim;2;1885440
+1012;Džeko;S04;Schalke;4;1871017
+13806;Seol;FCA;Augsburg;2;1837556
+7781;Sauer;VFB;Stuttgart;3;1799733
+15313;Erevbenagie;SVW;Bremen;4;1736580
+9224;Zimmerschied;ELV;Elversberg;3;1688120
+11756;Culbreath;B04;Leverkusen;3;1594163
+12341;Ribeiro;FCA;Augsburg;4;1576700
+237;Neuer;FCB;Bayern;1;1510172
+8061;Bakayoko;RBL;Leipzig;4;1427610
+11949;Nandja;HSV;Hamburg;2;1413829
+2765;Thielmann;KOE;Köln;3;1377519
+3559;Ulrich;SCP;Paderborn;3;1374044
+13479;Ogundu;FCA;Augsburg;4;1315948
+7543;Moerstedt;TSG;Hoffenheim;4;1296494
+7216;Rosenfelder;SCF;Freiburg;2;1233899
+4654;Kömür;FCA;Augsburg;3;1223016
+3129;Itakura;BMG;M'gladbach;2;1208999
+6300;Ouédraogo;RBL;Leipzig;3;1194411
+417;Zieler;KOE;Köln;1;1187694
+2068;Zagadou;VFB;Stuttgart;2;1158690
+12763;Latte Lath;FCU;Union Berlin;4;1101932
+3754;Vázquez;B04;Leverkusen;2;1092688
+4446;Kemlein;FCU;Union Berlin;3;1029533
+8351;Højlund;SGE;Frankfurt;3;872248
+16948;Konstantelias;BVB;Dortmund;3;835944
+1728;Nyland;RBL;Leipzig;1;830802
+15529;Ilicevic;SGE;Frankfurt;3;780708
+2148;Meyer;BVB;Dortmund;1;702559
+6176;Seiwald;RBL;Leipzig;3;695182
+2822;Silas;M05;Mainz;4;649411
+620;Schwolow;M05;Mainz;1;637299
+15391;Riedl;BVB;Dortmund;2;626619
+4333;Ullrich;BMG;M'gladbach;2;603301
+1257;Kübler;SCF;Freiburg;2;589079
+7750;Hranác;TSG;Hoffenheim;2;565488
+4292;Herold;BMG;M'gladbach;2;563601
+54;Can;BVB;Dortmund;2;500000
+75;Drewes;BVB;Dortmund;1;500000
+11100;Inácio;BVB;Dortmund;3;500000
+13472;Reggiani;BVB;Dortmund;2;500000
+14662;Lerma;BVB;Dortmund;3;500000
+14899;Prates;BVB;Dortmund;2;500000
+357;Grahl;SGE;Frankfurt;1;500000
+461;Chandler;SGE;Frankfurt;2;500000
+7275;Santos;SGE;Frankfurt;1;500000
+12285;Arrhov;SGE;Frankfurt;3;500000
+14920;Pimpong;SGE;Frankfurt;4;500000
+15589;Otávio;SGE;Frankfurt;2;500000
+89;Günter;SCF;Freiburg;2;500000
+1767;Huth;SCF;Freiburg;1;500000
+1858;Jung;SCF;Freiburg;2;500000
+1910;Müller;SCF;Freiburg;1;500000
+2722;Osterhage;SCF;Freiburg;3;500000
+8363;Yilmaz;SCF;Freiburg;2;500000
+8364;Ogbus;SCF;Freiburg;2;500000
+15196;Yamamoto;SCF;Freiburg;3;500000
+1865;Poulsen;HSV;Hamburg;4;500000
+1889;Jatta;HSV;Hamburg;3;500000
+6201;Remberg;HSV;Hamburg;3;500000
+7350;Stange;HSV;Hamburg;4;500000
+7394;Amoako;HSV;Hamburg;3;500000
+12368;Tangvik;HSV;Hamburg;1;500000
+15478;Nadir;HSV;Hamburg;3;500000
+4;Blaswich;B04;Leverkusen;1;500000
+4318;Oermann;B04;Leverkusen;2;500000
+6745;Boniface;B04;Leverkusen;4;500000
+8374;Terrier;B04;Leverkusen;4;500000
+11957;Ben Seghir;B04;Leverkusen;3;500000
+755;Müller;S04;Schalke;1;500000
+1691;Porath;S04;Schalke;3;500000
+2876;Schallenberg;S04;Schalke;3;500000
+3022;Lasme;S04;Schalke;4;500000
+3307;Bachmann;S04;Schalke;3;500000
+7156;Wöber;S04;Schalke;2;500000
+12158;Vozar;S04;Schalke;3;500000
+13431;Siebeking;S04;Schalke;1;500000
+2237;Bredlow;VFB;Stuttgart;1;500000
+2445;Funk;VFB;Stuttgart;1;500000
+4589;Diehl;VFB;Stuttgart;4;500000
+7257;Stergiou;VFB;Stuttgart;2;500000
+11043;Assignon;VFB;Stuttgart;2;500000
+157;Stark;SVW;Bremen;2;500000
+2842;Agu;SVW;Bremen;2;500000
+3139;Itten;SVW;Bremen;4;500000
+3166;Topp;SVW;Bremen;4;500000
+3450;Kolke;SVW;Bremen;1;500000
+9600;Schlager;SVW;Bremen;1;500000
+10131;Stalmach;SVW;Bremen;3;500000
+11262;Musah;SVW;Bremen;4;500000
+13449;Ndiaye;SVW;Bremen;2;500000
+14923;Quetant;SVW;Bremen;4;500000
+14926;Soylu;SVW;Bremen;3;500000
+15256;Wójcik;SVW;Bremen;2;500000
+7336;Suso;FCA;Augsburg;3;500000
+7696;Labrović;FCA;Augsburg;1;500000
+9965;Sakar;FCA;Augsburg;3;500000
+13671;Wisbereit;FCA;Augsburg;1;500000
+2852;Philipp;TSG;Hoffenheim;1;500000
+7673;Hajdari;TSG;Hoffenheim;2;500000
+8289;Petersson;TSG;Hoffenheim;1;500000
+9598;Gendrey;TSG;Hoffenheim;2;500000
+11591;Lenz;TSG;Hoffenheim;3;500000
+15262;De Cat;TSG;Hoffenheim;3;500000
+619;Stöger;BMG;M'gladbach;3;500000
+2126;Kühn;BMG;M'gladbach;3;500000
+2850;Olschowsky;BMG;M'gladbach;1;500000
+3516;Leopold;BMG;M'gladbach;3;500000
+7774;Konoplia;BMG;M'gladbach;2;500000
+9540;Lidberg;BMG;M'gladbach;4;500000
+12243;Fleck;BMG;M'gladbach;3;500000
+15181;Leszczynski;BMG;M'gladbach;2;500000
+15613;Hashioka;BMG;M'gladbach;2;500000
+16564;Nguefack;BMG;M'gladbach;3;500000
+16567;Danfa;BMG;M'gladbach;4;500000
+60;Kohr;M05;Mainz;2;500000
+550;Bell;M05;Mainz;2;500000
+2399;Maloney;M05;Mainz;3;500000
+11261;Kawasaki;M05;Mainz;3;500000
+11666;Kinzig;M05;Mainz;1;500000
+13438;Ruoppi;M05;Mainz;3;500000
+17179;Nakuzola;M05;Mainz;2;500000
+737;Waldschmidt;KOE;Köln;3;500000
+2069;Hübers;KOE;Köln;2;500000
+2536;Köbbing;KOE;Köln;1;500000
+2718;Skhiri;KOE;Köln;3;500000
+11875;van den Berg;KOE;Köln;2;500000
+11958;Castro-Montes;KOE;Köln;3;500000
+14140;Mensah;KOE;Köln;2;500000
+15373;Heskey;KOE;Köln;3;500000
+16945;Dallinga;KOE;Köln;4;500000
+168;Michel;SCP;Paderborn;4;500000
+2301;Batista Meier;SCP;Paderborn;3;500000
+2471;Schubert;SCP;Paderborn;1;500000
+3491;Klaas;SCP;Paderborn;3;500000
+3492;Hoffmeier;SCP;Paderborn;2;500000
+6217;Philippe;SCP;Paderborn;4;500000
+6751;Pruhs;SCP;Paderborn;1;500000
+8872;Sticker;SCP;Paderborn;2;500000
+8984;Awortwie-Grant;SCP;Paderborn;2;500000
+10048;Duric;SCP;Paderborn;3;500000
+12262;Millgramm;SCP;Paderborn;4;500000
+14911;Lippmann;SCP;Paderborn;2;500000
+14914;Gayret;SCP;Paderborn;3;500000
+2302;Jeong;FCU;Union Berlin;3;500000
+2400;Trimmel;FCU;Union Berlin;2;500000
+2491;Skarke;FCU;Union Berlin;3;500000
+2717;Skov;FCU;Union Berlin;3;500000
+3364;Klaus;FCU;Union Berlin;1;500000
+3419;Raab;FCU;Union Berlin;1;500000
+4352;Nsoki;FCU;Union Berlin;2;500000
+4598;Juranović;FCU;Union Berlin;2;500000
+8381;Burcu;FCU;Union Berlin;3;500000
+10106;Ljubičić;FCU;Union Berlin;4;500000
+13629;Güther;FCU;Union Berlin;3;500000
+15301;Gray;FCU;Union Berlin;4;500000
+1225;Zingerle;RBL;Leipzig;1;500000
+1333;Klostermann;RBL;Leipzig;2;500000
+6104;Guiu;RBL;Leipzig;4;500000
+14896;Koné;RBL;Leipzig;2;500000
+1745;Condé;ELV;Elversberg;3;500000
+2495;Boss;ELV;Elversberg;1;500000
+3232;Pfeiffer;ELV;Elversberg;4;500000
+6149;Lehmann;ELV;Elversberg;1;500000
+6158;Schnellbacher;ELV;Elversberg;4;500000
+8296;Schmahl;ELV;Elversberg;3;500000
+9384;Darvich;ELV;Elversberg;3;500000
+11253;Mickelson;ELV;Elversberg;2;500000
+12317;Adam;ELV;Elversberg;4;500000
