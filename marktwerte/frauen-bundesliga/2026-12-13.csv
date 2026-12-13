@@ -1,0 +1,365 @@
+Spieler-ID;Spieler;Verein;Vereinsname;Position;Marktwert
+6420;Bühl;FCB;Bayern;3;60742386
+6437;Harder;FCB;Bayern;4;53980510
+10082;Tanikawa;FCB;Bayern;3;50663725
+6419;Gwinn;FCB;Bayern;2;47126272
+10023;Peddemors;WOB;Wolfsburg;3;46005489
+6477;Memeti;SGE;Frankfurt;3;44397828
+6573;Minge;WOB;Wolfsburg;3;43585243
+6440;Viggósdóttir;FCB;Bayern;2;42329726
+6374;Lührßen;SGE;Frankfurt;2;42284289
+6661;Küver;WOB;Wolfsburg;2;42132288
+6417;Dallmann;FCB;Bayern;3;41591421
+8336;Mühlhaus;SGE;Frankfurt;4;41143028
+8325;Kramer;B04;Leverkusen;4;37368030
+6575;Zicai;WOB;Wolfsburg;3;35332839
+11727;Ilestedt;SGE;Frankfurt;2;34962287
+12331;Amani;FCB;Bayern;3;33264934
+6616;Mahmutovic;FCB;Bayern;1;32422402
+6439;Kett;FCB;Bayern;2;32009131
+7203;Bender;B04;Leverkusen;3;31410801
+6468;Linder;WOB;Wolfsburg;2;31373883
+6580;Steuerwald;FCU;Union Berlin;2;30284722
+11089;Stoldt;HSV;Hamburg;2;30132962
+6362;Ulbrich;SVW;Bremen;2;29949015
+15073;Vanzeir;SVW;Bremen;3;29588557
+6552;Huth;WOB;Wolfsburg;3;29502290
+6571;Borggräfe;B04;Leverkusen;1;29350185
+12291;Imade;FCB;Bayern;4;28742221
+6434;Rall;VFB;Stuttgart;2;28550035
+6454;Ostermeier;B04;Leverkusen;2;28343626
+7287;Janssens;FCU;Union Berlin;2;28339838
+8318;El Sherif;SVW;Bremen;1;27923919
+6564;Blomqvist;SGE;Frankfurt;4;27544714
+12377;Linberg;HSV;Hamburg;3;27284830
+7201;Boboy;RBL;Leipzig;4;26951630
+6416;Simon;B04;Leverkusen;2;26868520
+11217;Ballisager;FCB;Bayern;2;26862577
+6413;Damnjanovic;FCB;Bayern;4;26847872
+7248;Alara;FCB;Bayern;3;26714940
+7494;Steiner;HOF;Hoffenheim;4;26420866
+11551;Bjelde;WOB;Wolfsburg;3;26363507
+6559;Oberdorf;FCB;Bayern;3;25997956
+11535;Østenstad;SGE;Frankfurt;2;25804387
+15055;Tuin;RBL;Leipzig;2;25538211
+13489;Reimann;SCF;Freiburg;1;25423619
+6648;Bremer;KOE;Köln;4;25284470
+6539;Degen;KOE;Köln;2;25261324
+6523;Vogt;KOE;Köln;3;25114297
+7206;Bartz;HSV;Hamburg;3;25069782
+6352;Weiss;SVW;Bremen;2;24815893
+15088;Mattner;FCB;Bayern;4;24721478
+6467;Naschenweng;FCB;Bayern;2;24259249
+6556;Hegering;KOE;Köln;2;24241637
+6625;Johannes;WOB;Wolfsburg;1;23896780
+6488;Diehm;HOF;Hoffenheim;2;23730219
+15253;Proost;FCB;Bayern;3;23697483
+15079;Memminger;SCF;Freiburg;2;23420379
+6474;Dick;HOF;Hoffenheim;1;23334952
+6438;Eriksson;FCB;Bayern;2;23180651
+6455;Zdebel;B04;Leverkusen;3;22997796
+7207;Merino Gonzales;B04;Leverkusen;2;22726454
+6595;Fölmli;HOF;Hoffenheim;4;22366077
+6553;Lattwein;WOB;Wolfsburg;3;22365465
+11553;Bussy;WOB;Wolfsburg;4;22266370
+15208;Bennison;SGE;Frankfurt;3;21738852
+6443;Turányi;B04;Leverkusen;2;21715846
+12318;Kamber;FCU;Union Berlin;3;21698804
+6481;Billa;VFB;Stuttgart;4;21683240
+6500;Jaron;SVW;Bremen;4;21369310
+6732;Herzog;RBL;Leipzig;1;21058770
+8323;Ojukwu;SCF;Freiburg;3;20942689
+7208;Doorn;HOF;Hoffenheim;2;20753256
+15118;Giuliani;VFB;Stuttgart;1;20719169
+6358;Sternad;B04;Leverkusen;3;20533124
+15151;van de Velde;HOF;Hoffenheim;2;20479038
+6426;Zadrazil;FCB;Bayern;3;20163547
+15268;Tomasiak;B04;Leverkusen;4;20116751
+6360;Hausicke;FCU;Union Berlin;3;20035363
+6530;Achcinska;VFB;Stuttgart;3;19783047
+6371;Hahn;HOF;Hoffenheim;3;19453017
+12342;Tysiak;FCU;Union Berlin;2;19202627
+6651;Feiersinger;KOE;Köln;3;19107703
+6629;Prasnikar;WOB;Wolfsburg;4;19053701
+6450;Wirtz;SVW;Bremen;3;18885399
+6719;Müller;B04;Leverkusen;3;18791679
+11561;Grimm;HOF;Hoffenheim;3;18783221
+11548;Böhi;FCU;Union Berlin;1;18731568
+14902;Fløe Nielsen;WOB;Wolfsburg;4;18678476
+15190;Shimada;SVW;Bremen;4;18531234
+8306;Altenburg;SGE;Frankfurt;1;18482158
+7433;Campbell;FCU;Union Berlin;4;18319277
+6497;Andrade;KOE;Köln;4;17867765
+9080;Pápai;NUR;Nürnberg;4;17851970
+6721;Hipp;SVW;Bremen;3;17843557
+13463;Gutmann;SVW;Bremen;2;17779371
+15049;Pusztai;RBL;Leipzig;3;17539421
+11218;Gilles;FCB;Bayern;2;17462105
+6574;Karl;SCF;Freiburg;2;17349131
+6637;Kleinherne;WOB;Wolfsburg;2;17290530
+6482;Krumbiegel;SGE;Frankfurt;2;17080703
+9739;Schneider;FCU;Union Berlin;2;16922313
+6557;Wolter;SGE;Frankfurt;2;16797841
+11554;Vallotto;WOB;Wolfsburg;3;16618296
+6476;Leimenstoll;KOE;Köln;3;16065566
+6710;Bauereisen;FCU;Union Berlin;3;15893580
+6542;Schimmer;RBL;Leipzig;4;15749207
+11048;Kerim-Lindland;WOB;Wolfsburg;4;15707907
+6486;Kaut;HOF;Hoffenheim;2;15664917
+15649;Bleil;NUR;Nürnberg;2;15639751
+11937;Raso;SGE;Frankfurt;4;15508821
+16393;Szemik;HSV;Hamburg;1;15487945
+7173;Purtscheller;SVW;Bremen;3;15455013
+11081;Böhler;HSV;Hamburg;2;14944047
+11522;Romero;NUR;Nürnberg;1;14898158
+6704;Lein;NUR;Nürnberg;3;14701973
+6325;Sterner;KOE;Köln;2;14637300
+15364;Dhont;SVW;Bremen;4;14402431
+7191;Schmitz;KOE;Köln;1;14391670
+7306;Karczewska;HSV;Hamburg;4;14381911
+9736;Zähringer;VFB;Stuttgart;2;14230895
+15034;Lapassouse;NUR;Nürnberg;4;14144771
+11251;Pujols;FCU;Union Berlin;2;13873686
+6640;Gräwe;FCU;Union Berlin;3;13539893
+15292;Carleer;WOB;Wolfsburg;2;13414624
+6734;Fudalla;B04;Leverkusen;4;13304791
+15085;Brunold;SCF;Freiburg;4;12912401
+9735;Elsen;KOE;Köln;4;12682980
+13727;Redzepi;VFB;Stuttgart;3;12608637
+6425;Gloning;HOF;Hoffenheim;3;12602351
+8113;Birkholz;SCF;Freiburg;4;12530716
+6583;Axtmann;SCF;Freiburg;2;12306634
+7186;Imping;KOE;Köln;2;12168916
+6516;Bathmann;M05;Mainz;2;12124983
+15145;Martret;HOF;Hoffenheim;4;12039165
+12330;Proniez;NUR;Nürnberg;2;11658154
+11517;Wenger;B04;Leverkusen;2;11593589
+15427;Mertens;RBL;Leipzig;2;11549445
+11516;Mädl;B04;Leverkusen;4;11519893
+6628;Açıkgöz;SCF;Freiburg;3;11516638
+15043;Mathys;RBL;Leipzig;2;11400929
+6361;Mahmoud;SVW;Bremen;3;11265917
+11051;Meroni;NUR;Nürnberg;3;11252790
+6635;Açıkgöz;SGE;Frankfurt;2;11252212
+9079;Bohnen;KOE;Köln;2;11207018
+11219;Ivelj;SGE;Frankfurt;3;11156014
+6581;Stegemann;VFB;Stuttgart;2;10735650
+9743;Doucouré;HSV;Hamburg;2;10730289
+11538;Natter;HOF;Hoffenheim;4;10676333
+17191;Martens;HSV;Hamburg;2;10645006
+15250;Zieniewicz;SVW;Bremen;2;10303941
+13709;Anstatt;M05;Mainz;3;10221382
+15109;Jackson;M05;Mainz;3;10180692
+15082;Hebben;SCF;Freiburg;3;9736639
+11536;Douma;HOF;Hoffenheim;2;9495050
+9718;Berg;M05;Mainz;4;9471225
+8322;Stierli;SCF;Freiburg;2;9421541
+11528;Norheim;RBL;Leipzig;2;9293638
+6578;Bouziane;M05;Mainz;3;9105277
+13461;Varley;NUR;Nürnberg;2;9043942
+13736;Hirano;VFB;Stuttgart;3;8839593
+15289;Lobanova;NUR;Nürnberg;2;8706797
+15154;Peneau;HSV;Hamburg;3;8622627
+6642;Hechler;VFB;Stuttgart;2;8512625
+13740;Rückert;VFB;Stuttgart;4;7907971
+11559;Homann;NUR;Nürnberg;3;7902991
+6459;Wieder;VFB;Stuttgart;3;7899824
+7210;D'Angelo;SVW;Bremen;2;7843736
+11527;Hougaard Dudek;RBL;Leipzig;2;7828728
+16537;Vincze;SCF;Freiburg;4;7825524
+15136;Tolhoek;SGE;Frankfurt;4;7714551
+11523;Miller;NUR;Nürnberg;3;7634190
+11549;Eurlings;FCU;Union Berlin;3;7463946
+6743;Veit;FCU;Union Berlin;2;7461317
+15115;Norman;VFB;Stuttgart;2;7405794
+6611;Vobian;SCF;Freiburg;3;7305555
+11533;Maas;SCF;Freiburg;2;7136854
+10029;Ásgeirsdóttir;RBL;Leipzig;3;7094286
+6394;Gerhardt;KOE;Köln;2;7069789
+6627;Doorsoun;SGE;Frankfurt;2;7006324
+13718;Schön;M05;Mainz;1;6928022
+6321;Winkler;SGE;Frankfurt;1;6812709
+12035;Vöhringer;HOF;Hoffenheim;2;6689208
+13716;Kilian;M05;Mainz;3;6678795
+6331;Piljić;WOB;Wolfsburg;3;6524920
+11082;Machtens;HSV;Hamburg;3;6504846
+13722;Hashitani;M05;Mainz;2;6364710
+6579;Kolb;SCF;Freiburg;4;6194330
+13713;Kats;M05;Mainz;4;6160869
+11066;Heiseler;FCU;Union Berlin;3;6015165
+11827;Arasniewicz;WOB;Wolfsburg;3;5869120
+6483;Alber;WOB;Wolfsburg;4;5862846
+11088;Eggert;HSV;Hamburg;2;5824414
+11095;Morich;HSV;Hamburg;3;5819261
+11220;Krumme;SGE;Frankfurt;1;5784369
+6570;Beck;VFB;Stuttgart;1;5716538
+12174;Georgieva;M05;Mainz;2;5677657
+7501;Potsi;FCB;Bayern;4;5644549
+8324;Kehrer;B04;Leverkusen;4;5643165
+7576;Schneider;SCF;Freiburg;3;5575563
+6709;Tölzel;NUR;Nürnberg;1;5340661
+11086;Wrede;HSV;Hamburg;2;5339993
+11555;Schönwetter;WOB;Wolfsburg;1;5116666
+7540;Arouna;VFB;Stuttgart;4;5067946
+13723;Voth;M05;Mainz;3;4988107
+11094;Wrede;HSV;Hamburg;3;4967057
+6718;Desic;SVW;Bremen;4;4955681
+6508;Farwick;SVW;Bremen;1;4954330
+15076;Barth;SCF;Freiburg;1;4918798
+6562;Wedemeyer;WOB;Wolfsburg;2;4869516
+6484;Tufekovic;WOB;Wolfsburg;1;4836999
+6391;Fischer;SVW;Bremen;1;4819175
+6473;Hagel;VFB;Stuttgart;3;4805520
+15052;Simonsson;RBL;Leipzig;4;4801000
+6576;Schasching;RBL;Leipzig;3;4780913
+6489;Harsch;HOF;Hoffenheim;3;4766385
+13464;van Dijk;RBL;Leipzig;4;4714182
+11532;Hokamp;KOE;Köln;2;4692845
+6646;Dunst;FCB;Bayern;3;4654853
+15097;Fetaj;M05;Mainz;3;4640372
+13741;Müller;VFB;Stuttgart;2;4611356
+7435;Egli;FCU;Union Berlin;4;4609359
+11546;Szaraz;KOE;Köln;3;4602164
+6572;Vojteková;SCF;Freiburg;2;4601736
+12195;Gmeineder;SVW;Bremen;3;4596359
+8331;Platner;B04;Leverkusen;3;4584678
+6396;Weidauer;FCU;Union Berlin;4;4571764
+11543;Brunnthaler;HSV;Hamburg;4;4566392
+15091;van Eijk;FCB;Bayern;1;4560835
+6742;Nachtigall;KOE;Köln;3;4508509
+13704;Imai;M05;Mainz;3;4505206
+6522;Bienz;SCF;Freiburg;3;4498402
+9429;Rankin;SGE;Frankfurt;2;4464624
+15040;Waldbillig;RBL;Leipzig;1;4439185
+10141;Bitzer;HOF;Hoffenheim;2;4421511
+11922;Ampoorter;HOF;Hoffenheim;3;4413053
+13732;Schetter;VFB;Stuttgart;3;4348244
+6568;Hendrich;KOE;Köln;2;4345648
+6644;Bösl;FCU;Union Berlin;1;4268827
+15265;Misini;B04;Leverkusen;3;4263120
+6540;Donhauser;KOE;Köln;3;4180147
+15130;Loonen;B04;Leverkusen;4;4139934
+6652;Pollak;NUR;Nürnberg;2;4134973
+7181;Magerl;SVW;Bremen;2;4133081
+6656;Starke;RBL;Leipzig;3;4132911
+15058;Hulst;RBL;Leipzig;3;4075974
+6633;Brengel;NUR;Nürnberg;3;4027239
+15652;Veefkind;RBL;Leipzig;2;4010545
+8320;Ziemer;KOE;Köln;4;4008254
+15367;Seghir;SCF;Freiburg;3;3956512
+6470;Hofmann;VFB;Stuttgart;2;3938286
+15064;Kerschbaumer;KOE;Köln;3;3911134
+10893;Bräutigam;HOF;Hoffenheim;1;3900380
+12378;Mirzaliyeva;HSV;Hamburg;2;3897381
+11537;Luyet;HOF;Hoffenheim;4;3857039
+15103;Pawlowski;M05;Mainz;1;3825452
+6639;Pawollek;FCU;Union Berlin;3;3816520
+11828;Sælen;WOB;Wolfsburg;4;3803847
+6464;Arfaoui;SCF;Freiburg;3;3739428
+15100;Slipcevic;M05;Mainz;3;3734174
+8116;Sträßer;SVW;Bremen;2;3687519
+6697;Mühlemann;SVW;Bremen;3;3591399
+6446;Friedrich;B04;Leverkusen;2;3528528
+12002;Eisenbeiß;WOB;Wolfsburg;1;3512931
+15046;Pfister;RBL;Leipzig;4;3501219
+11055;Reissner;FCU;Union Berlin;3;3501014
+13742;Schäfer;VFB;Stuttgart;2;3467877
+13721;Kurishima;M05;Mainz;3;3465068
+6524;Zawistowska;KOE;Köln;3;3457704
+6498;Sieger;HSV;Hamburg;1;3438447
+6436;Ernst;SVW;Bremen;3;3411181
+11257;Alguacil;SGE;Frankfurt;3;3397506
+11542;Haidner;HSV;Hamburg;1;3329401
+13703;Pageler;M05;Mainz;3;3309897
+15361;Heidarsdóttir;KOE;Köln;2;3235633
+13458;Grzywinska;NUR;Nürnberg;4;3224254
+11073;Dönges;HSV;Hamburg;2;3198578
+15133;Brandau;B04;Leverkusen;2;3166498
+6428;Landenberger;WOB;Wolfsburg;2;3149367
+15112;Takizawa;M05;Mainz;3;3129601
+7202;Voll;B04;Leverkusen;1;3128354
+10140;Röder;HOF;Hoffenheim;3;3120179
+6363;Matheis;M05;Mainz;3;3106398
+15142;Fenger;HOF;Hoffenheim;4;3073429
+11062;Orschmann;FCU;Union Berlin;3;2975699
+6390;Schwalm;HSV;Hamburg;4;2903614
+6343;Kowalski;B04;Leverkusen;3;2891758
+6700;Thöle;NUR;Nürnberg;2;2886711
+13712;Matsumoto;M05;Mainz;1;2878557
+6442;Marti;RBL;Leipzig;2;2811481
+15148;Lichtfus;HOF;Hoffenheim;1;2792556
+7538;Mickenhagen;VFB;Stuttgart;2;2761781
+6521;Beuschlein;VFB;Stuttgart;4;2690075
+6725;Janež;FCU;Union Berlin;3;2671178
+6589;Steinert;FCU;Union Berlin;2;2655555
+9841;Schiffarth;KOE;Köln;3;2647055
+11976;Jessen;KOE;Köln;4;2599351
+15067;Stenevik;KOE;Köln;2;2598045
+6485;Dongus;VFB;Stuttgart;3;2487779
+9679;Simmen;SCF;Freiburg;3;2487254
+13717;Junold;M05;Mainz;3;2408918
+11046;Deuber;NUR;Nürnberg;3;2403919
+13738;Dürr;VFB;Stuttgart;3;2384640
+7182;Zeller;KOE;Köln;3;2366626
+15037;Bednorz;NUR;Nürnberg;2;2334517
+15430;Bogaert;WOB;Wolfsburg;2;2317755
+7192;Szenk;SCF;Freiburg;2;2309536
+17654;Ferreira Barbóz;NUR;Nürnberg;3;2307305
+15157;Svíbková;HSV;Hamburg;4;2299788
+14884;Hauk;M05;Mainz;2;2247929
+6584;Hoffmann;WOB;Wolfsburg;4;2110044
+15106;Stöhr;M05;Mainz;4;2100177
+6441;Fröhlich;NUR;Nürnberg;2;2013652
+8335;Joly;RBL;Leipzig;3;1980009
+15094;Martin;M05;Mainz;3;1974132
+11060;Heikkinen;FCU;Union Berlin;3;1972347
+15331;Strickler;M05;Mainz;4;1933943
+6323;Räcke;HSV;Hamburg;2;1788348
+15160;Obispo;HSV;Hamburg;2;1765029
+7177;Lindner;NUR;Nürnberg;2;1721789
+16618;Lundgaard;SGE;Frankfurt;3;1712064
+11078;Schulz;HSV;Hamburg;3;1610953
+6620;Flach;M05;Mainz;2;1557625
+13710;Donner;M05;Mainz;2;1556121
+6590;Baum;HSV;Hamburg;1;1533762
+6634;Aehling;FCU;Union Berlin;2;1487012
+6356;Licina;NUR;Nürnberg;3;1478156
+17143;Lia;SGE;Frankfurt;4;1448163
+6691;Frohnhöfer;NUR;Nürnberg;3;1428608
+15247;Coutel;NUR;Nürnberg;3;1358191
+9977;Penner;SVW;Bremen;2;1342100
+6554;Blumenberg;SCF;Freiburg;3;1292973
+6328;Elmazi;KOE;Köln;3;1241695
+15139;Kemper;HOF;Hoffenheim;3;1229036
+13729;Glaser;VFB;Stuttgart;4;1187192
+6354;Wichmann;VFB;Stuttgart;3;1148061
+7532;Németh;RBL;Leipzig;2;1112008
+7468;Sigurdardóttir;SCF;Freiburg;2;1031286
+15127;Wallrabenstein;B04;Leverkusen;2;1014736
+13743;Dongus;VFB;Stuttgart;2;948297
+13731;Osawa;VFB;Stuttgart;4;935351
+11052;Baumgärtel;NUR;Nürnberg;4;800095
+11592;Teulings;SGE;Frankfurt;3;782427
+6461;Matysik;HSV;Hamburg;2;778251
+8321;Stolze;KOE;Köln;3;640029
+9578;Lindner;RBL;Leipzig;1;638431
+11216;Petermann;SVW;Bremen;4;627419
+9678;Scherer;SCF;Freiburg;4;623130
+6447;Klink;FCB;Bayern;1;576334
+6463;Siems;SVW;Bremen;2;540541
+8326;Delacauw;HOF;Hoffenheim;3;511076
+11977;Fuchs;KOE;Köln;1;510855
+11574;Remien;B04;Leverkusen;1;500000
+7184;Hoppe;KOE;Köln;1;500000
+11096;Schuldt;KOE;Köln;1;500000
+6424;Benkarth;SCF;Freiburg;1;500000
+6475;von Schrader;SCF;Freiburg;1;500000
+6591;Felde;SCF;Freiburg;3;500000
+12169;Schick;SCF;Freiburg;2;500000
+6593;Adamczyk;NUR;Nürnberg;1;500000
+11663;Seguin;NUR;Nürnberg;3;500000
+8342;Smolarczyk;FCU;Union Berlin;1;500000
+11056;Weiß;FCU;Union Berlin;2;500000
+11079;Krüger;HSV;Hamburg;3;500000
+11540;Hillebrand;HSV;Hamburg;3;500000
+6716;Böettcher;VFB;Stuttgart;1;500000
