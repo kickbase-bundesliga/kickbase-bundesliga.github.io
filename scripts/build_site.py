@@ -752,10 +752,16 @@ def export_marktwerte(out_dir):
             spieler.append([pid, z["Spieler"], z["Verein"], z["Vereinsname"], MW_POS.get(z["Position"], ""), mw] + diffs
                            + [st.get("tp"), st.get("ap"), st.get("e"), st.get("s"), st.get("fn") or ""])
         spieler.sort(key=lambda r: -r[5])
+        # Verlauf des Gesamtmarktwerts aller Spieler der Liga: [Datum, Summe, Anzahl Spieler] je Tagesdatei
+        verlauf = []
+        for t in tage:
+            tag = heute if t == stand else _mw_lesen(os.path.join(quelle, t + ".csv"))
+            if tag:
+                verlauf.append([t, sum(int(z["Marktwert"]) for z in tag.values()), len(tag)])
         os.makedirs(ziel, exist_ok=True)
         with open(os.path.join(ziel, ordner + ".json"), "w", encoding="utf8") as fp:
             json.dump({"liga": name, "stand": stand, "seit": tage[0],
-                       "vergleich": {str(t): vergleich[t][0] for t in MW_TAGE}, "spieler": spieler,
+                       "vergleich": {str(t): vergleich[t][0] for t in MW_TAGE}, "spieler": spieler, "verlauf": verlauf,
                        "statistik": stat_md},
                       fp, ensure_ascii=False, separators=(",", ":"))
         # utf-8-sig + Semikolon: oeffnet sich in Excel direkt richtig
