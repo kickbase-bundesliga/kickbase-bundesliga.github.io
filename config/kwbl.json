@@ -9,6 +9,9 @@
               "antworten_csv": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTb9iTBHqrv6QrFjUaE-OblcNxW0Puqkk7-JLEToZdEP0M9wWH5Zlm4wms_J5bMd7_f9DAdCrQeE-qO/pub?gid=398097075&single=true&output=csv"},
     "wettbewerb_name": "Frauen-Bundesliga",
     "marktwerte": "frauen-bundesliga",
+    "pokal_faktoren": {
+        "2027A": {"1": 1, "2": 0.975, "3": 0.95, "4": 0.9}
+    },
     "cup_scores": [40, 25, 15, 10, 5, 0],
     "leagues": [
         {

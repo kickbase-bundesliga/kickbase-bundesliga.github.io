@@ -277,7 +277,7 @@ def antworten_lesen(text):
 def anmeldungen_auswerten(system, saison_name, antworten, ab, schluss):
     """-> (teilnehmer [(Zeit, ID, Name, Liga kurz)], abgelehnt [(ID, Name, Grund)])."""
     config = utils.read_json("config/" + system)
-    faktor = {n: lc.get("cup_factor", 0) for lc in config["leagues"] for n in lc["names"]}
+    faktor = {n: utils.pokal_faktor(config, n, saison_name) for lc in config["leagues"] for n in lc["names"]}
     db = utils.read_json("league_systems/%s/databases/%s_database" % (system, system))
     teilnehmer, abgelehnt, gesehen = [], [], set()
     for zeit, roh, name in sorted(antworten, key=lambda a: a[0] or datetime.max.replace(tzinfo=timezone.utc)):

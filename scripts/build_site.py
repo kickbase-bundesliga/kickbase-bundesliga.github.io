@@ -136,7 +136,7 @@ def pokal_anmeldung(system, config, saison, cups, managers, league_cfg):
     if not an or saison in cups:
         return None
     from scripts.pokal_auto import liga_kurz
-    faktor = {n: (lc.get("cup_factor") or 0) for n, lc in league_cfg.items()}
+    faktor = {n: utils.pokal_faktor(config, n, saison) for n in league_cfg}
     mitglieder, liga_bekannt = {}, False
     for mid, m in managers.items():
         d = m.get(saison) if isinstance(m.get(saison), dict) else {}
@@ -317,7 +317,7 @@ def build_system(system):
     # ---------------- Pokal ----------------
     def cup_factor_of(mid, s):
         d = season_entry(managers.get(mid, {}), s)
-        return (league_cfg.get(d["League"]) or {}).get("cup_factor") if d else None
+        return utils.pokal_faktor(config, d["League"], s) if d else None
 
     def add_raw_points(matches, s):
         """Originale Spieltagspunkte (vor Liga-Faktor) ergaenzen. Der Spieltag einer Pokalrunde ist
@@ -508,7 +508,7 @@ def build_system(system):
             "level": int(lc["level"]),
             "leagues": [short_league(n) for n in lc["names"]],
             "score_first": (lc.get("kbl_score") or [0])[0],
-            "cup_factor": lc.get("cup_factor"),
+            "cup_factor": utils.pokal_faktor(config, saison=current, ebene=int(lc["level"])),
             "zones": lc.get("distribution", []),
         } for lc in sorted(config["leagues"], key=lambda l: int(l["level"]))],
         "info": info_html(system),
@@ -516,6 +516,9 @@ def build_system(system):
         "marktwerte": config.get("marktwerte") or "bundesliga",        # Liga der Marktwert-Uebersicht
         "gaps": [{"s": s, "levels": lv} for s, lv in sorted(gaps.items())],
         "pokal_anmeldung": pokal_anmeldung(system, config, current, cups, managers, league_cfg),
+        # Pokal-Faktoren je Saison (fuer die Leiste "Liga-Faktor" in der Pokal-Ansicht)
+        "cup_factors": {s: {str(int(lc["level"])): utils.pokal_faktor(config, saison=s, ebene=int(lc["level"]))
+                            for lc in config["leagues"]} for s in sorted(set(cups) | {current})},
     }
     with open(os.path.join(out_dir, "index.json"), "w", encoding="utf8") as fp:
         json.dump(index, fp, ensure_ascii=False, separators=(",", ":"))

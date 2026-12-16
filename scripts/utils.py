@@ -1,5 +1,6 @@
 from kb4_api.kickbase import Kickbase
 import json
+import re
 import os
 from datetime import datetime
 import shutil
@@ -99,6 +100,44 @@ def alle_systeme():
             continue
     bekannt = [s for s in SYSTEM_REIHENFOLGE if s in gefunden]
     return bekannt + sorted(s for s in gefunden if s not in bekannt)
+
+
+def saison_schluessel(name):
+    """Sortierschluessel fuer Saisonnamen: 2026A < 2026B < 2027A (Sondernamen wie 2024BA zaehlen als B)."""
+    m = re.match(r"(\d{4})([AB]*)", str(name))
+    if not m:
+        return (0, 0)
+    return (int(m.group(1)), 0 if m.group(2) == "A" else 1)
+
+
+def liga_ebene(config, liga):
+    """Ebene einer Liga aus der Config, aus "alte_ligen" oder aus dem Namen ("... Liga 4D" -> 4)."""
+    if not liga:
+        return None
+    for lc in config.get("leagues", []):
+        if liga in lc.get("names", []):
+            return int(lc["level"])
+    if liga in (config.get("alte_ligen") or {}):
+        return int(config["alte_ligen"][liga])
+    m = re.search(r"Liga\s*(\d+)", liga)
+    return int(m.group(1)) if m else None
+
+
+def pokal_faktor(config, liga=None, saison=None, ebene=None):
+    """Pokal-Faktor einer Liga (bzw. Ebene) in einer Saison.
+    config["pokal_faktoren"] = {"2027A": {"1": 1, "2": 0.975, ...}} gilt ab dieser Saison (bis zum naechsten
+    Eintrag); fruehere Saisons nehmen "cup_factor" aus config["leagues"] (Faktoren bis 2026B)."""
+    if ebene is None:
+        ebene = liga_ebene(config, liga)
+    if ebene is None:
+        return 0
+    standard = next((lc.get("cup_factor", 0) for lc in config.get("leagues", []) if int(lc["level"]) == int(ebene)), 0)
+    tabelle = config.get("pokal_faktoren") or {}
+    if saison:
+        gueltig = [s for s in tabelle if saison_schluessel(s) <= saison_schluessel(saison)]
+        if gueltig:
+            return tabelle[max(gueltig, key=saison_schluessel)].get(str(int(ebene)), 0)
+    return standard
 
 
 def read_json(filename):

@@ -9,6 +9,9 @@
               "antworten_csv": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ_xlQdRRh_nwQt-VRMssLFqwYuezFSUFtgZ7NCRDG7c4EkahX7_ZJ7M6Xz97JHj4D-0EBgIYOzlqo_/pub?gid=236768903&single=true&output=csv"},
     "wettbewerb_name": "Bundesliga",
     "marktwerte": "bundesliga",
+    "pokal_faktoren": {
+        "2027A": {"1": 1, "2": 0.975, "3": 0.95, "4": 0.9, "5": 0.85, "6": 0}
+    },
     "cup_scores": [
         50,
         30,

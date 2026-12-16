@@ -6,7 +6,8 @@
     "automatik": {
         "wettbewerb": 2,
         "abrechnung_uhr": 18,
-        "nach_abrechnung_minuten": 60
+        "nach_abrechnung_minuten": 60,
+        "neue_saison": true
     },
     "wettbewerb_name": "2. Bundesliga",
     "marktwerte": "2-bundesliga",

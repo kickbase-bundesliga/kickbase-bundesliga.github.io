@@ -123,8 +123,8 @@ def get_round_results(system, season, matchday):
         name1, league1 = ("Freilos", "") if id1 == "Freilos" else get_manager_info(database_all, id1, season)
         name2, league2 = ("Freilos", "") if id2 == "Freilos" else get_manager_info(database_all, id2, season)
 
-        factor1 = get_cup_factor(system, league1)
-        factor2 = get_cup_factor(system, league2)
+        factor1 = get_cup_factor(system, league1, season)
+        factor2 = get_cup_factor(system, league2, season)
 
         row = [f"{liga_kurz(system, league1)} ({factor1})", name1[:18], pts1, "-", pts2, name2[:18], f"{liga_kurz(system, league2)} ({factor2})"]
         tablelist.append(row)
@@ -143,12 +143,12 @@ def liga_kurz(system, league):
     return f"{system.upper()} {rest.replace('Liga ', '').strip()}"
 
 
-def get_cup_factor(system, league):
+def get_cup_factor(system, league, season=None):
+    """Pokal-Faktor der Liga in dieser Saison (Faktoren je Saison: utils.pokal_faktor)."""
     config = utils.read_json(f"config/{system}")
-    for league_conf in config.get("leagues", []):
-        if league in league_conf.get("names", []):
-            return league_conf.get("cup_factor", 0)
-    return 0
+    if not any(league in lc.get("names", []) for lc in config.get("leagues", [])):
+        return 0
+    return utils.pokal_faktor(config, league, season)
 
 
 def get_manager_info(database_all, manager_id, season):
@@ -175,7 +175,7 @@ def find_points(system, manager_id, season, matchday):
     points_md = md_points[matchday] if isinstance(md_points, list) and matchday < len(md_points) else 0
 
     league = season_data.get("League") or manager_data.get("Info", {}).get("League", "")
-    cup_factor = get_cup_factor(system, league)
+    cup_factor = get_cup_factor(system, league, season)
     return round(points_md * cup_factor)
 
 
