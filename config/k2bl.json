@@ -259,9 +259,9 @@
     "seasons": [
         {
             "name": "2026B",
-            "matchday_number": "17",
+            "matchday_number": "16",
             "first_matchday": "1",
-            "last_matchday": "17",
+            "last_matchday": "16",
             "leagues": [
                 {}
             ]
