@@ -14,8 +14,8 @@
     "pokal": {
         "automatik": true,
         "ab_saison": "2027A",
-        "formular": "",
-        "antworten_csv": ""
+        "formular": "https://docs.google.com/forms/d/e/1FAIpQLSezwlOiKxXkvDD0P9Ljl7YKIGLMntbc0NK5s8jWZ-JenkCfGg/viewform",
+        "antworten_csv": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRqrEt4EZ5HmhmJIlhcVBUACItzvCWnYGB5e4HNlriWCuBeNVZonu3DS0oSgjhsJdUzFa8KqLU4tA48/pub?gid=450997225&single=true&output=csv"
     },
     "pokal_faktoren": {
         "2027A": {"1": 1, "2": 0.95, "3": 0.925, "4": 0.875, "5": 0.8}
