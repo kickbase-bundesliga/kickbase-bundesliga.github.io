@@ -9,7 +9,10 @@ der Dateiname taugt nicht (Download-Zeitstempel). Je Tag zaehlt die erste Datei.
 
 Geschrieben wird marktwerte/<liga>/verlauf_alt.json:
     {"quelle": ..., "tage": [[Datum, Summe, Anzahl], ...], "vereine": {Datum: {Mannschaft: [Summe, Anzahl]}}}
-Vorhandene Tage bleiben erhalten, neue kommen dazu. Nur Tage vor der ersten eigenen Tagesdatei werden
+Vorhandene Tage bleiben erhalten, neue kommen dazu. Tage, an denen eine Liga noch nicht alle Vereine der
+Saison enthaelt (Anfang Juli baut Kickbase die neue Saison nach und nach auf, Auf-/Absteiger fehlen oder
+stehen noch drin), werden fuer diese Liga weggelassen: die Liga beginnt am ersten Tag, ab dem die
+Vereinsmenge dauerhaft der des letzten gelesenen Tags entspricht. Nur Tage vor der ersten eigenen Tagesdatei werden
 von build_site.py angezeigt. Zur Kontrolle wird geprueft, ob Marktwert minus Marktwertveraenderung die
 Summe der Vortagesdatei ergibt (Abweichungen gibt es z. B. bei Transfers, wenn Spieler dazukommen).
 Braucht openpyxl (pip install openpyxl).
@@ -73,9 +76,23 @@ def main():
                 alt = json.load(f)
         reihe = {r[0]: r for r in alt.get("tage", [])}
         vereine = dict(alt.get("vereine") or {})
+        # erster Tag mit dauerhaft vollstaendiger Vereinsmenge
+        mit = [t for t in sorted(tage) if tage[t][1].get(ordner)]
+        ziel = set(tage[mit[-1]][1][ordner]["vereine"]) if mit else set()
+        ab = None
+        for t in reversed(mit):
+            if set(tage[t][1][ordner]["vereine"]) != ziel:
+                break
+            ab = t
+        weg = [t for t in mit if ab and t < ab]
+        if weg:
+            print("%-18s unvollstaendig (Vereine fehlen/zu viel) bis %s - weggelassen: %d Tage" % (ordner, weg[-1], len(weg)))
+        for t in weg:
+            reihe.pop(t, None)
+            vereine.pop(t, None)
         for tag, (_, daten) in tage.items():
             d = daten.get(ordner)
-            if d:
+            if d and tag not in weg:
                 reihe[tag] = [tag, d["summe"], d["n"]]
                 vereine[tag] = d["vereine"]
         # Kontrolle der Tageskette
