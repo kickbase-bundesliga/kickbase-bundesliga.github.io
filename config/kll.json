@@ -5,7 +5,8 @@
     "admin_id": 3607833,
     "automatik": {
         "wettbewerb": 3,
-        "abrechnung_uhr": 18, "nach_abrechnung_minuten": 60
+        "abrechnung_uhr": 18, "nach_abrechnung_minuten": 60,
+        "neue_saison": true
     },
     "wettbewerb_name": "La-Liga",
     "marktwerte": "la-liga",
