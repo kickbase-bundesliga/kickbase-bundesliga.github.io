@@ -17,11 +17,20 @@ def fill_database(system, matchday_real, season):
 
     # Loop over all leagues and managers
     gesehen = {}
+    gewechselt = {}   # Manager-ID -> Liga dieser Saison (hat die Liga nach Saisonende schon gewechselt)
     for league in leagues:
         if league.name in valid_league_names:
             managers = kickbase.league_users(league)
             for manager in managers:
                 manager_id = manager.i
+                alte_liga = liga_gewechselt(database, manager_id, season["name"], league.name)
+                if alte_liga:
+                    # Umschichten der Ligen fuer die naechste Saison, waehrend die Nachkontrolle den
+                    # letzten Spieltag noch einmal holt: die Saisondaten (Liga, Punkte, Platz) bleiben.
+                    print(f"↪️  {manager.n} ({manager_id}) ist schon von {alte_liga} nach {league.name} "
+                          f"gewechselt - Daten der Saison {season['name']} bleiben unveraendert.")
+                    gewechselt[manager_id] = alte_liga
+                    continue
                 if manager_id != adm_id and manager_id in gesehen:
                     # z. B. Umzug zum Saisonstart noch nicht fertig: es zaehlt die zuletzt gelesene Liga
                     print(f"⚠️  {manager.n} ({manager_id}) ist in mehreren Ligen: {gesehen[manager_id]} und {league.name}.")
@@ -77,18 +86,44 @@ def fill_database(system, matchday_real, season):
                         if delta:
                             print(f"   ✏️  Admin-Korrektur erkannt: {delta:+d} Punkte (Spieltag {matchday_kbl}).")
 
-    rank_managers_by_total_mdpoints(database, leagues, valid_league_names, season["name"], matchday_kbl, kickbase)
+    rank_managers_by_total_mdpoints(database, leagues, valid_league_names, season["name"], matchday_kbl, kickbase,
+                                    gewechselt)
     utils.write_json(filename, database, True)
 
 
-def rank_managers_by_total_mdpoints(database, leagues, valid_league_names, season_name, matchday_kbl, kickbase):
+def liga_gewechselt(database, manager_id, season_name, liga):
+    """Alte Liga, wenn der Manager in dieser (schon gespielten) Saison in einer anderen Liga stand und jetzt
+    in `liga` ist - sonst None. Neue Saisons (noch ohne Liga und Punkte) sind nie betroffen."""
+    d = (database.get(manager_id) or {}).get(season_name)
+    if not isinstance(d, dict):
+        return None
+    alt = d.get("League")
+    if alt and alt != liga and any(d.get("MdPoints") or []):
+        return alt
+    return None
+
+
+def rank_managers_by_total_mdpoints(database, leagues, valid_league_names, season_name, matchday_kbl, kickbase,
+                                    gewechselt=None):
+    gewechselt = gewechselt or {}
     for league in leagues:
         if league.name not in valid_league_names:
             continue
 
+        # Platzierung: wer jetzt in der Liga ist (ohne Zugaenge, die diese Saison in einer anderen Liga
+        # gespielt haben) plus wer beim ersten Einspielen dieses Spieltags schon platziert war und die
+        # Liga inzwischen verlassen hat (Umschichten der Ligen nach dem letzten Spieltag).
+        mitglieder = [m.i for m in kickbase.league_users(league)
+                      if m.i not in gewechselt and not liga_gewechselt(database, m.i, season_name, league.name)]
+        for mid, d in database.items():
+            sd = d.get(season_name) if isinstance(d, dict) else None
+            if mid in mitglieder or not isinstance(sd, dict) or sd.get("League") != league.name:
+                continue
+            plaetze = sd.get("MdPlace") or []
+            if matchday_kbl < len(plaetze) and plaetze[matchday_kbl]:
+                mitglieder.append(mid)
         league_managers = []
-        for manager in kickbase.league_users(league):
-            manager_id = manager.i
+        for manager_id in mitglieder:
             if manager_id in database and season_name in database[manager_id]:
                 # Platzierung inkl. Admin-Korrekturen
                 total = utils.total_points_upto(database[manager_id][season_name], matchday_kbl)
