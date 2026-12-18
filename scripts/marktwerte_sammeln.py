@@ -57,7 +57,8 @@ LIGEN = [
 ]
 KOPF = ["Spieler-ID", "Spieler", "Verein", "Vereinsname", "Position", "Marktwert"]
 STATISTIK_MAX = 350          # Spieler-Detailabfragen je Liga und Lauf
-WARTEZEIT_STUNDEN = 12       # Spieltag gilt als fertig: letzter Anstoss + 12 Std.
+ABRECHNUNG_UHR = 18          # Spieltag gilt als fertig: Kickbase-Abrechnung (Folgetag 18 Uhr deutsche Zeit)
+NACH_ABRECHNUNG_MINUTEN = 60  # ... plus 1 Std. (wie die Spieltags-Laeufe), damit Punktkorrekturen drin sind
 
 
 def zugangsdaten():
@@ -148,6 +149,23 @@ def zeit_lesen(text):
         return None
 
 
+def _sommerzeit(d):
+    jahr = d.year
+    def letzter_sonntag(monat):
+        t = datetime(jahr, monat, 31, 1, tzinfo=timezone.utc)
+        return t - timedelta(days=(t.weekday() + 1) % 7)
+    return letzter_sonntag(3) <= d < letzter_sonntag(10)
+
+
+def bereit_ab(letzter):
+    """Letzter Anstoss (UTC) -> Abrechnung am Folgetag 18 Uhr deutscher Zeit + 1 Std. (UTC), wie automatik.py."""
+    lokal = letzter + timedelta(hours=2 if _sommerzeit(letzter) else 1)
+    abrechnung = (lokal + timedelta(days=1)).replace(hour=ABRECHNUNG_UHR, minute=0, second=0, microsecond=0)
+    utc = abrechnung - timedelta(hours=1)
+    utc = abrechnung - timedelta(hours=2 if _sommerzeit(utc) else 1)
+    return utc + timedelta(minutes=NACH_ABRECHNUNG_MINUTEN)
+
+
 def vereine(api, wettbewerb):
     """Vereine des Wettbewerbs aus dem Spielplan: ({tid: Kuerzel}, letzter fertiger Spieltag)."""
     d = api.get("/competitions/%d/matchdays" % wettbewerb)
@@ -160,14 +178,14 @@ def vereine(api, wettbewerb):
             nr, z = m.get("day") or tag.get("day"), zeit_lesen(m.get("dt"))
             if isinstance(nr, int) and z:
                 anstoss.setdefault(nr, []).append(z)
-    grenze = datetime.now(timezone.utc) - timedelta(hours=WARTEZEIT_STUNDEN)
+    jetzt = datetime.now(timezone.utc)
     fertig = 0
     for nr in sorted(anstoss):
         zeiten = sorted(anstoss[nr])
         # Nachholspiele (nach Beginn des naechsten Spieltags) nicht abwarten - wie automatik.py
         naechster = min(anstoss[nr + 1]) if nr + 1 in anstoss else None
         regulaer = [z for z in zeiten if naechster is None or z < naechster] or zeiten
-        if regulaer[-1] <= grenze:
+        if bereit_ab(regulaer[-1]) <= jetzt:
             fertig = nr
         else:
             break
@@ -208,9 +226,11 @@ def statistik_aktualisieren(api, wettbewerb, ordner, zeilen):
     if fertig < int(daten.get("spieltag") or 0):
         spieler.clear()
     daten["spieltag"] = fertig
-    # faellig: noch nie geholt, aelter als der letzte fertige Spieltag oder noch ohne Vor-/Nachname
+    # faellig: noch nie geholt, aelter als der letzte fertige Spieltag, noch ohne Vor-/Nachname oder noch
+    # vor der Kickbase-Abrechnung geholt (Eintraege ohne "ab", bis 18.12.2026 galt letzter Anstoss + 12 Std.)
     offen = [pid for pid in sorted(zeilen, key=lambda p: -zeilen[p][5])
-             if pid not in spieler or int(spieler[pid].get("nach") or -1) < fertig or "fn" not in spieler[pid]]
+             if pid not in spieler or int(spieler[pid].get("nach") or -1) < fertig or "fn" not in spieler[pid]
+             or not spieler[pid].get("ab")]
     geholt, fehler = 0, 0
     for pid in offen[:STATISTIK_MAX]:
         d = api.get("/competitions/%d/players/%s" % (wettbewerb, pid))
@@ -223,7 +243,7 @@ def statistik_aktualisieren(api, wettbewerb, ordner, zeilen):
             continue
         zahl = lambda k: d.get(k) if isinstance(d.get(k), (int, float)) else None
         spieler[pid] = {"tp": zahl("tp"), "ap": zahl("ap"), "e": zahl("ismc"), "s": zahl("smc"),
-                        "sp": zahl("smdc"), "nach": fertig,
+                        "sp": zahl("smdc"), "nach": fertig, "ab": 1,
                         "fn": (d.get("fn") or "").strip(), "ln": (d.get("ln") or "").strip()}
         geholt += 1
     if geholt:
