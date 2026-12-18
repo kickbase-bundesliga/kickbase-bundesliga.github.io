@@ -1798,7 +1798,7 @@ function mwvGeo(v){
 }
 const mwvEuro = d => { const k = n => { const t = kurz(n); return t.endsWith('€') ? t : t + ' €'; };
   return d > 0 ? `<span class="up">+${k(d)}</span>` : d < 0 ? `<span class="down">−${k(-d)}</span>` : '±0 €'; };
-function mwVerlaufHTML(v, liga){
+function mwVerlaufHTML(v, liga, altBis){
   if (!v || v.length < 2) return '';
   const { W, H, pL, pR, pT, pB, lo, hi, xs, ys } = mwvGeo(v);
   const mio = n => `${Math.round(n / 1e6).toLocaleString('de-DE')} Mio.`;
@@ -1821,6 +1821,7 @@ function mwVerlaufHTML(v, liga){
     </svg>
     <input type="range" id="mwvSchieber" min="0" max="${i}" value="${i}" step="1" aria-label="Tag auswählen">
     <div class="mwv-skala"><span>${datumDE(v[0][0])}</span><span>${datumDE(v[i][0])}</span></div>
+    ${altBis ? `<p class="muted" style="margin:6px 0 0;font-size:12px">Bis ${datumDE(altBis)} aus den früheren Marktwertlisten im Discord (Tagessummen), danach eigene tägliche Abrufe.</p>` : ''}
   </section>`;
 }
 function mwVerlaufBinden(v){
@@ -1891,7 +1892,7 @@ async function viewMarktwerte(){
       ${flop && flop[DI] < 0 ? `<div class="fact"><b>${esc(flop[1])}</b><span>Größter Verlust: −${euro(-flop[DI])}</span></div>` : ''}
     </div>
   </section>
-  ${mwVerlaufHTML(d.verlauf, d.liga)}
+  ${mwVerlaufHTML(d.verlauf, d.liga, d.verlauf_alt_bis)}
   <section class="controls">
     <div class="field"><label for="mwLiga">Liga</label>
       <select id="mwLiga">${ligen.map(l => `<option value="${esc(l.id)}" ${l.id === state.mwLiga ? 'selected' : ''}>${esc(l.name)}</option>`).join('')}</select></div>

@@ -761,10 +761,19 @@ def export_marktwerte(out_dir):
             tag = heute if t == stand else _mw_lesen(os.path.join(quelle, t + ".csv"))
             if tag:
                 verlauf.append([t, sum(int(z["Marktwert"]) for z in tag.values()), len(tag)])
+        # Aeltere Tage aus den frueheren Discord-Listen (nur Summen), vor der ersten eigenen Tagesdatei
+        alt_bis = None
+        alt_pfad = os.path.join(quelle, "verlauf_alt.json")
+        if os.path.exists(alt_pfad):
+            with open(alt_pfad, encoding="utf8") as fp:
+                alt = [r for r in json.load(fp).get("tage", []) if not verlauf or r[0] < verlauf[0][0]]
+            if alt:
+                alt_bis = alt[-1][0]
+                verlauf = alt + verlauf
         os.makedirs(ziel, exist_ok=True)
         with open(os.path.join(ziel, ordner + ".json"), "w", encoding="utf8") as fp:
             json.dump({"liga": name, "stand": stand, "seit": tage[0],
-                       "vergleich": {str(t): vergleich[t][0] for t in MW_TAGE}, "spieler": spieler, "verlauf": verlauf,
+                       "vergleich": {str(t): vergleich[t][0] for t in MW_TAGE}, "spieler": spieler, "verlauf": verlauf, "verlauf_alt_bis": alt_bis,
                        "statistik": stat_md},
                       fp, ensure_ascii=False, separators=(",", ":"))
         # utf-8-sig + Semikolon: oeffnet sich in Excel direkt richtig
