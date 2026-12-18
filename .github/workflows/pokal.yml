@@ -10,7 +10,7 @@ on:
       system:
         description: "Ligasystem"
         type: choice
-        options: [kbl, kwbl]
+        options: [kbl, kwbl, k2bl]
         default: kbl
       aktion:
         description: "Was soll passieren?"

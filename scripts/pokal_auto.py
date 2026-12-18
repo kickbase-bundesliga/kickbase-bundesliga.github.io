@@ -9,7 +9,8 @@ Einstellungen in config/<system>.json (nur Systeme mit "automatik": true werden 
         "antworten_csv": "<veroeffentlichte CSV der Antworten-Tabelle>",
         "erste_auslosung": {"wochentag": 6, "uhr": "20:00"},    # 0 = Mo ... 6 = So (Standard: So 20 Uhr)
         "auslosung": {"wochentag": 2, "uhr": "20:00"},          # Folgerunden (Standard: Mi 20 Uhr)
-        "fruehester_spieltag": 3                                 # Saison-Spieltag der ersten Runde
+        "fruehester_spieltag": 3,                                # Saison-Spieltag der ersten Runde
+        "ab_saison": "2027A"                                     # optional: Automatik erst ab dieser Saison
     }
 
 Ablauf je Saison
@@ -106,8 +107,16 @@ def einstellungen(system):
     return p
 
 
-def aktiv(system):
-    return bool(einstellungen(system).get("automatik"))
+def aktiv(system, saison_name=None):
+    """Pokal-Automatik an? Mit "ab_saison" in den Einstellungen erst ab dieser Saison (fruehere Saisons
+    ohne Pokal bzw. mit Hand-Pokal bleiben unberuehrt)."""
+    ein = einstellungen(system)
+    if not ein.get("automatik"):
+        return False
+    ab = ein.get("ab_saison")
+    if ab and saison_name and utils.saison_schluessel(saison_name) < utils.saison_schluessel(ab):
+        return False
+    return True
 
 
 def pfad(system, art, saison, endung="json"):
@@ -211,9 +220,12 @@ def rundenplan(system, saison, plan, groesse, erste_auslosung):
 
 def anmeldung_schreiben(system, saison, plan, log=print):
     """Vom taeglichen Spieltags-Lauf aufgerufen: Anmeldeschluss + erste Auslosung festhalten."""
-    if not aktiv(system):
+    if not aktiv(system, saison["name"]):
         return
     ein = einstellungen(system)
+    if not ein.get("formular") or not ein.get("antworten_csv"):
+        log("⚠️  Pokal-Automatik %s: Formular oder Antworten-CSV fehlt in config/%s.json - keine Anmeldung." % (system.upper(), system))
+        return
     schluss = anmeldeschluss(saison, plan)
     if schluss is None:
         return
@@ -359,7 +371,7 @@ def rundenname(n):
 def auswertung_spieltag(system, saison):
     """Bundesliga-Spieltag, an dem die aktuell ausgeloste Runde gespielt wird und noch nicht
     ausgewertet ist - sonst None. Nur fuer Pokale mit Rundenplan."""
-    if not aktiv(system):
+    if not aktiv(system, saison["name"]):
         return None
     plan = lesen(pfad(system, "Plan", saison["name"]))
     db = lesen(pfad(system, "Database", saison["name"]))
@@ -383,6 +395,9 @@ def faellig(system, now, log=print, pruefen=False):
         log("%s: Pokal-Automatik aus." % system.upper())
         return None
     saison = utils.get_current_season(system)
+    if not aktiv(system, saison["name"]):
+        log("%s %s: Pokal-Automatik erst ab %s." % (system.upper(), saison["name"], einstellungen(system).get("ab_saison")))
+        return None
     live = pokal.live_lesen(system)
     if live and live.get("status") == "angekuendigt":
         log("%s: Auslosung schon angekuendigt (%s)." % (system.upper(), live.get("start")))
@@ -434,7 +449,7 @@ def faellig(system, now, log=print, pruefen=False):
 
 def status(system):
     saison = utils.get_current_season(system)
-    print("%s %s – Pokal-Automatik %s" % (system.upper(), saison["name"], "an" if aktiv(system) else "aus"))
+    print("%s %s – Pokal-Automatik %s" % (system.upper(), saison["name"], "an" if aktiv(system, saison["name"]) else ("ab %s" % einstellungen(system).get("ab_saison") if aktiv(system) else "aus")))
     an = lesen(pfad(system, "Anmeldung", saison["name"]))
     if an:
         print("Anmeldung: ab %s bis %s, erste Auslosung %s" % (

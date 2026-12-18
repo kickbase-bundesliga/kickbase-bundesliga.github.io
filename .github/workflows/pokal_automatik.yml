@@ -28,7 +28,7 @@ jobs:
     strategy:
       max-parallel: 1
       matrix:
-        system: [kbl, kwbl]
+        system: [kbl, kwbl, k2bl]
     concurrency:
       group: pokal-automatik-${{ matrix.system }}
       cancel-in-progress: false

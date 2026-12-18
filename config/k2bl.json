@@ -11,6 +11,15 @@
     },
     "wettbewerb_name": "2. Bundesliga",
     "marktwerte": "2-bundesliga",
+    "pokal": {
+        "automatik": true,
+        "ab_saison": "2027A",
+        "formular": "",
+        "antworten_csv": ""
+    },
+    "pokal_faktoren": {
+        "2027A": {"1": 1, "2": 0.95, "3": 0.925, "4": 0.875, "5": 0.8}
+    },
     "cup_scores": [
         50,
         30,
