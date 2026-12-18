@@ -324,6 +324,8 @@ a.cta:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .mwv svg{width:100%;height:auto;display:block;touch-action:pan-y;cursor:crosshair}
 .mwv svg text{font:600 11px var(--display);fill:var(--muted)}
 .mwv input[type=range]{width:100%;margin:6px 0 0;accent-color:var(--accent)}
+.mwv-zeit{margin:2px 0 8px}
+.mwv-zeit .chip{font-size:13px;padding:3px 10px}
 .mwv-skala{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}
 /* Spieltag: Elfen auf dem Spielfeld */
 :root{--on-strong:#ffffff;--pitch:#2f7a4c;--pitch-2:#2a6f45;--pitch-line:rgba(255,255,255,.32);--token:rgba(8,24,14,.55);--token-ink:#ffffff;--token-muted:#cfe8d8}
@@ -524,7 +526,7 @@ async function getJSON(path){ if(!cache[path]) cache[path] = fetch(path).then(r 
 const state = { systems: [], sys: null, idx: null, view: 'tabellen', season: null, league: null, md: null, stTab: 'ueberblick', stSeason: 'all', stLevel: 'all', stMd: null, stDaySeason: null, stX: 10,
   cupSeason: null, cupRound: null, manager: null, scoreFilter: '', ewigLevel: 1, query: '', hofSeason: null,
   xSeason: null, xMd: null, mgrXSeason: null, mgrMd: null,
-  mwLiga: null, mwTage: 1, mwPos: '', mwVerein: '', mwQ: '', mwSort: { key: 5, dir: 'descending' } };
+  mwLiga: null, mwTage: 1, mwZeit: '2j', mwPos: '', mwVerein: '', mwQ: '', mwSort: { key: 5, dir: 'descending' } };
 const app = document.getElementById('app');
 
 function roundName(n){ return ({2:'Finale',4:'Halbfinale',8:'Viertelfinale',16:'Achtelfinale'})[n] || `Runde der letzten ${n}`; }
@@ -1798,7 +1800,22 @@ function mwvGeo(v){
 }
 const mwvEuro = d => { const k = n => { const t = kurz(n); return t.endsWith('€') ? t : t + ' €'; };
   return d > 0 ? `<span class="up">+${k(d)}</span>` : d < 0 ? `<span class="down">−${k(-d)}</span>` : '±0 €'; };
-function mwVerlaufHTML(v, liga, altBis, titel){
+// Zeitraum des Verlaufs: 2 Jahre (Schieber in Monatsschritten) / 1 Jahr / 6 / 3 Monate / 30 Tage
+const MWV_ZEIT = [['2j', '2 Jahre', 24], ['1j', '1 Jahr', 12], ['6m', '6 Monate', 6], ['3m', '3 Monate', 3], ['30t', '30 Tage', 0]];
+function mwvZeitraum(v, z){
+  if (!v || !v.length) return { v, stufen: null };
+  const def = MWV_ZEIT.find(x => x[0] === z) || MWV_ZEIT[0], letzt = v[v.length - 1][0];
+  const d = new Date(letzt + 'T12:00:00Z');
+  if (def[2]) d.setUTCMonth(d.getUTCMonth() - def[2]); else d.setUTCDate(d.getUTCDate() - 30);
+  const ab = d.toISOString().slice(0, 10);
+  const w = v.filter(r => r[0] >= ab);
+  if (def[0] !== '2j') return { v: w, stufen: null };
+  // Monatsschritte: erster Tag des Zeitraums, jeweils letzter vorhandener Tag eines Monats, heutiger Stand
+  const stufen = [0];
+  w.forEach((r, i) => { if (i && (i === w.length - 1 || w[i + 1][0].slice(0, 7) !== r[0].slice(0, 7))) stufen.push(i); });
+  return { v: w, stufen };
+}
+function mwVerlaufHTML(v, liga, altBis, titel, stufen){
   if (!v || v.length < 2) return '';
   const { W, H, pL, pR, pT, pB, lo, hi, xs, ys } = mwvGeo(v);
   const mio = n => `${Math.round(n / 1e6).toLocaleString('de-DE')} Mio.`;
@@ -1813,22 +1830,24 @@ function mwVerlaufHTML(v, liga, altBis, titel){
   return `<section class="panel mwv" id="mwv">
     <div class="mwv-kopf"><div><div class="eyebrow">${titel ? `Kader · ${esc(titel)}` : `Alle Spieler · ${esc(liga)}`}</div><h2>${titel ? 'Kaderwert' : 'Gesamtmarktwert'}</h2></div>
       <div class="mwv-wert" aria-live="polite"><small id="mwvDatum"></small><b id="mwvSumme"></b><small id="mwvDiff"></small></div></div>
+    <div class="chip-group mwv-zeit" role="group" aria-label="Zeitraum des Verlaufs">${MWV_ZEIT.map(([k, n]) => `<button type="button" class="chip" data-mwzeit="${k}" aria-pressed="${k === state.mwZeit}">${n}</button>`).join('')}</div>
     <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Verlauf des Gesamtmarktwerts">
       <defs><linearGradient id="mwvG" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--accent)" stop-opacity=".22"/><stop offset="1" stop-color="var(--accent)" stop-opacity="0"/></linearGradient></defs>
       ${g}<path d="${flaeche}" fill="url(#mwvG)"/><path d="${linie}" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
       <line id="mwvLinie" y1="${pT}" y2="${H - pB}" stroke="var(--muted)" stroke-dasharray="3 4"/>
       <circle id="mwvPunkt" r="5.5" fill="var(--surface)" stroke="var(--accent)" stroke-width="2.5"/>
     </svg>
-    <input type="range" id="mwvSchieber" min="0" max="${i}" value="${i}" step="1" aria-label="Tag auswählen">
+    <input type="range" id="mwvSchieber" min="0" max="${stufen ? stufen.length - 1 : i}" value="${stufen ? stufen.length - 1 : i}" step="1" aria-label="${stufen ? 'Monat' : 'Tag'} auswählen">
     <div class="mwv-skala"><span>${datumDE(v[0][0])}</span><span>${datumDE(v[i][0])}</span></div>
     ${altBis ? `<p class="muted" style="margin:6px 0 0;font-size:12px">Bis ${datumDE(altBis)} aus den früheren Marktwertlisten im Discord (Tagessummen), danach eigene tägliche Abrufe.</p>` : ''}
   </section>`;
 }
-function mwVerlaufBinden(v){
+function mwVerlaufBinden(v, stufen){
   const box = document.getElementById('mwv');
   if (!box) return;
   const svg = box.querySelector('svg'), schieber = document.getElementById('mwvSchieber');
   const { W, xs, ys } = mwvGeo(v);
+  const voll = mwVerlaufBinden.voll;
   const mrd = n => n >= 1e9 ? `${(n / 1e9).toLocaleString('de-DE', { minimumFractionDigits: 3, maximumFractionDigits: 3 })} Mrd. €`
     : `${(n / 1e6).toLocaleString('de-DE', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} Mio. €`;
   const zeigen = i => {
@@ -1837,19 +1856,22 @@ function mwVerlaufBinden(v){
     ln.setAttribute('x1', x); ln.setAttribute('x2', x); pt.setAttribute('cx', x); pt.setAttribute('cy', y);
     document.getElementById('mwvDatum').textContent = `${datumDE(r[0])} · ${r[2].toLocaleString('de-DE')} Spieler`;
     const b = document.getElementById('mwvSumme'); b.textContent = mrd(r[1]); b.title = euro(r[1]);
-    document.getElementById('mwvDiff').innerHTML = i === 0 ? 'Beginn der Aufzeichnung'
-      : `${mwvEuro(r[1] - v[i - 1][1])} zum Vortag · ${mwvEuro(r[1] - v[0][1])} seit ${datumDE(v[0][0])}`;
+    const vor = stufen ? stufen[Math.max(0, stufen.indexOf(i) - 1)] : i - 1;
+    document.getElementById('mwvDiff').innerHTML = i === 0 ? (v === voll ? 'Beginn der Aufzeichnung' : 'Beginn des Zeitraums')
+      : `${mwvEuro(r[1] - v[vor][1])} ${stufen ? `seit ${datumDE(v[vor][0])}` : 'zum Vortag'} · ${mwvEuro(r[1] - v[0][1])} seit ${datumDE(v[0][0])}`;
   };
-  schieber.addEventListener('input', () => zeigen(+schieber.value));
+  schieber.addEventListener('input', () => zeigen(stufen ? stufen[+schieber.value] : +schieber.value));
   const ziehen = e => {
     const rect = svg.getBoundingClientRect(), x = (e.clientX - rect.left) / rect.width * W;
+    const kand = stufen || v.map((_, i) => i);
     let best = 0;
-    v.forEach((r, i) => { if (Math.abs(xs(r[0]) - x) < Math.abs(xs(v[best][0]) - x)) best = i; });
-    schieber.value = best; zeigen(best);
+    kand.forEach((vi, k) => { if (Math.abs(xs(v[vi][0]) - x) < Math.abs(xs(v[kand[best]][0]) - x)) best = k; });
+    schieber.value = best; zeigen(kand[best]);
   };
   svg.addEventListener('pointermove', ziehen);
   svg.addEventListener('pointerdown', ziehen);
   zeigen(v.length - 1);
+  box.querySelectorAll('[data-mwzeit]').forEach(b => b.addEventListener('click', () => { state.mwZeit = b.dataset.mwzeit; render(); }));
 }
 async function viewMarktwerte(){
   let ligen;
@@ -1869,7 +1891,8 @@ async function viewMarktwerte(){
   const vgl = d.vergleich[String(MW_TAGE[ti])];
   const vereine = [...new Map(d.spieler.map(r => [r[2], r[3] || r[2]])).entries()].sort((a, b) => a[1].localeCompare(b[1], 'de'));
   const vereinName = state.mwVerein ? ((vereine.find(([k]) => k === state.mwVerein) || [])[1] || state.mwVerein) : null;
-  const verlauf = state.mwVerein ? ((d.verlauf_vereine || {})[state.mwVerein] || null) : d.verlauf;
+  const verlaufVoll = state.mwVerein ? ((d.verlauf_vereine || {})[state.mwVerein] || null) : d.verlauf;
+  const { v: verlauf, stufen: mwvStufen } = mwvZeitraum(verlaufVoll, state.mwZeit);
   const q = state.mwQ.trim().toLowerCase();
   const rows = d.spieler.filter(r => (!state.mwPos || r[4] === state.mwPos) && (!state.mwVerein || r[2] === state.mwVerein)
     && (!q || `${r[14] || ''} ${r[1]} ${r[2]} ${r[3]}`.toLowerCase().includes(q)));
@@ -1895,7 +1918,7 @@ async function viewMarktwerte(){
       ${flop && flop[DI] < 0 ? `<div class="fact"><b>${esc(flop[1])}</b><span>Größter Verlust: −${euro(-flop[DI])}</span></div>` : ''}
     </div>
   </section>
-  ${mwVerlaufHTML(verlauf, d.liga, verlauf === d.verlauf || (verlauf[0] && d.verlauf_alt_bis && verlauf[0][0] <= d.verlauf_alt_bis) ? d.verlauf_alt_bis : null, vereinName)}
+  ${mwVerlaufHTML(verlauf, d.liga, verlauf && verlauf[0] && d.verlauf_alt_bis && verlauf[0][0] <= d.verlauf_alt_bis ? d.verlauf_alt_bis : null, vereinName, mwvStufen)}
   <section class="controls">
     <div class="field"><label for="mwLiga">Liga</label>
       <select id="mwLiga">${ligen.map(l => `<option value="${esc(l.id)}" ${l.id === state.mwLiga ? 'selected' : ''}>${esc(l.name)}</option>`).join('')}</select></div>
@@ -1923,7 +1946,7 @@ async function viewMarktwerte(){
     ${mitStat ? `<div class="note">Punkte, Ø (Punkte je Einsatz), Einsätze und Startelf: Kickbase-Saisonwerte${d.statistik ? ` nach dem ${esc(d.statistik)}. Spieltag` : ''}, je Spieler einmal nach jedem Spieltag aktualisiert. „–“ = noch nicht abgeholt.</div>` : ''}
     <div class="note">Die Liste zum Herunterladen enthält alle Spieler der Liga mit Marktwert, allen vier Differenzen${mitStat ? ' und der Saisonstatistik' : ''} (für Excel: Semikolon-getrennt).</div>
   </section>`;
-  if (verlauf) mwVerlaufBinden(verlauf);
+  if (verlauf) { mwVerlaufBinden.voll = verlaufVoll && verlaufVoll.length === verlauf.length ? verlauf : null; mwVerlaufBinden(verlauf, mwvStufen); }
   on('#mwLiga', 'change', e => { state.mwLiga = e.target.value; state.mwVerein = ''; render(); });
   on('#mwVerein', 'change', e => { state.mwVerein = e.target.value; render(); });
   on('#mwPos', 'change', e => { state.mwPos = e.target.value; render(); });
