@@ -1798,7 +1798,7 @@ function mwvGeo(v){
 }
 const mwvEuro = d => { const k = n => { const t = kurz(n); return t.endsWith('€') ? t : t + ' €'; };
   return d > 0 ? `<span class="up">+${k(d)}</span>` : d < 0 ? `<span class="down">−${k(-d)}</span>` : '±0 €'; };
-function mwVerlaufHTML(v, liga, altBis){
+function mwVerlaufHTML(v, liga, altBis, titel){
   if (!v || v.length < 2) return '';
   const { W, H, pL, pR, pT, pB, lo, hi, xs, ys } = mwvGeo(v);
   const mio = n => `${Math.round(n / 1e6).toLocaleString('de-DE')} Mio.`;
@@ -1811,7 +1811,7 @@ function mwVerlaufHTML(v, liga, altBis){
   const flaeche = `${linie}L${xs(v[v.length - 1][0]).toFixed(1)},${H - pB}L${pL},${H - pB}Z`;
   const i = v.length - 1;
   return `<section class="panel mwv" id="mwv">
-    <div class="mwv-kopf"><div><div class="eyebrow">Alle Spieler · ${esc(liga)}</div><h2>Gesamtmarktwert</h2></div>
+    <div class="mwv-kopf"><div><div class="eyebrow">${titel ? `Kader · ${esc(titel)}` : `Alle Spieler · ${esc(liga)}`}</div><h2>${titel ? 'Kaderwert' : 'Gesamtmarktwert'}</h2></div>
       <div class="mwv-wert" aria-live="polite"><small id="mwvDatum"></small><b id="mwvSumme"></b><small id="mwvDiff"></small></div></div>
     <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Verlauf des Gesamtmarktwerts">
       <defs><linearGradient id="mwvG" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--accent)" stop-opacity=".22"/><stop offset="1" stop-color="var(--accent)" stop-opacity="0"/></linearGradient></defs>
@@ -1829,7 +1829,8 @@ function mwVerlaufBinden(v){
   if (!box) return;
   const svg = box.querySelector('svg'), schieber = document.getElementById('mwvSchieber');
   const { W, xs, ys } = mwvGeo(v);
-  const mrd = n => `${(n / 1e9).toLocaleString('de-DE', { minimumFractionDigits: 3, maximumFractionDigits: 3 })} Mrd. €`;
+  const mrd = n => n >= 1e9 ? `${(n / 1e9).toLocaleString('de-DE', { minimumFractionDigits: 3, maximumFractionDigits: 3 })} Mrd. €`
+    : `${(n / 1e6).toLocaleString('de-DE', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} Mio. €`;
   const zeigen = i => {
     const r = v[i], x = xs(r[0]), y = ys(r[1]);
     const ln = document.getElementById('mwvLinie'), pt = document.getElementById('mwvPunkt');
@@ -1867,6 +1868,8 @@ async function viewMarktwerte(){
   const DI = 6 + ti;                                    // Spalte der gewählten Differenz
   const vgl = d.vergleich[String(MW_TAGE[ti])];
   const vereine = [...new Map(d.spieler.map(r => [r[2], r[3] || r[2]])).entries()].sort((a, b) => a[1].localeCompare(b[1], 'de'));
+  const vereinName = state.mwVerein ? ((vereine.find(([k]) => k === state.mwVerein) || [])[1] || state.mwVerein) : null;
+  const verlauf = state.mwVerein ? ((d.verlauf_vereine || {})[state.mwVerein] || null) : d.verlauf;
   const q = state.mwQ.trim().toLowerCase();
   const rows = d.spieler.filter(r => (!state.mwPos || r[4] === state.mwPos) && (!state.mwVerein || r[2] === state.mwVerein)
     && (!q || `${r[14] || ''} ${r[1]} ${r[2]} ${r[3]}`.toLowerCase().includes(q)));
@@ -1892,7 +1895,7 @@ async function viewMarktwerte(){
       ${flop && flop[DI] < 0 ? `<div class="fact"><b>${esc(flop[1])}</b><span>Größter Verlust: −${euro(-flop[DI])}</span></div>` : ''}
     </div>
   </section>
-  ${mwVerlaufHTML(d.verlauf, d.liga, d.verlauf_alt_bis)}
+  ${mwVerlaufHTML(verlauf, d.liga, verlauf === d.verlauf || (verlauf[0] && d.verlauf_alt_bis && verlauf[0][0] <= d.verlauf_alt_bis) ? d.verlauf_alt_bis : null, vereinName)}
   <section class="controls">
     <div class="field"><label for="mwLiga">Liga</label>
       <select id="mwLiga">${ligen.map(l => `<option value="${esc(l.id)}" ${l.id === state.mwLiga ? 'selected' : ''}>${esc(l.name)}</option>`).join('')}</select></div>
@@ -1920,7 +1923,7 @@ async function viewMarktwerte(){
     ${mitStat ? `<div class="note">Punkte, Ø (Punkte je Einsatz), Einsätze und Startelf: Kickbase-Saisonwerte${d.statistik ? ` nach dem ${esc(d.statistik)}. Spieltag` : ''}, je Spieler einmal nach jedem Spieltag aktualisiert. „–“ = noch nicht abgeholt.</div>` : ''}
     <div class="note">Die Liste zum Herunterladen enthält alle Spieler der Liga mit Marktwert, allen vier Differenzen${mitStat ? ' und der Saisonstatistik' : ''} (für Excel: Semikolon-getrennt).</div>
   </section>`;
-  if (d.verlauf) mwVerlaufBinden(d.verlauf);
+  if (verlauf) mwVerlaufBinden(verlauf);
   on('#mwLiga', 'change', e => { state.mwLiga = e.target.value; state.mwVerein = ''; render(); });
   on('#mwVerein', 'change', e => { state.mwVerein = e.target.value; render(); });
   on('#mwPos', 'change', e => { state.mwPos = e.target.value; render(); });

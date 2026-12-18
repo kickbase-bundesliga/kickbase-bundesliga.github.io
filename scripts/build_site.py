@@ -756,24 +756,43 @@ def export_marktwerte(out_dir):
                            + [st.get("tp"), st.get("ap"), st.get("e"), st.get("s"), st.get("fn") or ""])
         spieler.sort(key=lambda r: -r[5])
         # Verlauf des Gesamtmarktwerts aller Spieler der Liga: [Datum, Summe, Anzahl Spieler] je Tagesdatei
-        verlauf = []
+        verlauf, verlauf_vereine = [], {}
         for t in tage:
             tag = heute if t == stand else _mw_lesen(os.path.join(quelle, t + ".csv"))
             if tag:
                 verlauf.append([t, sum(int(z["Marktwert"]) for z in tag.values()), len(tag)])
+                je = {}
+                for z in tag.values():
+                    v = je.setdefault(z["Verein"], [0, 0])
+                    v[0] += int(z["Marktwert"])
+                    v[1] += 1
+                for k, (s, n) in je.items():
+                    verlauf_vereine.setdefault(k, []).append([t, s, n])
+        name_zu_kuerzel = {z["Vereinsname"]: z["Verein"] for z in heute.values() if z.get("Vereinsname")}
         # Aeltere Tage aus den frueheren Discord-Listen (nur Summen), vor der ersten eigenen Tagesdatei
         alt_bis = None
         alt_pfad = os.path.join(quelle, "verlauf_alt.json")
         if os.path.exists(alt_pfad):
             with open(alt_pfad, encoding="utf8") as fp:
-                alt = [r for r in json.load(fp).get("tage", []) if not verlauf or r[0] < verlauf[0][0]]
+                alt_daten = json.load(fp)
+            alt = [r for r in alt_daten.get("tage", []) if not verlauf or r[0] < verlauf[0][0]]
             if alt:
                 alt_bis = alt[-1][0]
                 verlauf = alt + verlauf
+                # je Verein: die alten Listen fuehren den Vereinsnamen ("Mannschaft") -> Kuerzel wie heute
+                vor = {}
+                for t in [r[0] for r in alt]:
+                    for vname, (s, n) in (alt_daten.get("vereine") or {}).get(t, {}).items():
+                        k = name_zu_kuerzel.get(vname)
+                        if k:
+                            vor.setdefault(k, []).append([t, s, n])
+                for k, reihe in vor.items():
+                    verlauf_vereine[k] = reihe + verlauf_vereine.get(k, [])
         os.makedirs(ziel, exist_ok=True)
         with open(os.path.join(ziel, ordner + ".json"), "w", encoding="utf8") as fp:
             json.dump({"liga": name, "stand": stand, "seit": tage[0],
                        "vergleich": {str(t): vergleich[t][0] for t in MW_TAGE}, "spieler": spieler, "verlauf": verlauf, "verlauf_alt_bis": alt_bis,
+                       "verlauf_vereine": verlauf_vereine,
                        "statistik": stat_md},
                       fp, ensure_ascii=False, separators=(",", ":"))
         # utf-8-sig + Semikolon: oeffnet sich in Excel direkt richtig

@@ -1,5 +1,5 @@
 {
- "quelle": "Fruehere Discord-Marktwertlisten (Excel 'Spielerliste', ein Abruf je Tag frueh morgens); Datum = Erstellungsdatum der Datei. Summe aller Marktwerte und Anzahl Spieler der Liga.",
+ "quelle": "Fruehere Discord-Marktwertlisten (Excel 'Spielerliste', ein Abruf je Tag frueh morgens); Datum = Erstellungsdatum der Datei. Summe aller Marktwerte und Anzahl Spieler, gesamt und je Verein.",
  "tage": [
   [
    "2026-09-01",
@@ -250,6 +250,4195 @@
    "2026-10-20",
    2949312554,
    524
+  ],
+  [
+   "2026-10-21",
+   2965452269,
+   524
   ]
- ]
+ ],
+ "vereine": {
+  "2026-09-01": {
+   "Real Madrid": [
+    518523906,
+    26
+   ],
+   "FC Barcelona": [
+    567040055,
+    26
+   ],
+   "Real Betis": [
+    223277256,
+    26
+   ],
+   "Atlético Madrid": [
+    300139343,
+    27
+   ],
+   "Villarreal CF": [
+    169742432,
+    24
+   ],
+   "Real Sociedad": [
+    108472445,
+    24
+   ],
+   "Athletic Club": [
+    122571726,
+    28
+   ],
+   "RC Celta": [
+    97237562,
+    25
+   ],
+   "Rayo Vallecano": [
+    71598268,
+    23
+   ],
+   "Deportivo Alavés": [
+    96993912,
+    24
+   ],
+   "RC Deportivo": [
+    72279458,
+    28
+   ],
+   "CA Osasuna": [
+    68426240,
+    23
+   ],
+   "Getafe CF": [
+    78025764,
+    24
+   ],
+   "RCD Espanyol": [
+    105652622,
+    27
+   ],
+   "Valencia CF": [
+    100304854,
+    27
+   ],
+   "Levante UD": [
+    60138617,
+    26
+   ],
+   "Elche CF": [
+    67767750,
+    26
+   ],
+   "Sevilla FC": [
+    76334440,
+    23
+   ],
+   "Real Racing Club": [
+    78519900,
+    22
+   ],
+   "Málaga CF": [
+    55092697,
+    27
+   ]
+  },
+  "2026-09-02": {
+   "Real Madrid": [
+    517634071,
+    26
+   ],
+   "FC Barcelona": [
+    563592659,
+    25
+   ],
+   "Real Betis": [
+    220355899,
+    24
+   ],
+   "Atlético Madrid": [
+    296750423,
+    25
+   ],
+   "Villarreal CF": [
+    168227562,
+    24
+   ],
+   "Real Sociedad": [
+    109211800,
+    24
+   ],
+   "Athletic Club": [
+    120696927,
+    26
+   ],
+   "RC Celta": [
+    95624116,
+    26
+   ],
+   "Rayo Vallecano": [
+    73320137,
+    24
+   ],
+   "RC Deportivo": [
+    70485095,
+    26
+   ],
+   "Deportivo Alavés": [
+    97273896,
+    24
+   ],
+   "CA Osasuna": [
+    68790742,
+    23
+   ],
+   "Getafe CF": [
+    81964598,
+    24
+   ],
+   "RCD Espanyol": [
+    104729124,
+    26
+   ],
+   "Valencia CF": [
+    97261736,
+    26
+   ],
+   "Levante UD": [
+    59359217,
+    24
+   ],
+   "Sevilla FC": [
+    81932584,
+    24
+   ],
+   "Elche CF": [
+    54403540,
+    23
+   ],
+   "Real Racing Club": [
+    77318527,
+    22
+   ],
+   "Málaga CF": [
+    54017248,
+    26
+   ]
+  },
+  "2026-09-03": {
+   "Real Madrid": [
+    516848207,
+    26
+   ],
+   "FC Barcelona": [
+    562866813,
+    25
+   ],
+   "Real Betis": [
+    218958724,
+    24
+   ],
+   "Atlético Madrid": [
+    295449958,
+    24
+   ],
+   "Villarreal CF": [
+    166791019,
+    24
+   ],
+   "Real Sociedad": [
+    108952251,
+    24
+   ],
+   "Athletic Club": [
+    120369174,
+    26
+   ],
+   "RC Celta": [
+    92952140,
+    26
+   ],
+   "Rayo Vallecano": [
+    72015704,
+    24
+   ],
+   "RC Deportivo": [
+    69853580,
+    26
+   ],
+   "CA Osasuna": [
+    69412671,
+    23
+   ],
+   "Getafe CF": [
+    80402995,
+    23
+   ],
+   "Deportivo Alavés": [
+    97358068,
+    24
+   ],
+   "RCD Espanyol": [
+    104202936,
+    26
+   ],
+   "Valencia CF": [
+    95187983,
+    26
+   ],
+   "Levante UD": [
+    58046448,
+    23
+   ],
+   "Sevilla FC": [
+    82223669,
+    24
+   ],
+   "Elche CF": [
+    52841755,
+    23
+   ],
+   "Real Racing Club": [
+    68815155,
+    22
+   ],
+   "Málaga CF": [
+    53576153,
+    26
+   ]
+  },
+  "2026-09-04": {
+   "Real Madrid": [
+    515738563,
+    26
+   ],
+   "FC Barcelona": [
+    572936662,
+    26
+   ],
+   "Real Betis": [
+    222043505,
+    25
+   ],
+   "Atlético Madrid": [
+    313398344,
+    25
+   ],
+   "Villarreal CF": [
+    165573002,
+    24
+   ],
+   "Real Sociedad": [
+    118268805,
+    25
+   ],
+   "Athletic Club": [
+    120053440,
+    26
+   ],
+   "RC Celta": [
+    93223501,
+    27
+   ],
+   "Rayo Vallecano": [
+    79252838,
+    26
+   ],
+   "Valencia CF": [
+    109462960,
+    28
+   ],
+   "RC Deportivo": [
+    73030259,
+    28
+   ],
+   "CA Osasuna": [
+    73297422,
+    24
+   ],
+   "Sevilla FC": [
+    100185909,
+    26
+   ],
+   "Getafe CF": [
+    80942530,
+    24
+   ],
+   "Deportivo Alavés": [
+    97232598,
+    24
+   ],
+   "RCD Espanyol": [
+    103846294,
+    26
+   ],
+   "Levante UD": [
+    61948731,
+    24
+   ],
+   "Elche CF": [
+    61552755,
+    27
+   ],
+   "Real Racing Club": [
+    73414512,
+    26
+   ],
+   "Málaga CF": [
+    58106955,
+    28
+   ]
+  },
+  "2026-09-05": {
+   "Real Madrid": [
+    514655847,
+    26
+   ],
+   "FC Barcelona": [
+    572559771,
+    26
+   ],
+   "Real Betis": [
+    220761266,
+    25
+   ],
+   "Atlético Madrid": [
+    312359772,
+    25
+   ],
+   "Villarreal CF": [
+    164173170,
+    24
+   ],
+   "Real Sociedad": [
+    117606236,
+    25
+   ],
+   "Athletic Club": [
+    119697279,
+    26
+   ],
+   "RC Celta": [
+    91091606,
+    27
+   ],
+   "Rayo Vallecano": [
+    77803879,
+    26
+   ],
+   "Valencia CF": [
+    107075145,
+    28
+   ],
+   "RC Deportivo": [
+    72585562,
+    28
+   ],
+   "CA Osasuna": [
+    73613670,
+    24
+   ],
+   "Sevilla FC": [
+    99250986,
+    26
+   ],
+   "Getafe CF": [
+    79757629,
+    24
+   ],
+   "Deportivo Alavés": [
+    97488690,
+    24
+   ],
+   "RCD Espanyol": [
+    103363586,
+    26
+   ],
+   "Levante UD": [
+    62413444,
+    23
+   ],
+   "Elche CF": [
+    60628319,
+    27
+   ],
+   "Real Racing Club": [
+    72647426,
+    26
+   ],
+   "Málaga CF": [
+    57499284,
+    28
+   ]
+  },
+  "2026-09-06": {
+   "Real Madrid": [
+    513619634,
+    26
+   ],
+   "FC Barcelona": [
+    572266069,
+    26
+   ],
+   "Real Betis": [
+    219847908,
+    25
+   ],
+   "Atlético Madrid": [
+    310868482,
+    25
+   ],
+   "Villarreal CF": [
+    162705206,
+    24
+   ],
+   "Real Sociedad": [
+    116354934,
+    25
+   ],
+   "Athletic Club": [
+    118951288,
+    26
+   ],
+   "RC Celta": [
+    88858359,
+    27
+   ],
+   "Rayo Vallecano": [
+    76006208,
+    26
+   ],
+   "Valencia CF": [
+    104253416,
+    28
+   ],
+   "RC Deportivo": [
+    72165767,
+    28
+   ],
+   "CA Osasuna": [
+    73536721,
+    24
+   ],
+   "Sevilla FC": [
+    97662858,
+    26
+   ],
+   "Getafe CF": [
+    78469425,
+    24
+   ],
+   "Deportivo Alavés": [
+    97618131,
+    24
+   ],
+   "RCD Espanyol": [
+    102885600,
+    26
+   ],
+   "Levante UD": [
+    63186918,
+    23
+   ],
+   "Elche CF": [
+    59654977,
+    27
+   ],
+   "Real Racing Club": [
+    71717850,
+    26
+   ],
+   "Málaga CF": [
+    56506465,
+    28
+   ]
+  },
+  "2026-09-07": {
+   "Real Madrid": [
+    512502018,
+    26
+   ],
+   "FC Barcelona": [
+    572192194,
+    26
+   ],
+   "Real Betis": [
+    218997332,
+    25
+   ],
+   "Atlético Madrid": [
+    309278076,
+    25
+   ],
+   "Villarreal CF": [
+    161034734,
+    24
+   ],
+   "Real Sociedad": [
+    115128295,
+    25
+   ],
+   "Athletic Club": [
+    118580593,
+    26
+   ],
+   "RC Celta": [
+    87058719,
+    27
+   ],
+   "Rayo Vallecano": [
+    74651526,
+    26
+   ],
+   "RC Deportivo": [
+    71799264,
+    28
+   ],
+   "Valencia CF": [
+    100944613,
+    28
+   ],
+   "CA Osasuna": [
+    73417792,
+    24
+   ],
+   "Getafe CF": [
+    76770319,
+    23
+   ],
+   "Deportivo Alavés": [
+    98001960,
+    24
+   ],
+   "Sevilla FC": [
+    95421197,
+    26
+   ],
+   "RCD Espanyol": [
+    102612131,
+    26
+   ],
+   "Levante UD": [
+    63850158,
+    23
+   ],
+   "Elche CF": [
+    58143799,
+    27
+   ],
+   "Real Racing Club": [
+    70830317,
+    26
+   ],
+   "Málaga CF": [
+    55591217,
+    28
+   ]
+  },
+  "2026-09-08": {
+   "Real Madrid": [
+    510691438,
+    26
+   ],
+   "FC Barcelona": [
+    571755404,
+    26
+   ],
+   "Real Betis": [
+    218370471,
+    25
+   ],
+   "Atlético Madrid": [
+    307434367,
+    25
+   ],
+   "Villarreal CF": [
+    159466120,
+    24
+   ],
+   "Real Sociedad": [
+    113751984,
+    25
+   ],
+   "Athletic Club": [
+    118649472,
+    26
+   ],
+   "RC Celta": [
+    85407480,
+    27
+   ],
+   "Rayo Vallecano": [
+    73263417,
+    26
+   ],
+   "RC Deportivo": [
+    71590863,
+    28
+   ],
+   "Valencia CF": [
+    97199124,
+    28
+   ],
+   "CA Osasuna": [
+    73389922,
+    24
+   ],
+   "Getafe CF": [
+    75571194,
+    23
+   ],
+   "Deportivo Alavés": [
+    98568101,
+    24
+   ],
+   "RCD Espanyol": [
+    102182036,
+    26
+   ],
+   "Sevilla FC": [
+    93065890,
+    26
+   ],
+   "Levante UD": [
+    64563936,
+    23
+   ],
+   "Elche CF": [
+    56377536,
+    27
+   ],
+   "Real Racing Club": [
+    70055335,
+    26
+   ],
+   "Málaga CF": [
+    54591779,
+    28
+   ]
+  },
+  "2026-09-09": {
+   "Real Madrid": [
+    509429010,
+    26
+   ],
+   "FC Barcelona": [
+    571625368,
+    26
+   ],
+   "Real Betis": [
+    218096929,
+    25
+   ],
+   "Atlético Madrid": [
+    305731874,
+    25
+   ],
+   "Villarreal CF": [
+    158107725,
+    24
+   ],
+   "Real Sociedad": [
+    113312624,
+    26
+   ],
+   "Athletic Club": [
+    119159909,
+    26
+   ],
+   "RC Celta": [
+    84250240,
+    27
+   ],
+   "Rayo Vallecano": [
+    72232137,
+    26
+   ],
+   "RC Deportivo": [
+    71824735,
+    28
+   ],
+   "CA Osasuna": [
+    73531724,
+    24
+   ],
+   "Valencia CF": [
+    93304884,
+    28
+   ],
+   "Getafe CF": [
+    74409464,
+    23
+   ],
+   "Deportivo Alavés": [
+    99358198,
+    24
+   ],
+   "RCD Espanyol": [
+    102422934,
+    27
+   ],
+   "Levante UD": [
+    65268553,
+    23
+   ],
+   "Sevilla FC": [
+    92066410,
+    27
+   ],
+   "Real Racing Club": [
+    69543191,
+    26
+   ],
+   "Elche CF": [
+    54639795,
+    27
+   ],
+   "Málaga CF": [
+    55395771,
+    29
+   ]
+  },
+  "2026-09-10": {
+   "Real Madrid": [
+    507764155,
+    26
+   ],
+   "FC Barcelona": [
+    571207298,
+    26
+   ],
+   "Real Betis": [
+    217737891,
+    25
+   ],
+   "Atlético Madrid": [
+    303760591,
+    25
+   ],
+   "Villarreal CF": [
+    156712348,
+    24
+   ],
+   "Real Sociedad": [
+    112577450,
+    26
+   ],
+   "Athletic Club": [
+    120031744,
+    26
+   ],
+   "RC Celta": [
+    83367513,
+    27
+   ],
+   "RC Deportivo": [
+    72336254,
+    28
+   ],
+   "Rayo Vallecano": [
+    71250676,
+    26
+   ],
+   "CA Osasuna": [
+    73763774,
+    24
+   ],
+   "Getafe CF": [
+    73286302,
+    23
+   ],
+   "Deportivo Alavés": [
+    100253561,
+    24
+   ],
+   "Valencia CF": [
+    89552871,
+    28
+   ],
+   "RCD Espanyol": [
+    101985622,
+    27
+   ],
+   "Levante UD": [
+    66138133,
+    23
+   ],
+   "Sevilla FC": [
+    90177401,
+    27
+   ],
+   "Real Racing Club": [
+    69427890,
+    26
+   ],
+   "Elche CF": [
+    53392446,
+    27
+   ],
+   "Málaga CF": [
+    54760748,
+    29
+   ]
+  },
+  "2026-09-11": {
+   "Real Madrid": [
+    505982924,
+    26
+   ],
+   "FC Barcelona": [
+    570479476,
+    26
+   ],
+   "Real Betis": [
+    217273795,
+    25
+   ],
+   "Atlético Madrid": [
+    301896541,
+    25
+   ],
+   "Villarreal CF": [
+    155306789,
+    24
+   ],
+   "Real Sociedad": [
+    111959481,
+    26
+   ],
+   "Athletic Club": [
+    120966992,
+    26
+   ],
+   "RC Celta": [
+    82507497,
+    27
+   ],
+   "RC Deportivo": [
+    72895581,
+    28
+   ],
+   "Rayo Vallecano": [
+    70542316,
+    26
+   ],
+   "CA Osasuna": [
+    73773077,
+    24
+   ],
+   "Getafe CF": [
+    72374380,
+    23
+   ],
+   "Deportivo Alavés": [
+    100982625,
+    24
+   ],
+   "RCD Espanyol": [
+    101462015,
+    27
+   ],
+   "Valencia CF": [
+    86599996,
+    28
+   ],
+   "Levante UD": [
+    66935612,
+    23
+   ],
+   "Sevilla FC": [
+    88740648,
+    27
+   ],
+   "Real Racing Club": [
+    69065243,
+    26
+   ],
+   "Elche CF": [
+    52367742,
+    27
+   ],
+   "Málaga CF": [
+    54157843,
+    29
+   ]
+  },
+  "2026-09-12": {
+   "Real Madrid": [
+    504017703,
+    26
+   ],
+   "FC Barcelona": [
+    569632694,
+    26
+   ],
+   "Real Betis": [
+    216461756,
+    25
+   ],
+   "Atlético Madrid": [
+    299453662,
+    25
+   ],
+   "Villarreal CF": [
+    154177470,
+    24
+   ],
+   "Real Sociedad": [
+    111615658,
+    26
+   ],
+   "Athletic Club": [
+    121685924,
+    26
+   ],
+   "RC Celta": [
+    81615931,
+    27
+   ],
+   "RC Deportivo": [
+    73337069,
+    28
+   ],
+   "Rayo Vallecano": [
+    69612376,
+    26
+   ],
+   "CA Osasuna": [
+    73185765,
+    24
+   ],
+   "Getafe CF": [
+    71603376,
+    23
+   ],
+   "Deportivo Alavés": [
+    101452743,
+    24
+   ],
+   "RCD Espanyol": [
+    100688782,
+    27
+   ],
+   "Valencia CF": [
+    83482672,
+    28
+   ],
+   "Levante UD": [
+    67449668,
+    23
+   ],
+   "Sevilla FC": [
+    87329181,
+    27
+   ],
+   "Real Racing Club": [
+    68164882,
+    26
+   ],
+   "Elche CF": [
+    51609757,
+    27
+   ],
+   "Málaga CF": [
+    53547708,
+    29
+   ]
+  },
+  "2026-09-13": {
+   "Real Madrid": [
+    502154146,
+    26
+   ],
+   "FC Barcelona": [
+    568360523,
+    26
+   ],
+   "Real Betis": [
+    215593979,
+    25
+   ],
+   "Atlético Madrid": [
+    296613766,
+    25
+   ],
+   "Villarreal CF": [
+    152955475,
+    24
+   ],
+   "Real Sociedad": [
+    111093327,
+    26
+   ],
+   "Athletic Club": [
+    122236176,
+    26
+   ],
+   "RC Celta": [
+    80772434,
+    27
+   ],
+   "RC Deportivo": [
+    73624188,
+    28
+   ],
+   "CA Osasuna": [
+    72198320,
+    24
+   ],
+   "Rayo Vallecano": [
+    68530972,
+    26
+   ],
+   "Deportivo Alavés": [
+    101553959,
+    24
+   ],
+   "Getafe CF": [
+    70775324,
+    23
+   ],
+   "RCD Espanyol": [
+    99501148,
+    27
+   ],
+   "Levante UD": [
+    67755882,
+    23
+   ],
+   "Valencia CF": [
+    79902701,
+    28
+   ],
+   "Sevilla FC": [
+    85801249,
+    27
+   ],
+   "Real Racing Club": [
+    67298265,
+    26
+   ],
+   "Elche CF": [
+    50791057,
+    27
+   ],
+   "Málaga CF": [
+    52711137,
+    29
+   ]
+  },
+  "2026-09-14": {
+   "Real Madrid": [
+    500511394,
+    26
+   ],
+   "FC Barcelona": [
+    567154847,
+    26
+   ],
+   "Real Betis": [
+    215084743,
+    25
+   ],
+   "Atlético Madrid": [
+    293682501,
+    25
+   ],
+   "Villarreal CF": [
+    151413337,
+    24
+   ],
+   "Real Sociedad": [
+    110463438,
+    26
+   ],
+   "Athletic Club": [
+    122859358,
+    26
+   ],
+   "RC Celta": [
+    79807385,
+    27
+   ],
+   "RC Deportivo": [
+    73829332,
+    28
+   ],
+   "CA Osasuna": [
+    70702964,
+    24
+   ],
+   "Rayo Vallecano": [
+    67268462,
+    26
+   ],
+   "Deportivo Alavés": [
+    101522878,
+    24
+   ],
+   "Getafe CF": [
+    69564822,
+    23
+   ],
+   "RCD Espanyol": [
+    97740879,
+    27
+   ],
+   "Levante UD": [
+    68126335,
+    23
+   ],
+   "Sevilla FC": [
+    84505728,
+    27
+   ],
+   "Valencia CF": [
+    76141737,
+    28
+   ],
+   "Real Racing Club": [
+    66438373,
+    26
+   ],
+   "Elche CF": [
+    49824768,
+    27
+   ],
+   "Málaga CF": [
+    51682774,
+    29
+   ]
+  },
+  "2026-09-15": {
+   "Real Madrid": [
+    499301020,
+    26
+   ],
+   "FC Barcelona": [
+    566690330,
+    26
+   ],
+   "Real Betis": [
+    214863043,
+    25
+   ],
+   "Atlético Madrid": [
+    292068104,
+    25
+   ],
+   "Villarreal CF": [
+    149949323,
+    24
+   ],
+   "Real Sociedad": [
+    109951689,
+    26
+   ],
+   "Athletic Club": [
+    124024590,
+    26
+   ],
+   "RC Celta": [
+    79120015,
+    27
+   ],
+   "RC Deportivo": [
+    75599274,
+    28
+   ],
+   "CA Osasuna": [
+    69793867,
+    24
+   ],
+   "Deportivo Alavés": [
+    102030746,
+    24
+   ],
+   "Rayo Vallecano": [
+    66631581,
+    26
+   ],
+   "Getafe CF": [
+    68904695,
+    23
+   ],
+   "RCD Espanyol": [
+    97069692,
+    27
+   ],
+   "Levante UD": [
+    69074625,
+    23
+   ],
+   "Sevilla FC": [
+    83744731,
+    27
+   ],
+   "Valencia CF": [
+    72938727,
+    28
+   ],
+   "Real Racing Club": [
+    66580139,
+    26
+   ],
+   "Elche CF": [
+    49884547,
+    27
+   ],
+   "Málaga CF": [
+    50967392,
+    29
+   ]
+  },
+  "2026-09-16": {
+   "Real Madrid": [
+    498938916,
+    26
+   ],
+   "FC Barcelona": [
+    566792251,
+    26
+   ],
+   "Real Betis": [
+    214987567,
+    25
+   ],
+   "Atlético Madrid": [
+    291327781,
+    25
+   ],
+   "Villarreal CF": [
+    149976953,
+    24
+   ],
+   "Real Sociedad": [
+    109946161,
+    26
+   ],
+   "Athletic Club": [
+    125534898,
+    27
+   ],
+   "RC Celta": [
+    78990696,
+    27
+   ],
+   "RC Deportivo": [
+    76052713,
+    28
+   ],
+   "CA Osasuna": [
+    68391997,
+    24
+   ],
+   "Deportivo Alavés": [
+    102412895,
+    24
+   ],
+   "Getafe CF": [
+    67887988,
+    23
+   ],
+   "Rayo Vallecano": [
+    66194733,
+    26
+   ],
+   "RCD Espanyol": [
+    95876413,
+    27
+   ],
+   "Levante UD": [
+    69781396,
+    23
+   ],
+   "Sevilla FC": [
+    83446996,
+    27
+   ],
+   "Real Racing Club": [
+    66317456,
+    26
+   ],
+   "Valencia CF": [
+    71005130,
+    28
+   ],
+   "Elche CF": [
+    49397901,
+    27
+   ],
+   "Málaga CF": [
+    50501232,
+    29
+   ]
+  },
+  "2026-09-17": {
+   "Real Madrid": [
+    498527288,
+    26
+   ],
+   "FC Barcelona": [
+    566629074,
+    26
+   ],
+   "Real Betis": [
+    215193218,
+    25
+   ],
+   "Atlético Madrid": [
+    290937614,
+    25
+   ],
+   "Villarreal CF": [
+    150229688,
+    24
+   ],
+   "Real Sociedad": [
+    109807236,
+    26
+   ],
+   "Athletic Club": [
+    126506931,
+    27
+   ],
+   "RC Celta": [
+    78902969,
+    27
+   ],
+   "RC Deportivo": [
+    76617004,
+    28
+   ],
+   "CA Osasuna": [
+    66859114,
+    24
+   ],
+   "Deportivo Alavés": [
+    102805819,
+    24
+   ],
+   "Getafe CF": [
+    66842681,
+    23
+   ],
+   "Rayo Vallecano": [
+    66019602,
+    26
+   ],
+   "RCD Espanyol": [
+    94625631,
+    27
+   ],
+   "Levante UD": [
+    70489575,
+    23
+   ],
+   "Sevilla FC": [
+    83298613,
+    27
+   ],
+   "Real Racing Club": [
+    66181697,
+    26
+   ],
+   "Valencia CF": [
+    70003271,
+    29
+   ],
+   "Elche CF": [
+    48853938,
+    27
+   ],
+   "Málaga CF": [
+    50029421,
+    29
+   ]
+  },
+  "2026-09-18": {
+   "Real Madrid": [
+    498178600,
+    26
+   ],
+   "FC Barcelona": [
+    566381835,
+    26
+   ],
+   "Real Betis": [
+    214842802,
+    25
+   ],
+   "Atlético Madrid": [
+    290770493,
+    25
+   ],
+   "Villarreal CF": [
+    150492902,
+    24
+   ],
+   "Real Sociedad": [
+    109095908,
+    26
+   ],
+   "Athletic Club": [
+    127295758,
+    27
+   ],
+   "RC Celta": [
+    78788593,
+    27
+   ],
+   "RC Deportivo": [
+    76187634,
+    27
+   ],
+   "CA Osasuna": [
+    65569510,
+    24
+   ],
+   "Deportivo Alavés": [
+    102974946,
+    24
+   ],
+   "Getafe CF": [
+    65592257,
+    23
+   ],
+   "RCD Espanyol": [
+    93436657,
+    27
+   ],
+   "Rayo Vallecano": [
+    65818579,
+    26
+   ],
+   "Levante UD": [
+    70903349,
+    23
+   ],
+   "Sevilla FC": [
+    83279240,
+    27
+   ],
+   "Real Racing Club": [
+    66239718,
+    26
+   ],
+   "Valencia CF": [
+    68456809,
+    29
+   ],
+   "Málaga CF": [
+    49495257,
+    29
+   ],
+   "Elche CF": [
+    48374426,
+    27
+   ]
+  },
+  "2026-09-19": {
+   "Real Madrid": [
+    497887019,
+    26
+   ],
+   "FC Barcelona": [
+    565770483,
+    26
+   ],
+   "Real Betis": [
+    214435524,
+    25
+   ],
+   "Atlético Madrid": [
+    290366876,
+    25
+   ],
+   "Villarreal CF": [
+    150435250,
+    24
+   ],
+   "Real Sociedad": [
+    108307909,
+    26
+   ],
+   "Athletic Club": [
+    127867487,
+    27
+   ],
+   "RC Celta": [
+    78427175,
+    27
+   ],
+   "RC Deportivo": [
+    76256732,
+    27
+   ],
+   "CA Osasuna": [
+    64491904,
+    24
+   ],
+   "Deportivo Alavés": [
+    102853624,
+    24
+   ],
+   "Getafe CF": [
+    64678196,
+    23
+   ],
+   "RCD Espanyol": [
+    92365226,
+    27
+   ],
+   "Rayo Vallecano": [
+    66123819,
+    26
+   ],
+   "Levante UD": [
+    71217545,
+    23
+   ],
+   "Sevilla FC": [
+    83329258,
+    27
+   ],
+   "Real Racing Club": [
+    66136197,
+    26
+   ],
+   "Valencia CF": [
+    67025897,
+    29
+   ],
+   "Málaga CF": [
+    49074417,
+    29
+   ],
+   "Elche CF": [
+    48087615,
+    27
+   ]
+  },
+  "2026-09-20": {
+   "Real Madrid": [
+    498076785,
+    26
+   ],
+   "FC Barcelona": [
+    565783285,
+    26
+   ],
+   "Real Betis": [
+    214478235,
+    25
+   ],
+   "Atlético Madrid": [
+    290126262,
+    25
+   ],
+   "Villarreal CF": [
+    150876091,
+    24
+   ],
+   "Real Sociedad": [
+    107557474,
+    26
+   ],
+   "Athletic Club": [
+    128550779,
+    27
+   ],
+   "RC Celta": [
+    78446106,
+    27
+   ],
+   "RC Deportivo": [
+    76698657,
+    27
+   ],
+   "CA Osasuna": [
+    63720421,
+    24
+   ],
+   "Deportivo Alavés": [
+    102766549,
+    24
+   ],
+   "Getafe CF": [
+    64059935,
+    23
+   ],
+   "RCD Espanyol": [
+    91504144,
+    27
+   ],
+   "Rayo Vallecano": [
+    66640012,
+    26
+   ],
+   "Levante UD": [
+    71584003,
+    23
+   ],
+   "Sevilla FC": [
+    83432240,
+    27
+   ],
+   "Real Racing Club": [
+    66161619,
+    26
+   ],
+   "Valencia CF": [
+    66115307,
+    29
+   ],
+   "Málaga CF": [
+    48706160,
+    29
+   ],
+   "Elche CF": [
+    48170109,
+    27
+   ]
+  },
+  "2026-09-21": {
+   "Real Madrid": [
+    497837726,
+    26
+   ],
+   "FC Barcelona": [
+    566161484,
+    26
+   ],
+   "Real Betis": [
+    214933440,
+    25
+   ],
+   "Atlético Madrid": [
+    290087085,
+    25
+   ],
+   "Villarreal CF": [
+    151275940,
+    24
+   ],
+   "Real Sociedad": [
+    106799949,
+    26
+   ],
+   "Athletic Club": [
+    129547858,
+    27
+   ],
+   "RC Celta": [
+    78803750,
+    27
+   ],
+   "RC Deportivo": [
+    77512079,
+    27
+   ],
+   "CA Osasuna": [
+    62946290,
+    24
+   ],
+   "Deportivo Alavés": [
+    102716165,
+    24
+   ],
+   "Getafe CF": [
+    63623217,
+    23
+   ],
+   "RCD Espanyol": [
+    90323696,
+    27
+   ],
+   "Rayo Vallecano": [
+    67138971,
+    26
+   ],
+   "Levante UD": [
+    71982245,
+    23
+   ],
+   "Sevilla FC": [
+    83844942,
+    27
+   ],
+   "Real Racing Club": [
+    66179490,
+    26
+   ],
+   "Valencia CF": [
+    65481290,
+    29
+   ],
+   "Málaga CF": [
+    48081082,
+    29
+   ],
+   "Elche CF": [
+    48397646,
+    27
+   ]
+  },
+  "2026-09-22": {
+   "Real Madrid": [
+    497761581,
+    26
+   ],
+   "FC Barcelona": [
+    566570076,
+    26
+   ],
+   "Real Betis": [
+    215783990,
+    25
+   ],
+   "Atlético Madrid": [
+    289988989,
+    25
+   ],
+   "Villarreal CF": [
+    152338933,
+    24
+   ],
+   "Real Sociedad": [
+    106472532,
+    26
+   ],
+   "Athletic Club": [
+    130822451,
+    27
+   ],
+   "RC Celta": [
+    79350879,
+    27
+   ],
+   "RC Deportivo": [
+    78470966,
+    27
+   ],
+   "CA Osasuna": [
+    62435667,
+    24
+   ],
+   "Deportivo Alavés": [
+    102901750,
+    24
+   ],
+   "Getafe CF": [
+    63616013,
+    23
+   ],
+   "RCD Espanyol": [
+    89345412,
+    27
+   ],
+   "Rayo Vallecano": [
+    67906345,
+    26
+   ],
+   "Levante UD": [
+    72444126,
+    23
+   ],
+   "Sevilla FC": [
+    84578129,
+    27
+   ],
+   "Real Racing Club": [
+    66232497,
+    26
+   ],
+   "Valencia CF": [
+    64888234,
+    29
+   ],
+   "Málaga CF": [
+    47571921,
+    29
+   ],
+   "Elche CF": [
+    49069051,
+    27
+   ]
+  },
+  "2026-09-23": {
+   "Real Madrid": [
+    498032983,
+    26
+   ],
+   "FC Barcelona": [
+    566809083,
+    26
+   ],
+   "Real Betis": [
+    216612260,
+    25
+   ],
+   "Atlético Madrid": [
+    290666323,
+    25
+   ],
+   "Villarreal CF": [
+    154058650,
+    24
+   ],
+   "Real Sociedad": [
+    106659306,
+    26
+   ],
+   "Athletic Club": [
+    132275243,
+    27
+   ],
+   "RC Celta": [
+    80238703,
+    27
+   ],
+   "RC Deportivo": [
+    79554919,
+    27
+   ],
+   "CA Osasuna": [
+    62694112,
+    25
+   ],
+   "Deportivo Alavés": [
+    103093442,
+    24
+   ],
+   "Getafe CF": [
+    63768034,
+    23
+   ],
+   "RCD Espanyol": [
+    88928752,
+    27
+   ],
+   "Rayo Vallecano": [
+    68819386,
+    26
+   ],
+   "Levante UD": [
+    72994761,
+    23
+   ],
+   "Sevilla FC": [
+    85296178,
+    27
+   ],
+   "Real Racing Club": [
+    66403539,
+    26
+   ],
+   "Valencia CF": [
+    64950801,
+    30
+   ],
+   "Málaga CF": [
+    47086247,
+    29
+   ],
+   "Elche CF": [
+    49883076,
+    27
+   ]
+  },
+  "2026-09-24": {
+   "Real Madrid": [
+    497267316,
+    26
+   ],
+   "FC Barcelona": [
+    567438494,
+    26
+   ],
+   "Real Betis": [
+    217448586,
+    25
+   ],
+   "Atlético Madrid": [
+    291368216,
+    25
+   ],
+   "Villarreal CF": [
+    155880967,
+    24
+   ],
+   "Real Sociedad": [
+    107008084,
+    26
+   ],
+   "Athletic Club": [
+    133657796,
+    27
+   ],
+   "RC Celta": [
+    81195590,
+    27
+   ],
+   "RC Deportivo": [
+    80436953,
+    27
+   ],
+   "CA Osasuna": [
+    62624920,
+    25
+   ],
+   "Deportivo Alavés": [
+    103201738,
+    24
+   ],
+   "Getafe CF": [
+    63913009,
+    23
+   ],
+   "RCD Espanyol": [
+    88312787,
+    27
+   ],
+   "Rayo Vallecano": [
+    69688022,
+    26
+   ],
+   "Levante UD": [
+    73372769,
+    23
+   ],
+   "Sevilla FC": [
+    85985355,
+    27
+   ],
+   "Real Racing Club": [
+    66558454,
+    26
+   ],
+   "Valencia CF": [
+    64831764,
+    30
+   ],
+   "Málaga CF": [
+    46480365,
+    29
+   ],
+   "Elche CF": [
+    50707647,
+    27
+   ]
+  },
+  "2026-09-25": {
+   "Real Madrid": [
+    496111637,
+    26
+   ],
+   "FC Barcelona": [
+    568086934,
+    26
+   ],
+   "Real Betis": [
+    218202944,
+    25
+   ],
+   "Atlético Madrid": [
+    292043559,
+    25
+   ],
+   "Villarreal CF": [
+    157297076,
+    24
+   ],
+   "Real Sociedad": [
+    107300620,
+    26
+   ],
+   "Athletic Club": [
+    134719521,
+    27
+   ],
+   "RC Celta": [
+    81958032,
+    27
+   ],
+   "RC Deportivo": [
+    80841174,
+    27
+   ],
+   "CA Osasuna": [
+    62482129,
+    25
+   ],
+   "Deportivo Alavés": [
+    103409329,
+    25
+   ],
+   "Getafe CF": [
+    63973474,
+    23
+   ],
+   "RCD Espanyol": [
+    87356542,
+    27
+   ],
+   "Rayo Vallecano": [
+    70426750,
+    26
+   ],
+   "Levante UD": [
+    73379057,
+    23
+   ],
+   "Sevilla FC": [
+    86629251,
+    27
+   ],
+   "Real Racing Club": [
+    66524604,
+    26
+   ],
+   "Valencia CF": [
+    64663124,
+    30
+   ],
+   "Málaga CF": [
+    46278301,
+    30
+   ],
+   "Elche CF": [
+    51360527,
+    27
+   ]
+  },
+  "2026-09-26": {
+   "Real Madrid": [
+    494928319,
+    26
+   ],
+   "FC Barcelona": [
+    567941254,
+    26
+   ],
+   "Real Betis": [
+    218468554,
+    25
+   ],
+   "Atlético Madrid": [
+    292667833,
+    25
+   ],
+   "Villarreal CF": [
+    157896354,
+    24
+   ],
+   "Real Sociedad": [
+    107511740,
+    26
+   ],
+   "Athletic Club": [
+    135477574,
+    27
+   ],
+   "RC Celta": [
+    82450689,
+    27
+   ],
+   "RC Deportivo": [
+    80285216,
+    27
+   ],
+   "CA Osasuna": [
+    61938987,
+    25
+   ],
+   "Deportivo Alavés": [
+    102507808,
+    25
+   ],
+   "Getafe CF": [
+    63983984,
+    23
+   ],
+   "RCD Espanyol": [
+    86368438,
+    27
+   ],
+   "Rayo Vallecano": [
+    70981537,
+    26
+   ],
+   "Levante UD": [
+    73063851,
+    23
+   ],
+   "Sevilla FC": [
+    87066752,
+    27
+   ],
+   "Real Racing Club": [
+    66438193,
+    26
+   ],
+   "Valencia CF": [
+    64158253,
+    30
+   ],
+   "Málaga CF": [
+    45501554,
+    30
+   ],
+   "Elche CF": [
+    51584854,
+    27
+   ]
+  },
+  "2026-09-27": {
+   "Real Madrid": [
+    493577379,
+    26
+   ],
+   "FC Barcelona": [
+    567245090,
+    26
+   ],
+   "Real Betis": [
+    218354044,
+    25
+   ],
+   "Atlético Madrid": [
+    293057144,
+    25
+   ],
+   "Villarreal CF": [
+    157876277,
+    24
+   ],
+   "Real Sociedad": [
+    107744172,
+    26
+   ],
+   "Athletic Club": [
+    135955122,
+    27
+   ],
+   "RC Celta": [
+    82378404,
+    27
+   ],
+   "RC Deportivo": [
+    79337883,
+    27
+   ],
+   "CA Osasuna": [
+    61136367,
+    25
+   ],
+   "Deportivo Alavés": [
+    101265149,
+    25
+   ],
+   "Getafe CF": [
+    64076601,
+    23
+   ],
+   "RCD Espanyol": [
+    85356998,
+    27
+   ],
+   "Rayo Vallecano": [
+    71342971,
+    26
+   ],
+   "Levante UD": [
+    72279786,
+    23
+   ],
+   "Sevilla FC": [
+    87453803,
+    27
+   ],
+   "Real Racing Club": [
+    66250117,
+    26
+   ],
+   "Valencia CF": [
+    63297027,
+    30
+   ],
+   "Málaga CF": [
+    44524348,
+    30
+   ],
+   "Elche CF": [
+    51471774,
+    27
+   ]
+  },
+  "2026-09-28": {
+   "Real Madrid": [
+    491578894,
+    26
+   ],
+   "FC Barcelona": [
+    566126471,
+    26
+   ],
+   "Real Betis": [
+    217215715,
+    25
+   ],
+   "Atlético Madrid": [
+    293260687,
+    25
+   ],
+   "Villarreal CF": [
+    157326699,
+    24
+   ],
+   "Real Sociedad": [
+    107850740,
+    26
+   ],
+   "Athletic Club": [
+    136126968,
+    27
+   ],
+   "RC Celta": [
+    82398736,
+    27
+   ],
+   "CA Osasuna": [
+    60192132,
+    25
+   ],
+   "RC Deportivo": [
+    78484039,
+    27
+   ],
+   "Deportivo Alavés": [
+    99867408,
+    25
+   ],
+   "Getafe CF": [
+    63980392,
+    23
+   ],
+   "RCD Espanyol": [
+    84006366,
+    27
+   ],
+   "Rayo Vallecano": [
+    71285915,
+    26
+   ],
+   "Levante UD": [
+    71302380,
+    23
+   ],
+   "Sevilla FC": [
+    87754068,
+    27
+   ],
+   "Real Racing Club": [
+    66056289,
+    26
+   ],
+   "Valencia CF": [
+    62220252,
+    30
+   ],
+   "Málaga CF": [
+    43221148,
+    30
+   ],
+   "Elche CF": [
+    51173258,
+    27
+   ]
+  },
+  "2026-09-29": {
+   "Real Madrid": [
+    491485229,
+    28
+   ],
+   "FC Barcelona": [
+    565628790,
+    26
+   ],
+   "Real Betis": [
+    216225381,
+    25
+   ],
+   "Atlético Madrid": [
+    293965056,
+    25
+   ],
+   "Villarreal CF": [
+    157265408,
+    24
+   ],
+   "Real Sociedad": [
+    108265379,
+    26
+   ],
+   "Athletic Club": [
+    136426202,
+    27
+   ],
+   "RC Celta": [
+    83050666,
+    27
+   ],
+   "CA Osasuna": [
+    59307205,
+    25
+   ],
+   "RC Deportivo": [
+    77840314,
+    27
+   ],
+   "Getafe CF": [
+    63871960,
+    23
+   ],
+   "RCD Espanyol": [
+    82621782,
+    27
+   ],
+   "Deportivo Alavés": [
+    98871301,
+    25
+   ],
+   "Rayo Vallecano": [
+    71482602,
+    26
+   ],
+   "Levante UD": [
+    70623034,
+    23
+   ],
+   "Sevilla FC": [
+    88071539,
+    27
+   ],
+   "Real Racing Club": [
+    66560970,
+    27
+   ],
+   "Valencia CF": [
+    61698490,
+    30
+   ],
+   "Málaga CF": [
+    42060631,
+    30
+   ],
+   "Elche CF": [
+    51059060,
+    27
+   ]
+  },
+  "2026-09-30": {
+   "Real Madrid": [
+    490302431,
+    28
+   ],
+   "FC Barcelona": [
+    565603940,
+    26
+   ],
+   "Real Betis": [
+    216274077,
+    25
+   ],
+   "Atlético Madrid": [
+    295029820,
+    25
+   ],
+   "Villarreal CF": [
+    156756048,
+    24
+   ],
+   "Real Sociedad": [
+    108799291,
+    26
+   ],
+   "Athletic Club": [
+    136440246,
+    27
+   ],
+   "RC Celta": [
+    83428297,
+    27
+   ],
+   "CA Osasuna": [
+    58517435,
+    25
+   ],
+   "RC Deportivo": [
+    76770964,
+    27
+   ],
+   "Getafe CF": [
+    63781999,
+    23
+   ],
+   "RCD Espanyol": [
+    81301653,
+    27
+   ],
+   "Rayo Vallecano": [
+    71342025,
+    26
+   ],
+   "Levante UD": [
+    69829547,
+    23
+   ],
+   "Deportivo Alavés": [
+    97686094,
+    25
+   ],
+   "Sevilla FC": [
+    88272100,
+    27
+   ],
+   "Real Racing Club": [
+    66586516,
+    27
+   ],
+   "Valencia CF": [
+    61111426,
+    30
+   ],
+   "Málaga CF": [
+    40933460,
+    30
+   ],
+   "Elche CF": [
+    50741152,
+    27
+   ]
+  },
+  "2026-10-01": {
+   "Real Madrid": [
+    489237349,
+    28
+   ],
+   "FC Barcelona": [
+    565851544,
+    26
+   ],
+   "Real Betis": [
+    216472940,
+    25
+   ],
+   "Atlético Madrid": [
+    295708149,
+    25
+   ],
+   "Real Sociedad": [
+    109339880,
+    26
+   ],
+   "Athletic Club": [
+    136494793,
+    27
+   ],
+   "Villarreal CF": [
+    155744328,
+    24
+   ],
+   "RC Celta": [
+    83876685,
+    27
+   ],
+   "CA Osasuna": [
+    57813796,
+    25
+   ],
+   "RC Deportivo": [
+    75818194,
+    27
+   ],
+   "Getafe CF": [
+    63383352,
+    23
+   ],
+   "RCD Espanyol": [
+    79975207,
+    27
+   ],
+   "Rayo Vallecano": [
+    71507408,
+    26
+   ],
+   "Levante UD": [
+    68816480,
+    23
+   ],
+   "Sevilla FC": [
+    88299813,
+    27
+   ],
+   "Deportivo Alavés": [
+    96143073,
+    25
+   ],
+   "Real Racing Club": [
+    66522264,
+    27
+   ],
+   "Valencia CF": [
+    60489370,
+    30
+   ],
+   "Málaga CF": [
+    39927031,
+    30
+   ],
+   "Elche CF": [
+    49983808,
+    27
+   ]
+  },
+  "2026-10-02": {
+   "Real Madrid": [
+    489074177,
+    28
+   ],
+   "FC Barcelona": [
+    566094478,
+    26
+   ],
+   "Real Betis": [
+    216465397,
+    25
+   ],
+   "Atlético Madrid": [
+    296541276,
+    25
+   ],
+   "Real Sociedad": [
+    109939948,
+    26
+   ],
+   "Athletic Club": [
+    136183756,
+    27
+   ],
+   "Villarreal CF": [
+    155189611,
+    24
+   ],
+   "RC Celta": [
+    84283659,
+    27
+   ],
+   "CA Osasuna": [
+    57658389,
+    25
+   ],
+   "RC Deportivo": [
+    75280811,
+    27
+   ],
+   "Getafe CF": [
+    62938831,
+    23
+   ],
+   "RCD Espanyol": [
+    78964256,
+    27
+   ],
+   "Rayo Vallecano": [
+    71999729,
+    26
+   ],
+   "Levante UD": [
+    67860246,
+    23
+   ],
+   "Sevilla FC": [
+    88350597,
+    27
+   ],
+   "Deportivo Alavés": [
+    94810831,
+    25
+   ],
+   "Real Racing Club": [
+    66269727,
+    27
+   ],
+   "Valencia CF": [
+    60417423,
+    30
+   ],
+   "Málaga CF": [
+    39086754,
+    30
+   ],
+   "Elche CF": [
+    49307945,
+    27
+   ]
+  },
+  "2026-10-03": {
+   "Real Madrid": [
+    488888224,
+    28
+   ],
+   "FC Barcelona": [
+    566986695,
+    26
+   ],
+   "Real Betis": [
+    216652816,
+    25
+   ],
+   "Atlético Madrid": [
+    297621027,
+    25
+   ],
+   "Real Sociedad": [
+    110527791,
+    26
+   ],
+   "Athletic Club": [
+    136150705,
+    27
+   ],
+   "Villarreal CF": [
+    154980887,
+    24
+   ],
+   "RC Celta": [
+    84592709,
+    27
+   ],
+   "CA Osasuna": [
+    57642683,
+    25
+   ],
+   "Getafe CF": [
+    62780648,
+    23
+   ],
+   "RCD Espanyol": [
+    78238439,
+    27
+   ],
+   "RC Deportivo": [
+    74812888,
+    27
+   ],
+   "Rayo Vallecano": [
+    72732902,
+    26
+   ],
+   "Levante UD": [
+    67355278,
+    23
+   ],
+   "Sevilla FC": [
+    88292086,
+    27
+   ],
+   "Deportivo Alavés": [
+    93901181,
+    25
+   ],
+   "Real Racing Club": [
+    66012684,
+    27
+   ],
+   "Valencia CF": [
+    60388117,
+    30
+   ],
+   "Málaga CF": [
+    38601776,
+    30
+   ],
+   "Elche CF": [
+    49070018,
+    27
+   ]
+  },
+  "2026-10-04": {
+   "Real Madrid": [
+    489008630,
+    28
+   ],
+   "FC Barcelona": [
+    567875254,
+    26
+   ],
+   "Real Betis": [
+    217043437,
+    25
+   ],
+   "Atlético Madrid": [
+    298052480,
+    25
+   ],
+   "Real Sociedad": [
+    111047817,
+    26
+   ],
+   "Athletic Club": [
+    136124333,
+    27
+   ],
+   "Villarreal CF": [
+    154434042,
+    24
+   ],
+   "RC Celta": [
+    84770785,
+    27
+   ],
+   "CA Osasuna": [
+    57609398,
+    25
+   ],
+   "Getafe CF": [
+    62719818,
+    23
+   ],
+   "RCD Espanyol": [
+    77730140,
+    27
+   ],
+   "Rayo Vallecano": [
+    73406431,
+    26
+   ],
+   "RC Deportivo": [
+    74572344,
+    27
+   ],
+   "Levante UD": [
+    66963408,
+    23
+   ],
+   "Sevilla FC": [
+    88308081,
+    27
+   ],
+   "Deportivo Alavés": [
+    93324845,
+    25
+   ],
+   "Real Racing Club": [
+    66119106,
+    27
+   ],
+   "Valencia CF": [
+    60296427,
+    30
+   ],
+   "Málaga CF": [
+    38150047,
+    30
+   ],
+   "Elche CF": [
+    48998392,
+    27
+   ]
+  },
+  "2026-10-05": {
+   "Real Madrid": [
+    489858263,
+    28
+   ],
+   "FC Barcelona": [
+    568551309,
+    26
+   ],
+   "Real Betis": [
+    217468662,
+    25
+   ],
+   "Atlético Madrid": [
+    298726780,
+    25
+   ],
+   "Real Sociedad": [
+    110955561,
+    26
+   ],
+   "Athletic Club": [
+    135625090,
+    27
+   ],
+   "Villarreal CF": [
+    154515788,
+    24
+   ],
+   "RC Celta": [
+    84831819,
+    27
+   ],
+   "CA Osasuna": [
+    57721464,
+    25
+   ],
+   "Getafe CF": [
+    62653108,
+    23
+   ],
+   "RCD Espanyol": [
+    77072392,
+    27
+   ],
+   "Rayo Vallecano": [
+    74154969,
+    26
+   ],
+   "RC Deportivo": [
+    74295385,
+    27
+   ],
+   "Levante UD": [
+    66606706,
+    23
+   ],
+   "Sevilla FC": [
+    88397365,
+    27
+   ],
+   "Deportivo Alavés": [
+    93165765,
+    25
+   ],
+   "Real Racing Club": [
+    66260248,
+    27
+   ],
+   "Valencia CF": [
+    60278936,
+    30
+   ],
+   "Málaga CF": [
+    37768488,
+    30
+   ],
+   "Elche CF": [
+    48740705,
+    27
+   ]
+  },
+  "2026-10-06": {
+   "Real Madrid": [
+    490730667,
+    28
+   ],
+   "FC Barcelona": [
+    568946961,
+    26
+   ],
+   "Real Betis": [
+    218275877,
+    25
+   ],
+   "Atlético Madrid": [
+    299354669,
+    25
+   ],
+   "Real Sociedad": [
+    111312677,
+    26
+   ],
+   "Athletic Club": [
+    135073181,
+    27
+   ],
+   "Villarreal CF": [
+    154383236,
+    24
+   ],
+   "RC Celta": [
+    84987073,
+    27
+   ],
+   "CA Osasuna": [
+    58075895,
+    25
+   ],
+   "RCD Espanyol": [
+    76625440,
+    27
+   ],
+   "Getafe CF": [
+    62739154,
+    23
+   ],
+   "Rayo Vallecano": [
+    74875770,
+    26
+   ],
+   "Levante UD": [
+    66439424,
+    23
+   ],
+   "Sevilla FC": [
+    87885147,
+    27
+   ],
+   "RC Deportivo": [
+    74240325,
+    27
+   ],
+   "Deportivo Alavés": [
+    93071221,
+    25
+   ],
+   "Real Racing Club": [
+    66307007,
+    27
+   ],
+   "Valencia CF": [
+    59942148,
+    30
+   ],
+   "Elche CF": [
+    48460262,
+    27
+   ],
+   "Málaga CF": [
+    37679401,
+    30
+   ]
+  },
+  "2026-10-07": {
+   "Real Madrid": [
+    491091252,
+    28
+   ],
+   "FC Barcelona": [
+    569980946,
+    26
+   ],
+   "Real Betis": [
+    219042740,
+    25
+   ],
+   "Atlético Madrid": [
+    299883879,
+    25
+   ],
+   "Real Sociedad": [
+    111829106,
+    26
+   ],
+   "Athletic Club": [
+    135312011,
+    27
+   ],
+   "Villarreal CF": [
+    153823397,
+    24
+   ],
+   "RC Celta": [
+    85679699,
+    27
+   ],
+   "CA Osasuna": [
+    58585997,
+    25
+   ],
+   "RCD Espanyol": [
+    76077174,
+    27
+   ],
+   "Getafe CF": [
+    62804876,
+    23
+   ],
+   "Rayo Vallecano": [
+    75472519,
+    26
+   ],
+   "Levante UD": [
+    66046774,
+    23
+   ],
+   "Sevilla FC": [
+    87664423,
+    27
+   ],
+   "RC Deportivo": [
+    73824799,
+    27
+   ],
+   "Deportivo Alavés": [
+    93219177,
+    25
+   ],
+   "Real Racing Club": [
+    66543543,
+    27
+   ],
+   "Valencia CF": [
+    59721859,
+    30
+   ],
+   "Elche CF": [
+    48308878,
+    27
+   ],
+   "Málaga CF": [
+    37557235,
+    30
+   ]
+  },
+  "2026-10-08": {
+   "Real Madrid": [
+    491257544,
+    28
+   ],
+   "FC Barcelona": [
+    570852752,
+    26
+   ],
+   "Real Betis": [
+    219030901,
+    25
+   ],
+   "Atlético Madrid": [
+    299886308,
+    25
+   ],
+   "Real Sociedad": [
+    111917651,
+    26
+   ],
+   "Athletic Club": [
+    135197900,
+    27
+   ],
+   "Villarreal CF": [
+    153894975,
+    24
+   ],
+   "RC Celta": [
+    86089875,
+    27
+   ],
+   "CA Osasuna": [
+    59119225,
+    25
+   ],
+   "RCD Espanyol": [
+    75546029,
+    27
+   ],
+   "Getafe CF": [
+    62987796,
+    23
+   ],
+   "Rayo Vallecano": [
+    75997021,
+    26
+   ],
+   "Levante UD": [
+    65670730,
+    23
+   ],
+   "Sevilla FC": [
+    87660642,
+    27
+   ],
+   "Deportivo Alavés": [
+    92987315,
+    25
+   ],
+   "RC Deportivo": [
+    73446551,
+    27
+   ],
+   "Real Racing Club": [
+    66593086,
+    27
+   ],
+   "Valencia CF": [
+    59736085,
+    30
+   ],
+   "Elche CF": [
+    48255708,
+    27
+   ],
+   "Málaga CF": [
+    37344355,
+    30
+   ]
+  },
+  "2026-10-09": {
+   "Real Madrid": [
+    490926093,
+    28
+   ],
+   "FC Barcelona": [
+    571231215,
+    26
+   ],
+   "Real Betis": [
+    218669890,
+    25
+   ],
+   "Atlético Madrid": [
+    300336334,
+    25
+   ],
+   "Real Sociedad": [
+    112016962,
+    26
+   ],
+   "Athletic Club": [
+    134597907,
+    27
+   ],
+   "Villarreal CF": [
+    154325071,
+    24
+   ],
+   "RC Celta": [
+    86181783,
+    27
+   ],
+   "CA Osasuna": [
+    59612338,
+    25
+   ],
+   "RCD Espanyol": [
+    75312504,
+    27
+   ],
+   "Getafe CF": [
+    63178952,
+    23
+   ],
+   "Rayo Vallecano": [
+    76663346,
+    26
+   ],
+   "Levante UD": [
+    65995373,
+    23
+   ],
+   "Sevilla FC": [
+    87818421,
+    27
+   ],
+   "Deportivo Alavés": [
+    92433350,
+    25
+   ],
+   "RC Deportivo": [
+    73324406,
+    27
+   ],
+   "Real Racing Club": [
+    66607347,
+    27
+   ],
+   "Valencia CF": [
+    59810233,
+    30
+   ],
+   "Elche CF": [
+    48607032,
+    27
+   ],
+   "Málaga CF": [
+    37224862,
+    30
+   ]
+  },
+  "2026-10-10": {
+   "Real Madrid": [
+    490984339,
+    28
+   ],
+   "FC Barcelona": [
+    571815275,
+    26
+   ],
+   "Real Betis": [
+    218323214,
+    25
+   ],
+   "Atlético Madrid": [
+    300773749,
+    25
+   ],
+   "Real Sociedad": [
+    111537943,
+    26
+   ],
+   "Athletic Club": [
+    134180483,
+    27
+   ],
+   "Villarreal CF": [
+    154593407,
+    24
+   ],
+   "RC Celta": [
+    86182824,
+    27
+   ],
+   "CA Osasuna": [
+    59566683,
+    25
+   ],
+   "RCD Espanyol": [
+    75555645,
+    27
+   ],
+   "Getafe CF": [
+    63337932,
+    23
+   ],
+   "Rayo Vallecano": [
+    77239571,
+    26
+   ],
+   "Sevilla FC": [
+    88042520,
+    27
+   ],
+   "Levante UD": [
+    66211430,
+    23
+   ],
+   "Deportivo Alavés": [
+    91960953,
+    25
+   ],
+   "RC Deportivo": [
+    73018354,
+    27
+   ],
+   "Real Racing Club": [
+    66869679,
+    27
+   ],
+   "Valencia CF": [
+    60044125,
+    30
+   ],
+   "Elche CF": [
+    48806685,
+    27
+   ],
+   "Málaga CF": [
+    37426035,
+    30
+   ]
+  },
+  "2026-10-11": {
+   "Real Madrid": [
+    491341209,
+    28
+   ],
+   "FC Barcelona": [
+    572474028,
+    26
+   ],
+   "Real Betis": [
+    218555665,
+    25
+   ],
+   "Atlético Madrid": [
+    300943555,
+    25
+   ],
+   "Real Sociedad": [
+    110776525,
+    26
+   ],
+   "Athletic Club": [
+    134071724,
+    27
+   ],
+   "Villarreal CF": [
+    154998357,
+    24
+   ],
+   "RC Celta": [
+    86155090,
+    27
+   ],
+   "CA Osasuna": [
+    59421403,
+    25
+   ],
+   "RCD Espanyol": [
+    75647273,
+    27
+   ],
+   "Getafe CF": [
+    63333863,
+    23
+   ],
+   "Rayo Vallecano": [
+    77806106,
+    26
+   ],
+   "Sevilla FC": [
+    88148430,
+    27
+   ],
+   "Levante UD": [
+    66319561,
+    23
+   ],
+   "Deportivo Alavés": [
+    91722237,
+    25
+   ],
+   "RC Deportivo": [
+    72563864,
+    27
+   ],
+   "Real Racing Club": [
+    67169021,
+    27
+   ],
+   "Valencia CF": [
+    60202379,
+    30
+   ],
+   "Elche CF": [
+    48947576,
+    27
+   ],
+   "Málaga CF": [
+    37803895,
+    30
+   ]
+  },
+  "2026-10-12": {
+   "Real Madrid": [
+    492006384,
+    28
+   ],
+   "FC Barcelona": [
+    573167262,
+    26
+   ],
+   "Real Betis": [
+    219076894,
+    25
+   ],
+   "Atlético Madrid": [
+    301557089,
+    25
+   ],
+   "Real Sociedad": [
+    110723225,
+    26
+   ],
+   "Athletic Club": [
+    134057195,
+    27
+   ],
+   "Villarreal CF": [
+    155570646,
+    24
+   ],
+   "RC Celta": [
+    86555963,
+    27
+   ],
+   "CA Osasuna": [
+    59562165,
+    25
+   ],
+   "RCD Espanyol": [
+    75598336,
+    27
+   ],
+   "Rayo Vallecano": [
+    78766764,
+    26
+   ],
+   "Getafe CF": [
+    63353615,
+    23
+   ],
+   "Sevilla FC": [
+    88066710,
+    27
+   ],
+   "Levante UD": [
+    66500220,
+    23
+   ],
+   "Deportivo Alavés": [
+    91476313,
+    25
+   ],
+   "RC Deportivo": [
+    72507536,
+    27
+   ],
+   "Real Racing Club": [
+    67576028,
+    27
+   ],
+   "Valencia CF": [
+    60542939,
+    30
+   ],
+   "Elche CF": [
+    49219646,
+    27
+   ],
+   "Málaga CF": [
+    38465888,
+    30
+   ]
+  },
+  "2026-10-13": {
+   "Real Madrid": [
+    492484091,
+    28
+   ],
+   "FC Barcelona": [
+    574002421,
+    26
+   ],
+   "Real Betis": [
+    219677780,
+    25
+   ],
+   "Atlético Madrid": [
+    302397252,
+    25
+   ],
+   "Real Sociedad": [
+    111105859,
+    26
+   ],
+   "Athletic Club": [
+    134680824,
+    27
+   ],
+   "Villarreal CF": [
+    156151164,
+    24
+   ],
+   "RC Celta": [
+    86957911,
+    27
+   ],
+   "CA Osasuna": [
+    59732220,
+    25
+   ],
+   "RCD Espanyol": [
+    75950244,
+    27
+   ],
+   "Rayo Vallecano": [
+    79367494,
+    26
+   ],
+   "Getafe CF": [
+    63519490,
+    23
+   ],
+   "Sevilla FC": [
+    88074551,
+    27
+   ],
+   "Levante UD": [
+    66549896,
+    23
+   ],
+   "Deportivo Alavés": [
+    91111974,
+    25
+   ],
+   "RC Deportivo": [
+    72813109,
+    27
+   ],
+   "Real Racing Club": [
+    68323530,
+    27
+   ],
+   "Valencia CF": [
+    61034288,
+    30
+   ],
+   "Elche CF": [
+    49693894,
+    27
+   ],
+   "Málaga CF": [
+    39698268,
+    30
+   ]
+  },
+  "2026-10-14": {
+   "Real Madrid": [
+    493100544,
+    28
+   ],
+   "FC Barcelona": [
+    575165596,
+    26
+   ],
+   "Real Betis": [
+    220438420,
+    25
+   ],
+   "Atlético Madrid": [
+    303782836,
+    25
+   ],
+   "Real Sociedad": [
+    111580776,
+    26
+   ],
+   "Athletic Club": [
+    135255918,
+    27
+   ],
+   "Villarreal CF": [
+    156964438,
+    24
+   ],
+   "RC Celta": [
+    87592706,
+    27
+   ],
+   "CA Osasuna": [
+    59985010,
+    25
+   ],
+   "RCD Espanyol": [
+    76471168,
+    27
+   ],
+   "Rayo Vallecano": [
+    80225617,
+    26
+   ],
+   "Getafe CF": [
+    63761548,
+    23
+   ],
+   "Sevilla FC": [
+    88366900,
+    27
+   ],
+   "Levante UD": [
+    66558611,
+    23
+   ],
+   "Deportivo Alavés": [
+    90920187,
+    25
+   ],
+   "RC Deportivo": [
+    72867633,
+    27
+   ],
+   "Real Racing Club": [
+    69390026,
+    27
+   ],
+   "Valencia CF": [
+    61369621,
+    30
+   ],
+   "Elche CF": [
+    50252250,
+    27
+   ],
+   "Málaga CF": [
+    40947033,
+    30
+   ]
+  },
+  "2026-10-15": {
+   "Real Madrid": [
+    493355413,
+    28
+   ],
+   "FC Barcelona": [
+    576253288,
+    26
+   ],
+   "Real Betis": [
+    221389885,
+    25
+   ],
+   "Atlético Madrid": [
+    305183194,
+    25
+   ],
+   "Real Sociedad": [
+    112322003,
+    26
+   ],
+   "Athletic Club": [
+    135370538,
+    27
+   ],
+   "Villarreal CF": [
+    157546381,
+    24
+   ],
+   "RC Celta": [
+    88338626,
+    27
+   ],
+   "CA Osasuna": [
+    60018953,
+    25
+   ],
+   "RCD Espanyol": [
+    76988201,
+    27
+   ],
+   "Rayo Vallecano": [
+    81205572,
+    26
+   ],
+   "Getafe CF": [
+    64027799,
+    23
+   ],
+   "Sevilla FC": [
+    88492694,
+    27
+   ],
+   "Levante UD": [
+    66656287,
+    23
+   ],
+   "Deportivo Alavés": [
+    90493468,
+    25
+   ],
+   "RC Deportivo": [
+    72215119,
+    27
+   ],
+   "Real Racing Club": [
+    70364745,
+    27
+   ],
+   "Valencia CF": [
+    61900769,
+    30
+   ],
+   "Elche CF": [
+    50716899,
+    27
+   ],
+   "Málaga CF": [
+    42121849,
+    30
+   ]
+  },
+  "2026-10-16": {
+   "Real Madrid": [
+    492817577,
+    28
+   ],
+   "FC Barcelona": [
+    577273967,
+    26
+   ],
+   "Real Betis": [
+    221976057,
+    25
+   ],
+   "Atlético Madrid": [
+    306478279,
+    25
+   ],
+   "Real Sociedad": [
+    112860302,
+    26
+   ],
+   "Athletic Club": [
+    135560523,
+    27
+   ],
+   "Villarreal CF": [
+    157632491,
+    24
+   ],
+   "RC Celta": [
+    88793009,
+    27
+   ],
+   "CA Osasuna": [
+    59897699,
+    25
+   ],
+   "RCD Espanyol": [
+    77382378,
+    27
+   ],
+   "Rayo Vallecano": [
+    82121093,
+    26
+   ],
+   "Getafe CF": [
+    64194229,
+    23
+   ],
+   "Sevilla FC": [
+    88582988,
+    27
+   ],
+   "Levante UD": [
+    67064460,
+    23
+   ],
+   "Deportivo Alavés": [
+    90263296,
+    25
+   ],
+   "Real Racing Club": [
+    70445741,
+    26
+   ],
+   "RC Deportivo": [
+    71708085,
+    27
+   ],
+   "Valencia CF": [
+    62400841,
+    30
+   ],
+   "Elche CF": [
+    51188510,
+    27
+   ],
+   "Málaga CF": [
+    43050553,
+    30
+   ]
+  },
+  "2026-10-17": {
+   "FC Barcelona": [
+    578234736,
+    26
+   ],
+   "Real Madrid": [
+    492315185,
+    28
+   ],
+   "Real Betis": [
+    222181460,
+    25
+   ],
+   "Atlético Madrid": [
+    307564610,
+    25
+   ],
+   "Real Sociedad": [
+    113184726,
+    26
+   ],
+   "Athletic Club": [
+    135433015,
+    27
+   ],
+   "Villarreal CF": [
+    157535221,
+    24
+   ],
+   "RC Celta": [
+    89542856,
+    28
+   ],
+   "CA Osasuna": [
+    59775550,
+    25
+   ],
+   "RCD Espanyol": [
+    77566245,
+    27
+   ],
+   "Rayo Vallecano": [
+    82538928,
+    26
+   ],
+   "Getafe CF": [
+    64091821,
+    23
+   ],
+   "Sevilla FC": [
+    88952127,
+    27
+   ],
+   "Levante UD": [
+    67065181,
+    23
+   ],
+   "Deportivo Alavés": [
+    90199138,
+    25
+   ],
+   "Real Racing Club": [
+    70768378,
+    26
+   ],
+   "RC Deportivo": [
+    71291479,
+    27
+   ],
+   "Valencia CF": [
+    62487748,
+    30
+   ],
+   "Elche CF": [
+    51578226,
+    27
+   ],
+   "Málaga CF": [
+    43592295,
+    30
+   ]
+  },
+  "2026-10-18": {
+   "FC Barcelona": [
+    579075515,
+    26
+   ],
+   "Real Madrid": [
+    492088404,
+    28
+   ],
+   "Real Betis": [
+    222395226,
+    25
+   ],
+   "Atlético Madrid": [
+    308504298,
+    25
+   ],
+   "Real Sociedad": [
+    113461488,
+    26
+   ],
+   "Athletic Club": [
+    135277559,
+    27
+   ],
+   "Villarreal CF": [
+    157602181,
+    24
+   ],
+   "RC Celta": [
+    89792601,
+    28
+   ],
+   "CA Osasuna": [
+    59465012,
+    25
+   ],
+   "RCD Espanyol": [
+    77624504,
+    27
+   ],
+   "Rayo Vallecano": [
+    82759965,
+    26
+   ],
+   "Getafe CF": [
+    63635077,
+    23
+   ],
+   "Sevilla FC": [
+    89462030,
+    27
+   ],
+   "Levante UD": [
+    66676122,
+    23
+   ],
+   "Deportivo Alavés": [
+    89783845,
+    25
+   ],
+   "Real Racing Club": [
+    71004239,
+    26
+   ],
+   "RC Deportivo": [
+    71080208,
+    27
+   ],
+   "Valencia CF": [
+    62658957,
+    30
+   ],
+   "Elche CF": [
+    52163563,
+    27
+   ],
+   "Málaga CF": [
+    44207781,
+    30
+   ]
+  },
+  "2026-10-19": {
+   "FC Barcelona": [
+    579919455,
+    26
+   ],
+   "Real Madrid": [
+    492999348,
+    28
+   ],
+   "Real Betis": [
+    222865085,
+    25
+   ],
+   "Atlético Madrid": [
+    309586815,
+    25
+   ],
+   "Real Sociedad": [
+    113570414,
+    26
+   ],
+   "Athletic Club": [
+    135888140,
+    27
+   ],
+   "Villarreal CF": [
+    157667685,
+    24
+   ],
+   "RC Celta": [
+    89973321,
+    28
+   ],
+   "CA Osasuna": [
+    59307028,
+    25
+   ],
+   "RCD Espanyol": [
+    77800419,
+    27
+   ],
+   "Rayo Vallecano": [
+    82992003,
+    26
+   ],
+   "Getafe CF": [
+    63551485,
+    23
+   ],
+   "Sevilla FC": [
+    90188263,
+    27
+   ],
+   "Levante UD": [
+    67040200,
+    23
+   ],
+   "Deportivo Alavés": [
+    89643178,
+    25
+   ],
+   "Real Racing Club": [
+    71396126,
+    26
+   ],
+   "RC Deportivo": [
+    71225609,
+    27
+   ],
+   "Valencia CF": [
+    63276236,
+    30
+   ],
+   "Elche CF": [
+    53030184,
+    27
+   ],
+   "Málaga CF": [
+    45256629,
+    30
+   ]
+  },
+  "2026-10-20": {
+   "FC Barcelona": [
+    581025884,
+    26
+   ],
+   "Real Madrid": [
+    494275211,
+    28
+   ],
+   "Real Betis": [
+    223430452,
+    25
+   ],
+   "Atlético Madrid": [
+    310728265,
+    25
+   ],
+   "Real Sociedad": [
+    114348388,
+    26
+   ],
+   "Athletic Club": [
+    136693789,
+    27
+   ],
+   "Villarreal CF": [
+    157572243,
+    24
+   ],
+   "RC Celta": [
+    90600974,
+    28
+   ],
+   "CA Osasuna": [
+    59380451,
+    25
+   ],
+   "RCD Espanyol": [
+    78440849,
+    27
+   ],
+   "Rayo Vallecano": [
+    83403886,
+    26
+   ],
+   "Getafe CF": [
+    63663603,
+    23
+   ],
+   "Sevilla FC": [
+    90742930,
+    27
+   ],
+   "Levante UD": [
+    67764677,
+    23
+   ],
+   "Deportivo Alavés": [
+    89673900,
+    25
+   ],
+   "Real Racing Club": [
+    71838291,
+    26
+   ],
+   "RC Deportivo": [
+    71577986,
+    27
+   ],
+   "Elche CF": [
+    54195165,
+    27
+   ],
+   "Valencia CF": [
+    64127172,
+    30
+   ],
+   "Málaga CF": [
+    45828438,
+    29
+   ]
+  },
+  "2026-10-21": {
+   "FC Barcelona": [
+    581570842,
+    26
+   ],
+   "Real Madrid": [
+    494918508,
+    28
+   ],
+   "Real Betis": [
+    224141259,
+    25
+   ],
+   "Atlético Madrid": [
+    311990856,
+    25
+   ],
+   "Real Sociedad": [
+    115458923,
+    26
+   ],
+   "Athletic Club": [
+    137489116,
+    27
+   ],
+   "RC Celta": [
+    91430879,
+    28
+   ],
+   "Villarreal CF": [
+    157566682,
+    24
+   ],
+   "CA Osasuna": [
+    59768036,
+    25
+   ],
+   "RCD Espanyol": [
+    78788239,
+    26
+   ],
+   "Rayo Vallecano": [
+    84046393,
+    26
+   ],
+   "Getafe CF": [
+    67640114,
+    24
+   ],
+   "Sevilla FC": [
+    91429882,
+    27
+   ],
+   "Levante UD": [
+    68470522,
+    23
+   ],
+   "Deportivo Alavés": [
+    89827023,
+    25
+   ],
+   "Real Racing Club": [
+    72165601,
+    26
+   ],
+   "RC Deportivo": [
+    71794889,
+    27
+   ],
+   "Elche CF": [
+    55339780,
+    27
+   ],
+   "Valencia CF": [
+    64972739,
+    30
+   ],
+   "Málaga CF": [
+    46641986,
+    29
+   ]
+  }
+ }
 }
