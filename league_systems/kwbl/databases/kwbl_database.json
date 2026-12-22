@@ -2,9 +2,9 @@
     "1027810": {
         "Username": "specialone",
         "Info": {
-            "KBL Score": 332,
+            "KBL Score": 338,
             "League": "KWBL - Liga 1",
-            "Place": 9
+            "Place": 7
         },
         "2024BA": {
             "League": "KWBL - Liga 1",
@@ -137,8 +137,8 @@
         },
         "2026B": {
             "League": "KWBL - Liga 1",
-            "Place": 9,
-            "Points": 9206,
+            "Place": 7,
+            "Points": 10402,
             "MdPoints": [
                 0,
                 523,
@@ -153,7 +153,7 @@
                 1076,
                 772,
                 1051,
-                0
+                1196
             ],
             "MdPlace": [
                 0,
@@ -169,7 +169,7 @@
                 11,
                 10,
                 9,
-                0
+                7
             ],
             "Corrections": {}
         }
@@ -313,7 +313,7 @@
         "2026B": {
             "League": "KWBL - Liga 1",
             "Place": 3,
-            "Points": 11445,
+            "Points": 12466,
             "MdPoints": [
                 0,
                 1146,
@@ -328,7 +328,7 @@
                 846,
                 1154,
                 608,
-                0
+                1021
             ],
             "MdPlace": [
                 0,
@@ -344,7 +344,7 @@
                 3,
                 3,
                 3,
-                0
+                3
             ],
             "Corrections": {}
         }
@@ -625,7 +625,7 @@
         "2026B": {
             "League": "KWBL - Liga 3A",
             "Place": 1,
-            "Points": 11781,
+            "Points": 13205,
             "MdPoints": [
                 0,
                 448,
@@ -640,7 +640,7 @@
                 1121,
                 1096,
                 1224,
-                0
+                1424
             ],
             "MdPlace": [
                 0,
@@ -656,7 +656,7 @@
                 1,
                 1,
                 1,
-                0
+                1
             ],
             "Corrections": {}
         }
@@ -831,7 +831,7 @@
                 12,
                 11,
                 12,
-                0
+                12
             ],
             "Corrections": {}
         }
@@ -1150,7 +1150,7 @@
         "2026B": {
             "League": "KWBL - Liga 1",
             "Place": 1,
-            "Points": 12491,
+            "Points": 13478,
             "MdPoints": [
                 0,
                 856,
@@ -1165,7 +1165,7 @@
                 921,
                 709,
                 984,
-                0
+                987
             ],
             "MdPlace": [
                 0,
@@ -1181,7 +1181,7 @@
                 1,
                 1,
                 1,
-                0
+                1
             ],
             "Corrections": {}
         }
@@ -1189,9 +1189,9 @@
     "1981519": {
         "Username": "Daniel_Niederlande",
         "Info": {
-            "KBL Score": 299,
+            "KBL Score": 296,
             "League": "KWBL - Liga 1",
-            "Place": 8
+            "Place": 9
         },
         "2024BA": {
             "League": "KWBL - Liga 1",
@@ -1324,8 +1324,8 @@
         },
         "2026B": {
             "League": "KWBL - Liga 1",
-            "Place": 8,
-            "Points": 9421,
+            "Place": 9,
+            "Points": 10163,
             "MdPoints": [
                 0,
                 629,
@@ -1340,7 +1340,7 @@
                 998,
                 419,
                 1513,
-                0
+                742
             ],
             "MdPlace": [
                 0,
@@ -1356,7 +1356,7 @@
                 10,
                 12,
                 8,
-                0
+                9
             ],
             "Corrections": {}
         }
@@ -1500,7 +1500,7 @@
         "2026B": {
             "League": "KWBL - Liga 1",
             "Place": 13,
-            "Points": 7673,
+            "Points": 8393,
             "MdPoints": [
                 0,
                 403,
@@ -1515,7 +1515,7 @@
                 888,
                 1145,
                 455,
-                0
+                720
             ],
             "MdPlace": [
                 0,
@@ -1531,7 +1531,7 @@
                 13,
                 13,
                 13,
-                0
+                13
             ],
             "Corrections": {}
         }
@@ -1539,9 +1539,9 @@
     "2474874": {
         "Username": "VeroKa",
         "Info": {
-            "KBL Score": 380,
+            "KBL Score": 385,
             "League": "KWBL - Liga 1",
-            "Place": 5
+            "Place": 4
         },
         "2024BA": {
             "League": "KWBL - Liga 1",
@@ -1674,8 +1674,8 @@
         },
         "2026B": {
             "League": "KWBL - Liga 1",
-            "Place": 5,
-            "Points": 10559,
+            "Place": 4,
+            "Points": 11267,
             "MdPoints": [
                 0,
                 907,
@@ -1690,7 +1690,7 @@
                 836,
                 1220,
                 813,
-                0
+                708
             ],
             "MdPlace": [
                 0,
@@ -1706,7 +1706,7 @@
                 5,
                 4,
                 5,
-                0
+                4
             ],
             "Corrections": {}
         }
@@ -1851,9 +1851,9 @@
     "1054248": {
         "Username": "StevieG",
         "Info": {
-            "KBL Score": 199,
+            "KBL Score": 193,
             "League": "KWBL - Liga 2",
-            "Place": 11
+            "Place": 13
         },
         "2024BA": {
             "League": "KWBL - Liga 2",
@@ -1986,8 +1986,8 @@
         },
         "2026B": {
             "League": "KWBL - Liga 2",
-            "Place": 11,
-            "Points": 8453,
+            "Place": 13,
+            "Points": 9156,
             "MdPoints": [
                 0,
                 641,
@@ -2002,7 +2002,7 @@
                 0,
                 728,
                 778,
-                0
+                703
             ],
             "MdPlace": [
                 0,
@@ -2018,7 +2018,7 @@
                 10,
                 10,
                 11,
-                0
+                13
             ],
             "Corrections": {}
         }
@@ -2162,7 +2162,7 @@
         "2026B": {
             "League": "KWBL - Liga 3A",
             "Place": 2,
-            "Points": 11140,
+            "Points": 12106,
             "MdPoints": [
                 0,
                 1023,
@@ -2177,7 +2177,7 @@
                 897,
                 824,
                 1167,
-                0
+                966
             ],
             "MdPlace": [
                 0,
@@ -2193,7 +2193,7 @@
                 2,
                 2,
                 2,
-                0
+                2
             ],
             "Corrections": {}
         }
@@ -2201,9 +2201,9 @@
     "1159929": {
         "Username": "Zettel_Ewald",
         "Info": {
-            "KBL Score": 205,
+            "KBL Score": 199,
             "League": "KWBL - Liga 2",
-            "Place": 10
+            "Place": 12
         },
         "2024BA": {
             "League": "KWBL - Liga 2",
@@ -2336,8 +2336,8 @@
         },
         "2026B": {
             "League": "KWBL - Liga 2",
-            "Place": 10,
-            "Points": 8553,
+            "Place": 12,
+            "Points": 9164,
             "MdPoints": [
                 0,
                 834,
@@ -2352,7 +2352,7 @@
                 1070,
                 481,
                 678,
-                0
+                611
             ],
             "MdPlace": [
                 0,
@@ -2368,7 +2368,7 @@
                 7,
                 9,
                 10,
-                0
+                12
             ],
             "Corrections": {}
         }
@@ -2376,9 +2376,9 @@
     "1236707": {
         "Username": "Fabinho",
         "Info": {
-            "KBL Score": 134,
+            "KBL Score": 143,
             "League": "KWBL - Liga 2",
-            "Place": 13
+            "Place": 10
         },
         "2024BA": {
             "League": "KWBL - Liga 2",
@@ -2511,8 +2511,8 @@
         },
         "2026B": {
             "League": "KWBL - Liga 2",
-            "Place": 13,
-            "Points": 8295,
+            "Place": 10,
+            "Points": 9370,
             "MdPoints": [
                 0,
                 724,
@@ -2527,7 +2527,7 @@
                 542,
                 704,
                 843,
-                0
+                1075
             ],
             "MdPlace": [
                 0,
@@ -2543,7 +2543,7 @@
                 12,
                 13,
                 13,
-                0
+                10
             ],
             "Corrections": {}
         }
@@ -2551,9 +2551,9 @@
     "1451237": {
         "Username": "marcothebaumi",
         "Info": {
-            "KBL Score": 75,
+            "KBL Score": 78,
             "League": "KWBL - Liga 3A",
-            "Place": 6
+            "Place": 5
         },
         "2024BA": {
             "League": "KWBL - Liga 2",
@@ -2686,8 +2686,8 @@
         },
         "2026B": {
             "League": "KWBL - Liga 3A",
-            "Place": 6,
-            "Points": 9826,
+            "Place": 5,
+            "Points": 10822,
             "MdPoints": [
                 0,
                 836,
@@ -2702,7 +2702,7 @@
                 692,
                 819,
                 631,
-                0
+                996
             ],
             "MdPlace": [
                 0,
@@ -2718,7 +2718,7 @@
                 6,
                 6,
                 6,
-                0
+                5
             ],
             "Corrections": {}
         }
@@ -2862,7 +2862,7 @@
         "2026B": {
             "League": "KWBL - Liga 2",
             "Place": 4,
-            "Points": 9851,
+            "Points": 10740,
             "MdPoints": [
                 0,
                 859,
@@ -2877,7 +2877,7 @@
                 611,
                 1101,
                 603,
-                0
+                889
             ],
             "MdPlace": [
                 0,
@@ -2893,7 +2893,7 @@
                 4,
                 3,
                 4,
-                0
+                4
             ],
             "Corrections": {}
         }
@@ -3037,7 +3037,7 @@
         "2026B": {
             "League": "KWBL - Liga 1",
             "Place": 6,
-            "Points": 9735,
+            "Points": 11110,
             "MdPoints": [
                 0,
                 462,
@@ -3052,7 +3052,7 @@
                 834,
                 850,
                 940,
-                0
+                1375
             ],
             "MdPlace": [
                 0,
@@ -3068,7 +3068,7 @@
                 6,
                 6,
                 6,
-                0
+                6
             ],
             "Corrections": {}
         }
@@ -3212,7 +3212,7 @@
         "2026B": {
             "League": "KWBL - Liga 3B",
             "Place": 10,
-            "Points": 8145,
+            "Points": 9024,
             "MdPoints": [
                 0,
                 836,
@@ -3227,7 +3227,7 @@
                 545,
                 541,
                 0,
-                0
+                879
             ],
             "MdPlace": [
                 0,
@@ -3243,7 +3243,7 @@
                 6,
                 8,
                 10,
-                0
+                10
             ],
             "Corrections": {}
         }
@@ -3251,9 +3251,9 @@
     "432191": {
         "Username": "LiLo",
         "Info": {
-            "KBL Score": 42,
+            "KBL Score": 39,
             "League": "KWBL - Liga 3A",
-            "Place": 5
+            "Place": 6
         },
         "2024BA": {
             "League": "KWBL - Liga 3",
@@ -3386,8 +3386,8 @@
         },
         "2026B": {
             "League": "KWBL - Liga 3A",
-            "Place": 5,
-            "Points": 10067,
+            "Place": 6,
+            "Points": 10504,
             "MdPoints": [
                 0,
                 573,
@@ -3402,7 +3402,7 @@
                 878,
                 740,
                 839,
-                0
+                437
             ],
             "MdPlace": [
                 0,
@@ -3418,7 +3418,7 @@
                 5,
                 5,
                 5,
-                0
+                6
             ],
             "Corrections": {}
         }
@@ -3903,7 +3903,7 @@
         "2026B": {
             "League": "KWBL - Liga 1",
             "Place": 2,
-            "Points": 11805,
+            "Points": 12605,
             "MdPoints": [
                 0,
                 882,
@@ -3918,7 +3918,7 @@
                 1008,
                 852,
                 520,
-                0
+                800
             ],
             "MdPlace": [
                 0,
@@ -3934,7 +3934,7 @@
                 2,
                 2,
                 2,
-                0
+                2
             ],
             "Corrections": {}
         }
@@ -4078,7 +4078,7 @@
         "2026B": {
             "League": "KWBL - Liga 1",
             "Place": 11,
-            "Points": 9010,
+            "Points": 9769,
             "MdPoints": [
                 0,
                 939,
@@ -4093,7 +4093,7 @@
                 0,
                 610,
                 770,
-                0
+                759
             ],
             "MdPlace": [
                 0,
@@ -4109,7 +4109,7 @@
                 8,
                 9,
                 11,
-                0
+                11
             ],
             "Corrections": {}
         }
@@ -4253,7 +4253,7 @@
         "2026B": {
             "League": "KWBL - Liga 4B",
             "Place": 2,
-            "Points": 10776,
+            "Points": 12178,
             "MdPoints": [
                 0,
                 775,
@@ -4268,7 +4268,7 @@
                 1828,
                 1030,
                 1067,
-                0
+                1402
             ],
             "MdPlace": [
                 0,
@@ -4284,7 +4284,7 @@
                 3,
                 2,
                 2,
-                0
+                2
             ],
             "Corrections": {}
         }
@@ -4428,7 +4428,7 @@
         "2026B": {
             "League": "KWBL - Liga 2",
             "Place": 5,
-            "Points": 9316,
+            "Points": 10189,
             "MdPoints": [
                 0,
                 529,
@@ -4443,7 +4443,7 @@
                 911,
                 827,
                 599,
-                0
+                873
             ],
             "MdPlace": [
                 0,
@@ -4459,7 +4459,7 @@
                 5,
                 5,
                 5,
-                0
+                5
             ],
             "Corrections": {}
         }
@@ -4467,9 +4467,9 @@
     "1932207": {
         "Username": "Tine_0711",
         "Info": {
-            "KBL Score": 113,
+            "KBL Score": 122,
             "League": "KWBL - Liga 2",
-            "Place": 9
+            "Place": 6
         },
         "2024BA": {
             "League": "KWBL - Liga 3",
@@ -4602,8 +4602,8 @@
         },
         "2026B": {
             "League": "KWBL - Liga 2",
-            "Place": 9,
-            "Points": 8624,
+            "Place": 6,
+            "Points": 9869,
             "MdPoints": [
                 0,
                 767,
@@ -4618,7 +4618,7 @@
                 803,
                 754,
                 1013,
-                0
+                1245
             ],
             "MdPlace": [
                 0,
@@ -4634,7 +4634,7 @@
                 11,
                 12,
                 9,
-                0
+                6
             ],
             "Corrections": {}
         }
@@ -5189,7 +5189,7 @@
         "2026B": {
             "League": "KWBL - Liga 3B",
             "Place": 2,
-            "Points": 11157,
+            "Points": 12279,
             "MdPoints": [
                 0,
                 696,
@@ -5204,7 +5204,7 @@
                 731,
                 536,
                 624,
-                0
+                1122
             ],
             "MdPlace": [
                 0,
@@ -5220,7 +5220,7 @@
                 2,
                 2,
                 2,
-                0
+                2
             ],
             "Corrections": {}
         }
@@ -5364,7 +5364,7 @@
         "2026B": {
             "League": "KWBL - Liga 4A",
             "Place": 5,
-            "Points": 8461,
+            "Points": 9346,
             "MdPoints": [
                 0,
                 768,
@@ -5379,7 +5379,7 @@
                 677,
                 518,
                 595,
-                0
+                885
             ],
             "MdPlace": [
                 0,
@@ -5395,7 +5395,7 @@
                 3,
                 4,
                 5,
-                0
+                5
             ],
             "Corrections": {}
         }
@@ -5405,7 +5405,7 @@
         "Info": {
             "KBL Score": 0,
             "League": "KWBL - Liga 4B",
-            "Place": 3
+            "Place": 4
         },
         "2024BA": {
             "League": "KWBL - Liga 4A",
@@ -5538,8 +5538,8 @@
         },
         "2026B": {
             "League": "KWBL - Liga 4B",
-            "Place": 3,
-            "Points": 10633,
+            "Place": 4,
+            "Points": 11548,
             "MdPoints": [
                 0,
                 840,
@@ -5554,7 +5554,7 @@
                 463,
                 748,
                 1176,
-                0
+                915
             ],
             "MdPlace": [
                 0,
@@ -5570,7 +5570,7 @@
                 2,
                 3,
                 3,
-                0
+                4
             ],
             "Corrections": {}
         }
@@ -5714,7 +5714,7 @@
         "2026B": {
             "League": "KWBL - Liga 3A",
             "Place": 4,
-            "Points": 10213,
+            "Points": 11246,
             "MdPoints": [
                 0,
                 907,
@@ -5729,7 +5729,7 @@
                 1099,
                 632,
                 523,
-                0
+                1033
             ],
             "MdPlace": [
                 0,
@@ -5745,7 +5745,7 @@
                 3,
                 3,
                 4,
-                0
+                4
             ],
             "Corrections": {}
         }
@@ -5889,7 +5889,7 @@
         "2026B": {
             "League": "KWBL - Liga 4A",
             "Place": 6,
-            "Points": 8366,
+            "Points": 9074,
             "MdPoints": [
                 0,
                 -1100,
@@ -5904,7 +5904,7 @@
                 813,
                 745,
                 688,
-                0
+                708
             ],
             "MdPlace": [
                 0,
@@ -5920,7 +5920,7 @@
                 5,
                 6,
                 6,
-                0
+                6
             ],
             "Corrections": {
                 "1": 1100
@@ -6066,7 +6066,7 @@
         "2026B": {
             "League": "KWBL - Liga 4A",
             "Place": 8,
-            "Points": 7367,
+            "Points": 7719,
             "MdPoints": [
                 0,
                 632,
@@ -6081,7 +6081,7 @@
                 1033,
                 517,
                 527,
-                0
+                352
             ],
             "MdPlace": [
                 0,
@@ -6097,7 +6097,7 @@
                 7,
                 8,
                 8,
-                0
+                8
             ],
             "Corrections": {}
         }
@@ -6680,7 +6680,7 @@
         "2026B": {
             "League": "KWBL - Liga 4B",
             "Place": 7,
-            "Points": -13200,
+            "Points": -14300,
             "MdPoints": [
                 0,
                 -1100,
@@ -6695,7 +6695,7 @@
                 -1100,
                 -1100,
                 -1100,
-                0
+                -1100
             ],
             "MdPlace": [
                 0,
@@ -6711,7 +6711,7 @@
                 7,
                 7,
                 7,
-                0
+                7
             ],
             "Corrections": {}
         }
@@ -6855,7 +6855,7 @@
         "2026B": {
             "League": "KWBL - Liga 2",
             "Place": 8,
-            "Points": 8904,
+            "Points": 9794,
             "MdPoints": [
                 0,
                 981,
@@ -6870,7 +6870,7 @@
                 0,
                 978,
                 722,
-                0
+                890
             ],
             "MdPlace": [
                 0,
@@ -6886,7 +6886,7 @@
                 9,
                 6,
                 8,
-                0
+                8
             ],
             "Corrections": {}
         }
@@ -7304,7 +7304,7 @@
         "2026B": {
             "League": "KWBL - Liga 1",
             "Place": 10,
-            "Points": 9070,
+            "Points": 10086,
             "MdPoints": [
                 0,
                 854,
@@ -7319,7 +7319,7 @@
                 715,
                 836,
                 721,
-                0
+                1016
             ],
             "MdPlace": [
                 0,
@@ -7335,7 +7335,7 @@
                 9,
                 8,
                 10,
-                0
+                10
             ],
             "Corrections": {}
         }
@@ -7479,7 +7479,7 @@
         "2026B": {
             "League": "KWBL - Liga 4A",
             "Place": 1,
-            "Points": 14589,
+            "Points": 16028,
             "MdPoints": [
                 0,
                 992,
@@ -7494,7 +7494,7 @@
                 1010,
                 1168,
                 1031,
-                0
+                1439
             ],
             "MdPlace": [
                 0,
@@ -7510,7 +7510,7 @@
                 1,
                 1,
                 1,
-                0
+                1
             ],
             "Corrections": {}
         }
@@ -7654,7 +7654,7 @@
         "2026B": {
             "League": "KWBL - Liga 3B",
             "Place": 12,
-            "Points": 6454,
+            "Points": 7447,
             "MdPoints": [
                 0,
                 0,
@@ -7669,7 +7669,7 @@
                 694,
                 735,
                 1018,
-                0
+                993
             ],
             "MdPlace": [
                 0,
@@ -7685,7 +7685,7 @@
                 12,
                 12,
                 12,
-                0
+                12
             ],
             "Corrections": {}
         }
@@ -7829,7 +7829,7 @@
         "2026B": {
             "League": "KWBL - Liga 3B",
             "Place": 6,
-            "Points": 9229,
+            "Points": 9919,
             "MdPoints": [
                 0,
                 1049,
@@ -7844,7 +7844,7 @@
                 516,
                 671,
                 376,
-                0
+                690
             ],
             "MdPlace": [
                 0,
@@ -7860,7 +7860,7 @@
                 5,
                 5,
                 6,
-                0
+                6
             ],
             "Corrections": {}
         }
@@ -8067,7 +8067,7 @@
         "2026B": {
             "League": "KWBL - Liga 4B",
             "Place": 5,
-            "Points": 9935,
+            "Points": 10772,
             "MdPoints": [
                 0,
                 494,
@@ -8082,7 +8082,7 @@
                 0,
                 874,
                 990,
-                0
+                837
             ],
             "MdPlace": [
                 0,
@@ -8098,7 +8098,7 @@
                 5,
                 5,
                 5,
-                0
+                5
             ],
             "Corrections": {}
         }
@@ -8706,9 +8706,9 @@
     "2729462": {
         "Username": "itscalledsoccer",
         "Info": {
-            "KBL Score": 169,
+            "KBL Score": 166,
             "League": "KWBL - Liga 1",
-            "Place": 7
+            "Place": 8
         },
         "2024BA": {
             "League": "KWBL - Liga 4C",
@@ -8841,8 +8841,8 @@
         },
         "2026B": {
             "League": "KWBL - Liga 1",
-            "Place": 7,
-            "Points": 9615,
+            "Place": 8,
+            "Points": 10324,
             "MdPoints": [
                 0,
                 574,
@@ -8857,7 +8857,7 @@
                 330,
                 728,
                 997,
-                0
+                709
             ],
             "MdPlace": [
                 0,
@@ -8873,7 +8873,7 @@
                 7,
                 7,
                 7,
-                0
+                8
             ],
             "Corrections": {}
         }
@@ -9046,9 +9046,9 @@
     "1567969": {
         "Username": "Sportfan13",
         "Info": {
-            "KBL Score": 55,
+            "KBL Score": 58,
             "League": "KWBL - Liga 2",
-            "Place": 12
+            "Place": 11
         },
         "2024BA": {
             "League": "KWBL - Liga 4D",
@@ -9181,8 +9181,8 @@
         },
         "2026B": {
             "League": "KWBL - Liga 2",
-            "Place": 12,
-            "Points": 8336,
+            "Place": 11,
+            "Points": 9189,
             "MdPoints": [
                 0,
                 549,
@@ -9197,7 +9197,7 @@
                 0,
                 926,
                 711,
-                0
+                853
             ],
             "MdPlace": [
                 0,
@@ -9213,7 +9213,7 @@
                 13,
                 11,
                 12,
-                0
+                11
             ],
             "Corrections": {}
         }
@@ -9221,9 +9221,9 @@
     "1929473": {
         "Username": "Mic193",
         "Info": {
-            "KBL Score": 188,
+            "KBL Score": 183,
             "League": "KWBL - Liga 1",
-            "Place": 4
+            "Place": 5
         },
         "2024BA": {
             "League": "KWBL - Liga 4D",
@@ -9356,8 +9356,8 @@
         },
         "2026B": {
             "League": "KWBL - Liga 1",
-            "Place": 4,
-            "Points": 10577,
+            "Place": 5,
+            "Points": 11217,
             "MdPoints": [
                 0,
                 707,
@@ -9372,7 +9372,7 @@
                 1267,
                 744,
                 865,
-                0
+                640
             ],
             "MdPlace": [
                 0,
@@ -9388,7 +9388,7 @@
                 4,
                 5,
                 4,
-                0
+                5
             ],
             "Corrections": {}
         }
@@ -9813,9 +9813,9 @@
     "307625": {
         "Username": "Rocky M\u00fcller",
         "Info": {
-            "KBL Score": 86,
+            "KBL Score": 77,
             "League": "KWBL - Liga 2",
-            "Place": 6
+            "Place": 9
         },
         "2024BA": {
             "League": null,
@@ -9948,8 +9948,8 @@
         },
         "2026B": {
             "League": "KWBL - Liga 2",
-            "Place": 6,
-            "Points": 9284,
+            "Place": 9,
+            "Points": 9657,
             "MdPoints": [
                 0,
                 580,
@@ -9964,7 +9964,7 @@
                 797,
                 693,
                 1108,
-                0
+                373
             ],
             "MdPlace": [
                 0,
@@ -9980,7 +9980,7 @@
                 6,
                 7,
                 6,
-                0
+                9
             ],
             "Corrections": {}
         }
@@ -10124,7 +10124,7 @@
         "2026B": {
             "League": "KWBL - Liga 4A",
             "Place": 9,
-            "Points": 6561,
+            "Points": 6956,
             "MdPoints": [
                 0,
                 552,
@@ -10139,7 +10139,7 @@
                 0,
                 612,
                 539,
-                0
+                395
             ],
             "MdPlace": [
                 0,
@@ -10155,7 +10155,7 @@
                 9,
                 9,
                 9,
-                0
+                9
             ],
             "Corrections": {}
         }
@@ -10710,7 +10710,7 @@
         "2026B": {
             "League": "KWBL - Liga 3B",
             "Place": 11,
-            "Points": 8095,
+            "Points": 8920,
             "MdPoints": [
                 0,
                 402,
@@ -10725,7 +10725,7 @@
                 808,
                 811,
                 742,
-                0
+                825
             ],
             "MdPlace": [
                 0,
@@ -10741,7 +10741,7 @@
                 11,
                 11,
                 11,
-                0
+                11
             ],
             "Corrections": {}
         }
@@ -11364,9 +11364,9 @@
     "1858030": {
         "Username": "Siggi",
         "Info": {
-            "KBL Score": 110,
+            "KBL Score": 100,
             "League": "KWBL - Liga 2",
-            "Place": 1
+            "Place": 3
         },
         "2024BA": {
             "League": null,
@@ -11499,8 +11499,8 @@
         },
         "2026B": {
             "League": "KWBL - Liga 2",
-            "Place": 1,
-            "Points": 10411,
+            "Place": 3,
+            "Points": 10888,
             "MdPoints": [
                 0,
                 854,
@@ -11515,7 +11515,7 @@
                 361,
                 1185,
                 502,
-                0
+                477
             ],
             "MdPlace": [
                 0,
@@ -11531,7 +11531,7 @@
                 1,
                 1,
                 1,
-                0
+                3
             ],
             "Corrections": {}
         }
@@ -11675,7 +11675,7 @@
         "2026B": {
             "League": "KWBL - Liga 3B",
             "Place": 3,
-            "Points": 10919,
+            "Points": 11832,
             "MdPoints": [
                 0,
                 1050,
@@ -11690,7 +11690,7 @@
                 714,
                 961,
                 712,
-                0
+                913
             ],
             "MdPlace": [
                 0,
@@ -11706,7 +11706,7 @@
                 3,
                 3,
                 3,
-                0
+                3
             ],
             "Corrections": {}
         }
@@ -11987,7 +11987,7 @@
         "2026B": {
             "League": "KWBL - Liga 4A",
             "Place": 3,
-            "Points": 9150,
+            "Points": 9848,
             "MdPoints": [
                 0,
                 1012,
@@ -12002,7 +12002,7 @@
                 427,
                 618,
                 1421,
-                0
+                698
             ],
             "MdPlace": [
                 0,
@@ -12018,7 +12018,7 @@
                 4,
                 5,
                 3,
-                0
+                3
             ],
             "Corrections": {}
         }
@@ -12026,9 +12026,9 @@
     "3527925": {
         "Username": "Maria",
         "Info": {
-            "KBL Score": 6,
+            "KBL Score": 9,
             "League": "KWBL - Liga 3A",
-            "Place": 12
+            "Place": 11
         },
         "2024BA": {
             "League": null,
@@ -12161,8 +12161,8 @@
         },
         "2026B": {
             "League": "KWBL - Liga 3A",
-            "Place": 12,
-            "Points": 7533,
+            "Place": 11,
+            "Points": 8774,
             "MdPoints": [
                 0,
                 607,
@@ -12177,7 +12177,7 @@
                 482,
                 849,
                 570,
-                0
+                1241
             ],
             "MdPlace": [
                 0,
@@ -12193,7 +12193,7 @@
                 12,
                 12,
                 12,
-                0
+                11
             ],
             "Corrections": {}
         }
@@ -12201,9 +12201,9 @@
     "973017": {
         "Username": "Andrej",
         "Info": {
-            "KBL Score": 27,
+            "KBL Score": 30,
             "League": "KWBL - Liga 3A",
-            "Place": 10
+            "Place": 9
         },
         "2024BA": {
             "League": null,
@@ -12336,8 +12336,8 @@
         },
         "2026B": {
             "League": "KWBL - Liga 3A",
-            "Place": 10,
-            "Points": 8694,
+            "Place": 9,
+            "Points": 9653,
             "MdPoints": [
                 0,
                 656,
@@ -12352,7 +12352,7 @@
                 910,
                 619,
                 1204,
-                0
+                959
             ],
             "MdPlace": [
                 0,
@@ -12368,7 +12368,7 @@
                 11,
                 11,
                 10,
-                0
+                9
             ],
             "Corrections": {}
         }
@@ -12376,9 +12376,9 @@
     "1671137": {
         "Username": "Barcafisch",
         "Info": {
-            "KBL Score": 100,
+            "KBL Score": 105,
             "League": "KWBL - Liga 2",
-            "Place": 3
+            "Place": 2
         },
         "2024BA": {
             "League": null,
@@ -12511,8 +12511,8 @@
         },
         "2026B": {
             "League": "KWBL - Liga 2",
-            "Place": 3,
-            "Points": 9991,
+            "Place": 2,
+            "Points": 11170,
             "MdPoints": [
                 0,
                 719,
@@ -12527,7 +12527,7 @@
                 1241,
                 613,
                 807,
-                0
+                1179
             ],
             "MdPlace": [
                 0,
@@ -12543,7 +12543,7 @@
                 2,
                 4,
                 3,
-                0
+                2
             ],
             "Corrections": {}
         }
@@ -12551,9 +12551,9 @@
     "1687302": {
         "Username": "Tom",
         "Info": {
-            "KBL Score": 23,
+            "KBL Score": 20,
             "League": "KWBL - Liga 3B",
-            "Place": 8
+            "Place": 9
         },
         "2024BA": {
             "League": null,
@@ -12686,8 +12686,8 @@
         },
         "2026B": {
             "League": "KWBL - Liga 3B",
-            "Place": 8,
-            "Points": 8732,
+            "Place": 9,
+            "Points": 9335,
             "MdPoints": [
                 0,
                 464,
@@ -12702,7 +12702,7 @@
                 642,
                 636,
                 1092,
-                0
+                603
             ],
             "MdPlace": [
                 0,
@@ -12718,7 +12718,7 @@
                 10,
                 10,
                 8,
-                0
+                9
             ],
             "Corrections": {}
         }
@@ -13203,7 +13203,7 @@
         "2026B": {
             "League": "KWBL - Liga 3B",
             "Place": 4,
-            "Points": 10271,
+            "Points": 11150,
             "MdPoints": [
                 0,
                 1041,
@@ -13218,7 +13218,7 @@
                 770,
                 872,
                 1159,
-                0
+                879
             ],
             "MdPlace": [
                 0,
@@ -13234,7 +13234,7 @@
                 4,
                 4,
                 4,
-                0
+                4
             ],
             "Corrections": {}
         }
@@ -13242,9 +13242,9 @@
     "2825757": {
         "Username": "Benzema",
         "Info": {
-            "KBL Score": 135,
+            "KBL Score": 140,
             "League": "KWBL - Liga 2",
-            "Place": 2
+            "Place": 1
         },
         "2024BA": {
             "League": null,
@@ -13377,8 +13377,8 @@
         },
         "2026B": {
             "League": "KWBL - Liga 2",
-            "Place": 2,
-            "Points": 10358,
+            "Place": 1,
+            "Points": 11454,
             "MdPoints": [
                 0,
                 659,
@@ -13393,7 +13393,7 @@
                 997,
                 918,
                 983,
-                0
+                1096
             ],
             "MdPlace": [
                 0,
@@ -13409,7 +13409,7 @@
                 3,
                 2,
                 2,
-                0
+                1
             ],
             "Corrections": {}
         }
@@ -13553,7 +13553,7 @@
         "2026B": {
             "League": "KWBL - Liga 2",
             "Place": 7,
-            "Points": 9131,
+            "Points": 9801,
             "MdPoints": [
                 0,
                 581,
@@ -13568,7 +13568,7 @@
                 738,
                 849,
                 1053,
-                0
+                670
             ],
             "MdPlace": [
                 0,
@@ -13584,7 +13584,7 @@
                 8,
                 8,
                 7,
-                0
+                7
             ],
             "Corrections": {}
         }
@@ -13592,9 +13592,9 @@
     "3509987": {
         "Username": "Carli",
         "Info": {
-            "KBL Score": 9,
+            "KBL Score": 12,
             "League": "KWBL - Liga 3A",
-            "Place": 11
+            "Place": 10
         },
         "2024BA": {
             "League": null,
@@ -13727,8 +13727,8 @@
         },
         "2026B": {
             "League": "KWBL - Liga 3A",
-            "Place": 11,
-            "Points": 8624,
+            "Place": 10,
+            "Points": 9292,
             "MdPoints": [
                 0,
                 1228,
@@ -13743,7 +13743,7 @@
                 0,
                 731,
                 703,
-                0
+                668
             ],
             "MdPlace": [
                 0,
@@ -13759,7 +13759,7 @@
                 9,
                 10,
                 11,
-                0
+                10
             ],
             "Corrections": {}
         }
@@ -13903,7 +13903,7 @@
         "2026B": {
             "League": "KWBL - Liga 3A",
             "Place": 3,
-            "Points": 10343,
+            "Points": 11296,
             "MdPoints": [
                 0,
                 552,
@@ -13918,7 +13918,7 @@
                 1181,
                 959,
                 687,
-                0
+                953
             ],
             "MdPlace": [
                 0,
@@ -13934,7 +13934,7 @@
                 4,
                 4,
                 3,
-                0
+                3
             ],
             "Corrections": {}
         }
@@ -14215,7 +14215,7 @@
         "2026B": {
             "League": "KWBL - Liga 4A",
             "Place": 7,
-            "Points": 8207,
+            "Points": 8886,
             "MdPoints": [
                 0,
                 0,
@@ -14230,7 +14230,7 @@
                 619,
                 1207,
                 805,
-                0
+                679
             ],
             "MdPlace": [
                 0,
@@ -14246,7 +14246,7 @@
                 8,
                 7,
                 7,
-                0
+                7
             ],
             "Corrections": {}
         }
@@ -14527,7 +14527,7 @@
         "2026B": {
             "League": "KWBL - Liga 4A",
             "Place": 4,
-            "Points": 8649,
+            "Points": 9364,
             "MdPoints": [
                 0,
                 480,
@@ -14542,7 +14542,7 @@
                 437,
                 1012,
                 737,
-                0
+                715
             ],
             "MdPlace": [
                 0,
@@ -14558,7 +14558,7 @@
                 6,
                 3,
                 4,
-                0
+                4
             ],
             "Corrections": {}
         }
@@ -14566,9 +14566,9 @@
     "3275140": {
         "Username": "Marcelo1848",
         "Info": {
-            "KBL Score": 15,
+            "KBL Score": 18,
             "League": "KWBL - Liga 3A",
-            "Place": 9
+            "Place": 8
         },
         "2024BA": {
             "League": null,
@@ -14701,8 +14701,8 @@
         },
         "2026B": {
             "League": "KWBL - Liga 3A",
-            "Place": 9,
-            "Points": 8815,
+            "Place": 8,
+            "Points": 9912,
             "MdPoints": [
                 0,
                 817,
@@ -14717,7 +14717,7 @@
                 789,
                 0,
                 850,
-                0
+                1097
             ],
             "MdPlace": [
                 0,
@@ -14733,7 +14733,7 @@
                 7,
                 9,
                 9,
-                0
+                8
             ],
             "Corrections": {}
         }
@@ -15014,7 +15014,7 @@
         "2026B": {
             "League": "KWBL - Liga 3A",
             "Place": 7,
-            "Points": 9122,
+            "Points": 10059,
             "MdPoints": [
                 0,
                 860,
@@ -15029,7 +15029,7 @@
                 628,
                 711,
                 648,
-                0
+                937
             ],
             "MdPlace": [
                 0,
@@ -15045,7 +15045,7 @@
                 8,
                 7,
                 7,
-                0
+                7
             ],
             "Corrections": {}
         }
@@ -15053,9 +15053,9 @@
     "2603880": {
         "Username": "Upi",
         "Info": {
-            "KBL Score": 15,
+            "KBL Score": 18,
             "League": "KWBL - Liga 3B",
-            "Place": 9
+            "Place": 8
         },
         "2024BA": {
             "League": null,
@@ -15188,8 +15188,8 @@
         },
         "2026B": {
             "League": "KWBL - Liga 3B",
-            "Place": 9,
-            "Points": 8685,
+            "Place": 8,
+            "Points": 9344,
             "MdPoints": [
                 0,
                 0,
@@ -15204,7 +15204,7 @@
                 829,
                 852,
                 786,
-                0
+                659
             ],
             "MdPlace": [
                 0,
@@ -15220,7 +15220,7 @@
                 9,
                 9,
                 9,
-                0
+                8
             ],
             "Corrections": {}
         }
@@ -15364,7 +15364,7 @@
         "2026B": {
             "League": "KWBL - Liga 3B",
             "Place": 1,
-            "Points": 12183,
+            "Points": 12829,
             "MdPoints": [
                 0,
                 722,
@@ -15379,7 +15379,7 @@
                 1233,
                 1513,
                 655,
-                0
+                646
             ],
             "MdPlace": [
                 0,
@@ -15395,7 +15395,7 @@
                 1,
                 1,
                 1,
-                0
+                1
             ],
             "Corrections": {}
         }
@@ -15676,7 +15676,7 @@
         "2026B": {
             "League": "KWBL - Liga 3B",
             "Place": 5,
-            "Points": 9236,
+            "Points": 10259,
             "MdPoints": [
                 0,
                 0,
@@ -15691,7 +15691,7 @@
                 1345,
                 892,
                 940,
-                0
+                1023
             ],
             "MdPlace": [
                 0,
@@ -15707,7 +15707,7 @@
                 8,
                 6,
                 5,
-                0
+                5
             ],
             "Corrections": {}
         }
@@ -15988,7 +15988,7 @@
         "2026B": {
             "League": "KWBL - Liga 3B",
             "Place": 7,
-            "Points": 8938,
+            "Points": 9752,
             "MdPoints": [
                 0,
                 627,
@@ -16003,7 +16003,7 @@
                 902,
                 721,
                 678,
-                0
+                814
             ],
             "MdPlace": [
                 0,
@@ -16019,7 +16019,7 @@
                 7,
                 7,
                 7,
-                0
+                7
             ],
             "Corrections": {}
         }
@@ -16163,7 +16163,7 @@
         "2026B": {
             "League": "KWBL - Liga 4A",
             "Place": 2,
-            "Points": 9393,
+            "Points": 10712,
             "MdPoints": [
                 0,
                 723,
@@ -16178,7 +16178,7 @@
                 1433,
                 998,
                 1012,
-                0
+                1319
             ],
             "MdPlace": [
                 0,
@@ -16194,7 +16194,7 @@
                 2,
                 2,
                 2,
-                0
+                2
             ],
             "Corrections": {}
         }
@@ -16204,7 +16204,7 @@
         "Info": {
             "KBL Score": 0,
             "League": "KWBL - Liga 4B",
-            "Place": 4
+            "Place": 3
         },
         "2024BA": {
             "League": null,
@@ -16337,8 +16337,8 @@
         },
         "2026B": {
             "League": "KWBL - Liga 4B",
-            "Place": 4,
-            "Points": 10444,
+            "Place": 3,
+            "Points": 11676,
             "MdPoints": [
                 0,
                 1020,
@@ -16353,7 +16353,7 @@
                 712,
                 776,
                 1214,
-                0
+                1232
             ],
             "MdPlace": [
                 0,
@@ -16369,7 +16369,7 @@
                 4,
                 4,
                 4,
-                0
+                3
             ],
             "Corrections": {}
         }
@@ -16513,7 +16513,7 @@
         "2026B": {
             "League": "KWBL - Liga 4B",
             "Place": 6,
-            "Points": 8899,
+            "Points": 9557,
             "MdPoints": [
                 0,
                 588,
@@ -16528,7 +16528,7 @@
                 969,
                 1050,
                 507,
-                0
+                658
             ],
             "MdPlace": [
                 0,
@@ -16544,7 +16544,7 @@
                 6,
                 6,
                 6,
-                0
+                6
             ],
             "Corrections": {}
         }
@@ -16863,7 +16863,7 @@
         "2026B": {
             "League": "KWBL - Liga 4B",
             "Place": 1,
-            "Points": 11647,
+            "Points": 12485,
             "MdPoints": [
                 0,
                 1314,
@@ -16878,7 +16878,7 @@
                 897,
                 1024,
                 869,
-                0
+                838
             ],
             "MdPlace": [
                 0,
@@ -16894,7 +16894,7 @@
                 1,
                 1,
                 1,
-                0
+                1
             ],
             "Corrections": {}
         }
