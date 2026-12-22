@@ -12,6 +12,9 @@ on:
       wettbewerb:
         description: "1 Bundesliga, 2 2. Bundesliga, 4 Frauen-Bundesliga"
         default: "1"
+      wartezeit:
+        description: "Stunden nach dem letzten Anstoss, ab denen ein Spieltag als final gilt"
+        default: "30"
 
 permissions:
   contents: read
@@ -34,9 +37,10 @@ jobs:
           KBL_PASSWORT: ${{ secrets.KBL_PASSWORT }}
           SPIELTAGE: ${{ inputs.spieltage }}
           WETTBEWERB: ${{ inputs.wettbewerb }}
+          WARTEZEIT: ${{ inputs.wartezeit }}
           PYTHONIOENCODING: utf-8
           PYTHONUNBUFFERED: "1"
-        run: python scripts/aktionen_sammeln.py --wettbewerb "${WETTBEWERB:-1}" --nur "$SPIELTAGE"
+        run: python scripts/aktionen_sammeln.py --wettbewerb "${WETTBEWERB:-1}" --nur "$SPIELTAGE" --wartezeit "${WARTEZEIT:-30}"
       # Ausgabe gepackt im Log (Artefakt-Downloads sind aus Claudes Umgebung gesperrt);
       # Claude loescht den Lauf samt Log nach dem Abholen.
       - name: Daten ausgeben
