@@ -152,17 +152,17 @@ def rank_managers_by_total_mdpoints(database, leagues, valid_league_names, seaso
             continue
 
         # Platzierung: wer jetzt in der Liga ist (ohne Zugaenge, die diese Saison in einer anderen Liga
-        # gespielt haben) plus wer beim ersten Einspielen dieses Spieltags schon platziert war und die
-        # Liga inzwischen verlassen hat (Umschichten der Ligen nach dem letzten Spieltag).
+        # gespielt haben) plus alle, die diese Saison in der Liga gespielt und sie inzwischen verlassen haben
+        # (Umschichten nach dem letzten Spieltag, Aussteiger waehrend der Saison).
         mitglieder = [m.i for m in kickbase.league_users(league)
                       if m.i not in gewechselt and not liga_gewechselt(database, m.i, season_name, league.name)]
+        # Ebenso Aussteiger: wer diese Saison in der Liga gespielt hat und vor dem Spieltag ausgetreten ist,
+        # behaelt seine Punkte und wird mitplatziert (sonst bliebe sein alter Platz stehen).
         for mid, d in database.items():
             sd = d.get(season_name) if isinstance(d, dict) else None
             if mid in mitglieder or not isinstance(sd, dict) or sd.get("League") != league.name:
                 continue
-            plaetze = sd.get("MdPlace") or []
-            if matchday_kbl < len(plaetze) and plaetze[matchday_kbl]:
-                mitglieder.append(mid)
+            mitglieder.append(mid)
         league_managers = []
         for manager_id in mitglieder:
             if manager_id in database and season_name in database[manager_id]:

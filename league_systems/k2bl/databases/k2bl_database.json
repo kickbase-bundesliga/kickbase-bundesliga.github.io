@@ -25550,7 +25550,7 @@
                 0,
                 0,
                 0,
-                0
+                12
             ],
             "Corrections": {}
         },
@@ -25900,11 +25900,11 @@
         "Info": {
             "KBL Score": 0,
             "League": "K2BL - Liga 5F",
-            "Place": 12
+            "Place": 13
         },
         "2026B": {
             "League": "K2BL - Liga 5F",
-            "Place": 12,
+            "Place": 13,
             "Points": 0,
             "MdPoints": [
                 0,
@@ -25942,7 +25942,7 @@
                 12,
                 12,
                 12,
-                12
+                13
             ],
             "Corrections": {}
         },
@@ -36304,11 +36304,11 @@
         "Info": {
             "KBL Score": 0,
             "League": "K2BL - Liga 5G",
-            "Place": 3
+            "Place": 11
         },
         "2026B": {
             "League": "K2BL - Liga 5G",
-            "Place": 3,
+            "Place": 11,
             "Points": 11427,
             "MdPoints": [
                 0,
@@ -36346,7 +36346,7 @@
                 3,
                 0,
                 0,
-                0
+                11
             ],
             "Corrections": {}
         }
@@ -36408,11 +36408,11 @@
         "Info": {
             "KBL Score": 0,
             "League": "K2BL - Liga 5G",
-            "Place": 11
+            "Place": 13
         },
         "2026B": {
             "League": "K2BL - Liga 5G",
-            "Place": 11,
+            "Place": 13,
             "Points": 8345,
             "MdPoints": [
                 0,
@@ -36450,7 +36450,7 @@
                 13,
                 12,
                 11,
-                11
+                13
             ],
             "Corrections": {}
         },
@@ -36938,11 +36938,11 @@
         "Info": {
             "KBL Score": 0,
             "League": "K2BL - Liga 5G",
-            "Place": 12
+            "Place": 14
         },
         "2026B": {
             "League": "K2BL - Liga 5G",
-            "Place": 12,
+            "Place": 14,
             "Points": 7528,
             "MdPoints": [
                 0,
@@ -36980,7 +36980,7 @@
                 14,
                 13,
                 12,
-                12
+                14
             ],
             "Corrections": {}
         }
@@ -36990,11 +36990,11 @@
         "Info": {
             "KBL Score": 0,
             "League": "K2BL - Liga 5G",
-            "Place": 14
+            "Place": 16
         },
         "2026B": {
             "League": "K2BL - Liga 5G",
-            "Place": 14,
+            "Place": 16,
             "Points": 5162,
             "MdPoints": [
                 0,
@@ -37032,7 +37032,7 @@
                 16,
                 14,
                 14,
-                14
+                16
             ],
             "Corrections": {}
         }
@@ -37094,11 +37094,11 @@
         "Info": {
             "KBL Score": 0,
             "League": "K2BL - Liga 5G",
-            "Place": 6
+            "Place": 10
         },
         "2026B": {
             "League": "K2BL - Liga 5G",
-            "Place": 6,
+            "Place": 10,
             "Points": 11554,
             "MdPoints": [
                 0,
@@ -37136,7 +37136,7 @@
                 7,
                 6,
                 0,
-                0
+                10
             ],
             "Corrections": {}
         }
@@ -37198,11 +37198,11 @@
         "Info": {
             "KBL Score": 0,
             "League": "K2BL - Liga 5G",
-            "Place": 13
+            "Place": 15
         },
         "2026B": {
             "League": "K2BL - Liga 5G",
-            "Place": 13,
+            "Place": 15,
             "Points": 5238,
             "MdPoints": [
                 0,
@@ -37240,7 +37240,7 @@
                 15,
                 15,
                 13,
-                13
+                15
             ],
             "Corrections": {
                 "1": 682
@@ -37448,11 +37448,11 @@
         "Info": {
             "KBL Score": 0,
             "League": "K2BL - Liga 5G",
-            "Place": 10
+            "Place": 12
         },
         "2026B": {
             "League": "K2BL - Liga 5G",
-            "Place": 10,
+            "Place": 12,
             "Points": 10390,
             "MdPoints": [
                 0,
@@ -37490,7 +37490,7 @@
                 12,
                 11,
                 10,
-                10
+                12
             ],
             "Corrections": {}
         },
@@ -45674,11 +45674,11 @@
         "Info": {
             "KBL Score": 0,
             "League": "K2BL - Liga 5H",
-            "Place": 9
+            "Place": 10
         },
         "2026B": {
             "League": "K2BL - Liga 5H",
-            "Place": 9,
+            "Place": 10,
             "Points": 9139,
             "MdPoints": [
                 0,
@@ -45716,7 +45716,7 @@
                 10,
                 10,
                 10,
-                9
+                10
             ],
             "Corrections": {}
         }
@@ -45830,11 +45830,11 @@
         "Info": {
             "KBL Score": 0,
             "League": "K2BL - Liga 5H",
-            "Place": 10
+            "Place": 11
         },
         "2026B": {
             "League": "K2BL - Liga 5H",
-            "Place": 10,
+            "Place": 11,
             "Points": 8681,
             "MdPoints": [
                 0,
@@ -45872,7 +45872,7 @@
                 11,
                 11,
                 11,
-                10
+                11
             ],
             "Corrections": {}
         }
@@ -45882,11 +45882,11 @@
         "Info": {
             "KBL Score": 0,
             "League": "K2BL - Liga 5H",
-            "Place": 11
+            "Place": 12
         },
         "2026B": {
             "League": "K2BL - Liga 5H",
-            "Place": 11,
+            "Place": 12,
             "Points": 6972,
             "MdPoints": [
                 0,
@@ -45924,7 +45924,7 @@
                 12,
                 12,
                 13,
-                11
+                12
             ],
             "Corrections": {}
         }
@@ -46276,7 +46276,7 @@
                 9,
                 9,
                 9,
-                0
+                9
             ],
             "Corrections": {}
         }
@@ -46286,11 +46286,11 @@
         "Info": {
             "KBL Score": 0,
             "League": "K2BL - Liga 5H",
-            "Place": 12
+            "Place": 13
         },
         "2026B": {
             "League": "K2BL - Liga 5H",
-            "Place": 12,
+            "Place": 13,
             "Points": 6961,
             "MdPoints": [
                 0,
@@ -46328,7 +46328,7 @@
                 13,
                 13,
                 12,
-                12
+                13
             ],
             "Corrections": {}
         },
@@ -46528,11 +46528,11 @@
         "Info": {
             "KBL Score": 0,
             "League": "K2BL - Liga 5H",
-            "Place": 13
+            "Place": 14
         },
         "2026B": {
             "League": "K2BL - Liga 5H",
-            "Place": 13,
+            "Place": 14,
             "Points": 4059,
             "MdPoints": [
                 0,
@@ -46570,7 +46570,7 @@
                 14,
                 14,
                 14,
-                13
+                14
             ],
             "Corrections": {}
         },
@@ -85985,7 +85985,7 @@
         "Info": {
             "KBL Score": 0,
             "League": "K2BL - Liga 5H",
-            "Place": 14
+            "Place": 15
         },
         "2022B": {
             "League": null,
@@ -86349,7 +86349,7 @@
         },
         "2026B": {
             "League": "K2BL - Liga 5H",
-            "Place": 14,
+            "Place": 15,
             "Points": 0,
             "MdPoints": [
                 0,
@@ -86387,7 +86387,7 @@
                 15,
                 15,
                 15,
-                14
+                15
             ]
         }
     },

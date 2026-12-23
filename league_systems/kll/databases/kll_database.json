@@ -732,11 +732,11 @@
         "Info": {
             "KBL Score": 96,
             "League": "KLL - Liga 1",
-            "Place": 16
+            "Place": 17
         },
         "2026B": {
             "League": "KLL - Liga 1",
-            "Place": 16,
+            "Place": 17,
             "Points": 12439,
             "MdPoints": [
                 0,
@@ -776,7 +776,7 @@
                 16,
                 17,
                 17,
-                16
+                17
             ],
             "Corrections": {}
         },
@@ -836,11 +836,11 @@
         "Info": {
             "KBL Score": 119,
             "League": "KLL - Liga 1",
-            "Place": 9
+            "Place": 14
         },
         "2026B": {
             "League": "KLL - Liga 1",
-            "Place": 9,
+            "Place": 14,
             "Points": 13176,
             "MdPoints": [
                 0,
@@ -880,7 +880,7 @@
                 9,
                 10,
                 9,
-                0
+                14
             ],
             "Corrections": {}
         },
@@ -1044,11 +1044,11 @@
         "Info": {
             "KBL Score": 110,
             "League": "KLL - Liga 1",
-            "Place": 15
+            "Place": 16
         },
         "2026B": {
             "League": "KLL - Liga 1",
-            "Place": 15,
+            "Place": 16,
             "Points": 12887,
             "MdPoints": [
                 0,
@@ -1088,7 +1088,7 @@
                 17,
                 16,
                 16,
-                15
+                16
             ],
             "Corrections": {}
         },
@@ -1148,11 +1148,11 @@
         "Info": {
             "KBL Score": 112,
             "League": "KLL - Liga 1",
-            "Place": 14
+            "Place": 15
         },
         "2026B": {
             "League": "KLL - Liga 1",
-            "Place": 14,
+            "Place": 15,
             "Points": 13211,
             "MdPoints": [
                 0,
@@ -1192,7 +1192,7 @@
                 15,
                 15,
                 15,
-                14
+                15
             ],
             "Corrections": {}
         },
@@ -2346,11 +2346,11 @@
         "Info": {
             "KBL Score": 26,
             "League": "KLL - Liga 2",
-            "Place": 13
+            "Place": 14
         },
         "2026B": {
             "League": "KLL - Liga 2",
-            "Place": 13,
+            "Place": 14,
             "Points": 11838,
             "MdPoints": [
                 0,
@@ -2390,7 +2390,7 @@
                 11,
                 12,
                 12,
-                13
+                14
             ],
             "Corrections": {}
         }
@@ -2652,7 +2652,7 @@
                 0,
                 0,
                 0,
-                0
+                15
             ],
             "Corrections": {}
         },
@@ -2712,11 +2712,11 @@
         "Info": {
             "KBL Score": 64,
             "League": "KLL - Liga 2",
-            "Place": 11
+            "Place": 12
         },
         "2026B": {
             "League": "KLL - Liga 2",
-            "Place": 11,
+            "Place": 12,
             "Points": 12650,
             "MdPoints": [
                 0,
@@ -2756,7 +2756,7 @@
                 13,
                 13,
                 13,
-                11
+                12
             ],
             "Corrections": {}
         },
@@ -2816,11 +2816,11 @@
         "Info": {
             "KBL Score": 42,
             "League": "KLL - Liga 2",
-            "Place": 12
+            "Place": 13
         },
         "2026B": {
             "League": "KLL - Liga 2",
-            "Place": 12,
+            "Place": 13,
             "Points": 11976,
             "MdPoints": [
                 0,
@@ -2860,7 +2860,7 @@
                 14,
                 14,
                 14,
-                12
+                13
             ],
             "Corrections": {}
         },
@@ -2920,11 +2920,11 @@
         "Info": {
             "KBL Score": 43,
             "League": "KLL - Liga 2",
-            "Place": 14
+            "Place": 16
         },
         "2026B": {
             "League": "KLL - Liga 2",
-            "Place": 14,
+            "Place": 16,
             "Points": 98,
             "MdPoints": [
                 0,
@@ -2964,7 +2964,7 @@
                 15,
                 15,
                 15,
-                14
+                16
             ],
             "Corrections": {}
         },
@@ -3024,11 +3024,11 @@
         "Info": {
             "KBL Score": 47,
             "League": "KLL - Liga 2",
-            "Place": 8
+            "Place": 11
         },
         "2026B": {
             "League": "KLL - Liga 2",
-            "Place": 8,
+            "Place": 11,
             "Points": 13173,
             "MdPoints": [
                 0,
@@ -3068,7 +3068,7 @@
                 7,
                 7,
                 8,
-                0
+                11
             ],
             "Corrections": {}
         },
@@ -3548,11 +3548,11 @@
         "Info": {
             "KBL Score": 19,
             "League": "KLL - Liga 3",
-            "Place": 13
+            "Place": 14
         },
         "2026B": {
             "League": "KLL - Liga 3",
-            "Place": 13,
+            "Place": 14,
             "Points": 11392,
             "MdPoints": [
                 0,
@@ -3592,7 +3592,7 @@
                 13,
                 13,
                 12,
-                13
+                14
             ],
             "Corrections": {}
         },
@@ -3706,11 +3706,11 @@
         "Info": {
             "KBL Score": 10,
             "League": "KLL - Liga 3",
-            "Place": 11
+            "Place": 12
         },
         "2026B": {
             "League": "KLL - Liga 3",
-            "Place": 11,
+            "Place": 12,
             "Points": 11548,
             "MdPoints": [
                 0,
@@ -3750,7 +3750,7 @@
                 9,
                 10,
                 11,
-                11
+                12
             ],
             "Corrections": {}
         }
@@ -3976,11 +3976,11 @@
         "Info": {
             "KBL Score": 11,
             "League": "KLL - Liga 3",
-            "Place": 5
+            "Place": 11
         },
         "2026B": {
             "League": "KLL - Liga 3",
-            "Place": 5,
+            "Place": 11,
             "Points": 11477,
             "MdPoints": [
                 0,
@@ -4020,7 +4020,7 @@
                 5,
                 0,
                 0,
-                0
+                11
             ],
             "Corrections": {}
         }
@@ -4138,11 +4138,11 @@
         "Info": {
             "KBL Score": 9,
             "League": "KLL - Liga 3",
-            "Place": 12
+            "Place": 13
         },
         "2026B": {
             "League": "KLL - Liga 3",
-            "Place": 12,
+            "Place": 13,
             "Points": 11105,
             "MdPoints": [
                 0,
@@ -4182,7 +4182,7 @@
                 10,
                 12,
                 13,
-                12
+                13
             ],
             "Corrections": {}
         }

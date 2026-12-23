@@ -841,7 +841,7 @@
         "Info": {
             "KBL Score": 164,
             "League": "KWBL - Liga 3A",
-            "Place": 8
+            "Place": 11
         },
         "2024BA": {
             "League": "KWBL - Liga 1",
@@ -974,7 +974,7 @@
         },
         "2026B": {
             "League": "KWBL - Liga 3A",
-            "Place": 8,
+            "Place": 11,
             "Points": 8955,
             "MdPoints": [
                 0,
@@ -1006,7 +1006,7 @@
                 10,
                 8,
                 8,
-                0
+                11
             ],
             "Corrections": {}
         }
@@ -6546,7 +6546,7 @@
         "Info": {
             "KBL Score": 0,
             "League": "KWBL - Liga 4B",
-            "Place": 7
+            "Place": 8
         },
         "2024BA": {
             "League": "KWBL - Liga 4B",
@@ -6679,7 +6679,7 @@
         },
         "2026B": {
             "League": "KWBL - Liga 4B",
-            "Place": 7,
+            "Place": 8,
             "Points": -14300,
             "MdPoints": [
                 0,
@@ -6711,7 +6711,7 @@
                 7,
                 7,
                 7,
-                7
+                8
             ],
             "Corrections": {}
         }
@@ -12028,7 +12028,7 @@
         "Info": {
             "KBL Score": 9,
             "League": "KWBL - Liga 3A",
-            "Place": 11
+            "Place": 12
         },
         "2024BA": {
             "League": null,
@@ -12161,7 +12161,7 @@
         },
         "2026B": {
             "League": "KWBL - Liga 3A",
-            "Place": 11,
+            "Place": 12,
             "Points": 8774,
             "MdPoints": [
                 0,
@@ -12193,7 +12193,7 @@
                 12,
                 12,
                 12,
-                11
+                12
             ],
             "Corrections": {}
         }
@@ -16719,7 +16719,7 @@
                 0,
                 0,
                 0,
-                0
+                7
             ],
             "Corrections": {}
         }
