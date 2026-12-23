@@ -265,6 +265,16 @@ td.lg.l{font-size:13px}
 /* Pokal-Anmeldung und Rundenplan */
 .reg{padding:16px;display:grid;gap:12px}
 .reg .regtop{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+.ligakreis{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}
+.ligakreis svg{width:180px;height:180px;flex:none}
+.ligakreis svg path{stroke:var(--surface);stroke-width:2;cursor:default}
+.ligakreis svg path:hover{opacity:.8}
+.ligakreis .mitte{font:800 30px/1 var(--display);fill:var(--ink)}
+.ligakreis .mitte2{font:700 11px/1 var(--display);letter-spacing:.1em;fill:var(--muted)}
+.ligakreis .leg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:4px 18px;flex:1;min-width:240px}
+.ligakreis .leg div{display:grid;grid-template-columns:12px 1fr auto auto;gap:8px;align-items:center;font-size:14px}
+.ligakreis .leg i{width:12px;height:12px;border-radius:3px;display:block}
+.ligakreis .leg b{font-variant-numeric:tabular-nums} .ligakreis .leg span.p{color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums;min-width:3.2em;text-align:right}
 .reg .big{font:800 26px/1 var(--display);font-variant-numeric:tabular-nums}
 .reg .lbl{font:700 12px/1 var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
 a.cta{display:inline-block;background:var(--accent);color:var(--on-accent,#fff);text-decoration:none;border-radius:999px;padding:9px 18px;font:800 16px/1.2 var(--display);letter-spacing:.03em}
@@ -776,6 +786,42 @@ function regCheck(reg, list){
   });
   return out;
 }
+// Kreis: Teilnehmer je Liga (Liga 4 und 5 je Staffel einzeln), erst wenn die Ligen bekannt sind
+const KREIS_FARBEN = {1: ['#257de0'], 2: ['#f47230'], 3: ['#00b894'],
+  4: ['#3f27b8', '#6a4ce2', '#a291f0'],
+  5: ['#7d1645', '#a8285f', '#cf3f79', '#e66c9c', '#f09bbd', '#f6c4d8']};
+function ligaKreisHTML(rows){
+  const gruppen = new Map();
+  rows.filter(r => r.st === 'ok' && r.l).forEach(r => {
+    const code = r.l.replace(/^\S+\s+/, '');             // "KBL 5C" -> "5C"
+    const nr = parseInt(code, 10);
+    const key = (nr === 4 || nr === 5) ? code : String(nr);
+    if (!gruppen.has(key)) gruppen.set(key, { key, nr, staffel: key.replace(/^\d+/, ''), n: 0 });
+    gruppen.get(key).n++;
+  });
+  const liste = [...gruppen.values()].sort((a, b) => a.nr - b.nr || a.staffel.localeCompare(b.staffel));
+  const summe = liste.reduce((a, g) => a + g.n, 0);
+  if (!summe) return '';
+  liste.forEach(g => { const f = KREIS_FARBEN[g.nr] || ['#888'];
+    const i = g.staffel ? Math.max(0, g.staffel.charCodeAt(0) - 65) : 0; g.farbe = f[Math.min(i, f.length - 1)];
+    g.name = 'Liga ' + g.key; });
+  const R = 88, r0 = 56, cx = 90, cy = 90;
+  const pt = (w, rad) => [cx + rad * Math.sin(w), cy - rad * Math.cos(w)];
+  let w = 0, pfade = '';
+  liste.forEach(g => {
+    const a = g.n / summe * Math.PI * 2, w2 = w + a;
+    const titel = `${g.name}: ${g.n} (${Math.round(g.n / summe * 100)} %)`;
+    if (liste.length === 1) pfade += `<path d="M${cx} ${cy - R}A${R} ${R} 0 1 1 ${cx - .01} ${cy - R}L${cx - .01} ${cy - r0}A${r0} ${r0} 0 1 0 ${cx} ${cy - r0}Z" fill="${g.farbe}"><title>${esc(titel)}</title></path>`;
+    else { const gr = a > Math.PI ? 1 : 0, [x1, y1] = pt(w, R), [x2, y2] = pt(w2, R), [x3, y3] = pt(w2, r0), [x4, y4] = pt(w, r0);
+      pfade += `<path d="M${x1} ${y1}A${R} ${R} 0 ${gr} 1 ${x2} ${y2}L${x3} ${y3}A${r0} ${r0} 0 ${gr} 0 ${x4} ${y4}Z" fill="${g.farbe}"><title>${esc(titel)}</title></path>`; }
+    w = w2;
+  });
+  return `<div><div class="lbl">Teilnehmer je Liga</div><div class="ligakreis">
+    <svg viewBox="0 0 180 180" role="img" aria-label="Teilnehmer je Liga: ${esc(liste.map(g => g.name + ' ' + g.n).join(', '))}">${pfade}
+      <text class="mitte" x="90" y="92" text-anchor="middle">${summe}</text><text class="mitte2" x="90" y="110" text-anchor="middle">DABEI</text></svg>
+    <div class="leg">${liste.map(g => `<div><i style="background:${g.farbe}"></i><span>${esc(g.name)}</span><b>${g.n}</b><span class="p">${(g.n / summe * 100).toLocaleString('de-DE', {maximumFractionDigits: 1})} %</span></div>`).join('')}</div>
+  </div></div>`;
+}
 function planHTML(plan, doneSizes){
   if (!plan || !plan.length) return '';
   return `<div class="plan">${plan.map(r => `<div class="pr ${doneSizes && doneSizes.has(r.size) ? 'done' : ''}"><b>${esc(roundName(r.size))}</b>
@@ -801,6 +847,7 @@ async function regHTML(idx){
       ${open && reg.form ? `<a class="cta" href="${esc(reg.form)}" target="_blank" rel="noopener">Jetzt anmelden</a>` : ''}
     </div>
     <p class="muted" style="margin:0">Anmelden mit deiner Kickbase-ID (App: Einstellungen → Mitgliedsnummer). Teilnehmen dürfen alle aus Ligen mit Pokal-Faktor. Erste Runde: Live-Auslosung ${esc(whenText(Date.parse(reg.draw)))}.${src === 'stand' ? ' Liste: Stand der letzten Aktualisierung der Seite.' : ''}</p>
+    ${reg.leagues_known ? ligaKreisHTML(rows) : ''}
     ${plan ? `<div><div class="lbl">Voraussichtlicher Rundenplan bei ${ok} Teilnehmern</div>${planHTML(plan)}</div>` : ''}
     ${rows.length ? `<div class="field"><label for="regQ">Bin ich dabei?</label><input type="search" id="regQ" placeholder="Name oder ID" value="${esc(state.regQ || '')}"></div>
     <div class="scroll"><table><thead><tr><th class="r">#</th><th>Manager</th><th>Liga</th><th>Status</th></tr></thead><tbody>
