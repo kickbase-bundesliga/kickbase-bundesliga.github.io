@@ -8,6 +8,8 @@
         "abrechnung_uhr": 18, "nach_abrechnung_minuten": 60,
         "neue_saison": true
     },
+    "punkte_aus_spieltagen": true,
+    "nicht_gewertet": {"2027A": [23]},
     "wettbewerb_name": "La-Liga",
     "marktwerte": "la-liga",
     "cup_scores": [50, 30, 20, 10, 5, 0],

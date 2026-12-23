@@ -352,6 +352,39 @@ def total_points_upto(season_data, matchday_kbl):
     return md_sum + correction_upto(season_data, matchday_kbl)
 
 
+def abschluss_werte(database, config):
+    """Nur fuer Systeme mit "punkte_aus_spieltagen": true in der Config: Platz und Gesamtpunkte je Manager
+    und Saison aus unseren eigenen Spieltagen (+ Korrekturen) statt aus der Kickbase-Gesamtsumme. Die
+    enthaelt auch vorgezogene Spiele spaeterer Spieltage (La Liga: Spieltag 23 schon im Dezember).
+    Ausgestiegene Manager zaehlen mit - wie in der laufenden Tabelle der Webseite.
+    Saisons, von denen nur die Abschlusstabelle vorliegt, bleiben unberuehrt.
+    -> {(manager_id, saison): (platz, punkte)}"""
+    if not config.get("punkte_aus_spieltagen"):
+        return {}
+    ligen = {}
+    for mid, m in database.items():
+        if str(mid) == str(config.get("admin_id")) or not isinstance(m, dict):
+            continue
+        for sc in config["seasons"]:
+            d = m.get(sc["name"])
+            if isinstance(d, dict) and d.get("League") and not d.get("FinalOnly"):
+                punkte = total_points_upto(d, len(d.get("MdPoints") or []))
+                ligen.setdefault((sc["name"], d["League"]), []).append((punkte, mid, bool(any(d.get("MdPoints") or []))))
+    werte = {}
+    for (saison, _), zeilen in ligen.items():
+        if not any(z[2] for z in zeilen):
+            continue
+        for platz, (punkte, mid, _) in enumerate(sorted(zeilen, key=lambda z: -z[0]), start=1):
+            werte[(mid, saison)] = (platz, punkte)
+    return werte
+
+
+def nicht_gewertet(config, saison_name):
+    """Spieltage (Nummer des Wettbewerbs), die in dieser Saison nicht zaehlen.
+    Config: "nicht_gewertet": {"2027A": [23]}"""
+    return set(int(t) for t in (config.get("nicht_gewertet") or {}).get(saison_name, []))
+
+
 def record_correction(season_data, matchday_kbl, correction_total):
     """Speichert neue Korrekturen. correction_total ist die laut Kickbase
     aktuell gueltige Gesamtkorrektur (tp - Summe aller mdp). Neu ist nur der

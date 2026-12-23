@@ -49,6 +49,10 @@ def run(system, matchday, cup=False, images=True, extras=True, website=True):
         print("\n   🏆 Pokalrunde auswerten")
         league_system_kbl_cup.get_round_results(system, season["name"], matchday)
 
+    if extras and matchday in utils.nicht_gewertet(utils.read_json(f"config/{system}"), season["name"]):
+        print("\n   🚫 Spieltag ohne Wertung - keine Aufstellungen und Elfen")
+        extras = False
+
     if extras:
         print("\n   ⚽ Kaderwerte, Aufstellungen und Elfen des Spieltags")
         try:

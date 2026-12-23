@@ -64,6 +64,8 @@ def holen(system, saison, bl_tag, now, log=print, pruefen=False):
     config = utils.read_json("config/%s" % system)
     if (config.get("automatik") or {}).get("vorlaeufig") is False:
         return False
+    if bl_tag in utils.nicht_gewertet(config, saison["name"]):
+        return False
     md = utils.get_kbl_matchday(bl_tag, saison["name"], system)
     log("⏱️  Vorlaeufiger Stand Spieltag %d (= %s-Spieltag %s)" % (bl_tag, system.upper(), md))
     if pruefen:

@@ -197,6 +197,9 @@ def build_system(system):
             league_cfg[n] = lc
 
     managers = {mid: m for mid, m in database.items() if str(mid) != admin}
+    # Platz und Punkte aus unseren Spieltagen (nur im Speicher, nur mit "punkte_aus_spieltagen")
+    for (mid, s), (platz, punkte) in utils.abschluss_werte(database, config).items():
+        managers[mid][s]["Place"], managers[mid][s]["Points"] = platz, punkte
 
     # Ligen frueherer Saisons mit fester Ebene (config "alte_ligen"), ohne Farbzonen
     for n, lv in (config.get("alte_ligen") or {}).items():
@@ -284,6 +287,7 @@ def build_system(system):
                 "zones": lc.get("distribution", []),
                 "rows": leagues[name],
             })
+        ohne = sorted(t - int(scfg["first_matchday"]) + 1 for t in utils.nicht_gewertet(config, s))
         data = {
             "season": s,
             "current": s == current,
@@ -291,6 +295,7 @@ def build_system(system):
             "first_matchday": int(scfg["first_matchday"]),
             "matchdays": int(scfg["matchday_number"]),
             "last_md": last_md,
+            **({"unscored": ohne} if ohne else {}),
             "leagues": league_list,
             **({"provisional": provisional} if provisional else {}),
         }

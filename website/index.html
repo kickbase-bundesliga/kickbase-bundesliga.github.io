@@ -626,7 +626,7 @@ async function viewTables(){
 
   const mdOpts = [];
   const prov = season.provisional && season.provisional.md === x ? season.provisional : null;
-  for (let i = season.last_md; i >= 0; i--) mdOpts.push(`<option value="${i}" ${i === x ? 'selected' : ''}>${i === 0 ? 'Vor Saisonstart' : `Spieltag ${i}`}${season.provisional && season.provisional.md === i ? ' (vorläufig)' : ''}</option>`);
+  for (let i = season.last_md; i >= 0; i--) mdOpts.push(`<option value="${i}" ${i === x ? 'selected' : ''}>${i === 0 ? 'Vor Saisonstart' : `Spieltag ${i}`}${season.provisional && season.provisional.md === i ? ' (vorläufig)' : ''}${(season.unscored || []).includes(i) ? ' (ohne Wertung)' : ''}</option>`);
   const realMd = x > 0 ? season.first_matchday + x - 1 : null;
   const leader = rows[0];
 

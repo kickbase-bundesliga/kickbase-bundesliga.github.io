@@ -14,6 +14,9 @@ def fill_database(system, matchday_real, season):
     utils.backup_file(filename)
     valid_league_names = utils.get_valid_league_names(system)
     database = utils.read_json(filename)
+    ohne_wertung = matchday_real in utils.nicht_gewertet(utils.read_json("config/" + system), season["name"])
+    if ohne_wertung:
+        print(f"🚫 Spieltag {matchday_real} wird in Saison {season['name']} nicht gewertet - alle bekommen 0 Punkte.")
 
     # Loop over all leagues and managers
     gesehen = {}
@@ -64,6 +67,9 @@ def fill_database(system, matchday_real, season):
                         manager_mdPoints = 0
                         manager_mdPlace = 17
                         print("   Exception, no data found, adding 0 points and last place")
+
+                    if ohne_wertung:
+                        manager_mdPoints = 0
 
                     if manager_id not in database or season["name"] not in database[manager_id]:
                         # Nachruecker waehrend der Saison: Eintrag wie beim Saisonstart anlegen

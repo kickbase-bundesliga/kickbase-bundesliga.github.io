@@ -31,6 +31,8 @@ def update_kbl_score(system):
     for season in reversed(config['seasons']):
         seasons.append(season['name'])
 
+    abschluss = utils.abschluss_werte(database, config)
+
     # Loop over all managers in database
     for manager_id in database:
         if str(manager_id) != str(config['admin_id']):
@@ -42,6 +44,7 @@ def update_kbl_score(system):
             for season in seasons:
                 try:
                     place = database[manager_id][season]["Place"]
+                    place = abschluss.get((manager_id, season), (place,))[0]
                 except:
                     place = None
                 if place is None:
