@@ -796,7 +796,7 @@ async function regHTML(idx){
     <div class="regtop">
       <div><div class="lbl">Anmeldung Pokal ${esc(reg.season)}</div><div class="big">${open ? 'offen' : 'geschlossen'}</div></div>
       <div><div class="lbl">${open ? 'Anmeldeschluss' : 'Auslosung 1. Runde'}</div><div class="big">${esc(whenText(open ? until : Date.parse(reg.draw)))}</div>
-        ${open ? `<div class="muted">noch ${esc(durText((until - now) / 1000))} · Anstoß des 2. Spieltags</div>` : ''}</div>
+        ${open ? `<div class="muted">noch ${esc(durText((until - now) / 1000))} · Anstoß des ${reg.until_md || 2}. Spieltags</div>` : ''}</div>
       <div><div class="lbl">Angemeldet</div><div class="big">${ok}</div></div>
       ${open && reg.form ? `<a class="cta" href="${esc(reg.form)}" target="_blank" rel="noopener">Jetzt anmelden</a>` : ''}
     </div>

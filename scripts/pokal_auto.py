@@ -166,11 +166,14 @@ def abrechnung(system, letzter_anstoss):
     return letzter_anstoss + timedelta(hours=float(einst.get("wartezeit_stunden", 12)))
 
 
-def anmeldeschluss(saison, plan):
-    zweiter = int(saison["first_matchday"]) + 1
-    if zweiter not in plan:
+def anmeldeschluss(saison, plan, ein=None):
+    """Anstoss des 2. Spieltags der Saison. Je Saison abweichend ueber die Einstellung
+    "anmeldeschluss_spieltag": {"2027A": 3} (Spieltag der Saison, z. B. wegen englischer Woche)."""
+    nr = int(((ein or {}).get("anmeldeschluss_spieltag") or {}).get(saison["name"], 2))
+    tag = int(saison["first_matchday"]) + nr - 1
+    if tag not in plan:
         return None
-    return min(plan[zweiter])
+    return min(plan[tag])
 
 
 def rundenplan(system, saison, plan, groesse, erste_auslosung):
@@ -226,7 +229,7 @@ def anmeldung_schreiben(system, saison, plan, log=print):
     if not ein.get("formular") or not ein.get("antworten_csv"):
         log("⚠️  Pokal-Automatik %s: Formular oder Antworten-CSV fehlt in config/%s.json - keine Anmeldung." % (system.upper(), system))
         return
-    schluss = anmeldeschluss(saison, plan)
+    schluss = anmeldeschluss(saison, plan, ein)
     if schluss is None:
         return
     erste = naechster_termin(schluss, ein["erste_auslosung"]["wochentag"], ein["erste_auslosung"]["uhr"])
@@ -245,7 +248,9 @@ def anmeldung_schreiben(system, saison, plan, log=print):
             plaene[str(2 ** k)] = rundenplan(system, saison, plan, 2 ** k, erste)
         except ValueError:
             pass
-    neu = {"saison": saison["name"], "ab": ab, "schluss": iso(schluss), "auslosung": iso(erste),
+    neu = {"saison": saison["name"], "ab": ab, "schluss": iso(schluss),
+           "schluss_spieltag": int((ein.get("anmeldeschluss_spieltag") or {}).get(saison["name"], 2)),
+           "auslosung": iso(erste),
            "formular": ein.get("formular"), "csv": ein.get("antworten_csv"), "plaene": plaene}
     p = pfad(system, "Anmeldung", saison["name"])
     if lesen(p) != neu:

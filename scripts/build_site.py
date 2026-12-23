@@ -158,7 +158,7 @@ def pokal_anmeldung(system, config, saison, cups, managers, league_cfg):
             print(f"   ⚠️  Pokal-Anmeldungen nicht lesbar: {e}")
     plaene = {k: [{"size": r["groesse"], "md": r["spieltag"], "kmd": r["kbl_spieltag"], "draw": r["auslosung"]}
                   for r in v] for k, v in (an.get("plaene") or {}).items()}
-    return {"season": saison, "from": an.get("ab"), "until": an["schluss"], "draw": an["auslosung"],
+    return {"season": saison, "from": an.get("ab"), "until": an["schluss"], "until_md": an.get("schluss_spieltag", 2), "draw": an["auslosung"],
             "form": an.get("formular"), "csv": an.get("csv"), "members": mitglieder,
             "leagues_known": liga_bekannt, "entries": angemeldet, "plans": plaene}
 
