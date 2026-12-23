@@ -1,0 +1,242 @@
+{
+  "saison": "2027A",
+  "ab": "2026-09-04T18:30:00Z",
+  "schluss": "2027-01-12T17:30:00Z",
+  "auslosung": "2027-01-17T19:00:00Z",
+  "formular": "https://docs.google.com/forms/d/e/1FAIpQLSdF1famBYsLVh4Nc47lTD3xdyeargOER8suXr2i8fSVUa6fHQ/viewform",
+  "csv": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ_xlQdRRh_nwQt-VRMssLFqwYuezFSUFtgZ7NCRDG7c4EkahX7_ZJ7M6Xz97JHj4D-0EBgIYOzlqo_/pub?gid=236768903&single=true&output=csv",
+  "plaene": {
+    "2": [
+      {
+        "groesse": 2,
+        "spieltag": 33,
+        "kbl_spieltag": 19,
+        "auslosung": "2027-01-17T19:00:00Z"
+      }
+    ],
+    "4": [
+      {
+        "groesse": 4,
+        "spieltag": 31,
+        "kbl_spieltag": 17,
+        "auslosung": "2027-01-17T19:00:00Z"
+      },
+      {
+        "groesse": 2,
+        "spieltag": 33,
+        "kbl_spieltag": 19,
+        "auslosung": "2027-04-28T18:00:00Z"
+      }
+    ],
+    "8": [
+      {
+        "groesse": 8,
+        "spieltag": 29,
+        "kbl_spieltag": 15,
+        "auslosung": "2027-01-17T19:00:00Z"
+      },
+      {
+        "groesse": 4,
+        "spieltag": 31,
+        "kbl_spieltag": 17,
+        "auslosung": "2027-04-14T18:00:00Z"
+      },
+      {
+        "groesse": 2,
+        "spieltag": 33,
+        "kbl_spieltag": 19,
+        "auslosung": "2027-04-28T18:00:00Z"
+      }
+    ],
+    "16": [
+      {
+        "groesse": 16,
+        "spieltag": 27,
+        "kbl_spieltag": 13,
+        "auslosung": "2027-01-17T19:00:00Z"
+      },
+      {
+        "groesse": 8,
+        "spieltag": 29,
+        "kbl_spieltag": 15,
+        "auslosung": "2027-03-24T19:00:00Z"
+      },
+      {
+        "groesse": 4,
+        "spieltag": 31,
+        "kbl_spieltag": 17,
+        "auslosung": "2027-04-14T18:00:00Z"
+      },
+      {
+        "groesse": 2,
+        "spieltag": 33,
+        "kbl_spieltag": 19,
+        "auslosung": "2027-04-28T18:00:00Z"
+      }
+    ],
+    "32": [
+      {
+        "groesse": 32,
+        "spieltag": 25,
+        "kbl_spieltag": 11,
+        "auslosung": "2027-01-17T19:00:00Z"
+      },
+      {
+        "groesse": 16,
+        "spieltag": 27,
+        "kbl_spieltag": 13,
+        "auslosung": "2027-03-10T19:00:00Z"
+      },
+      {
+        "groesse": 8,
+        "spieltag": 29,
+        "kbl_spieltag": 15,
+        "auslosung": "2027-03-24T19:00:00Z"
+      },
+      {
+        "groesse": 4,
+        "spieltag": 31,
+        "kbl_spieltag": 17,
+        "auslosung": "2027-04-14T18:00:00Z"
+      },
+      {
+        "groesse": 2,
+        "spieltag": 33,
+        "kbl_spieltag": 19,
+        "auslosung": "2027-04-28T18:00:00Z"
+      }
+    ],
+    "64": [
+      {
+        "groesse": 64,
+        "spieltag": 23,
+        "kbl_spieltag": 9,
+        "auslosung": "2027-01-17T19:00:00Z"
+      },
+      {
+        "groesse": 32,
+        "spieltag": 25,
+        "kbl_spieltag": 11,
+        "auslosung": "2027-03-03T19:00:00Z"
+      },
+      {
+        "groesse": 16,
+        "spieltag": 27,
+        "kbl_spieltag": 13,
+        "auslosung": "2027-03-10T19:00:00Z"
+      },
+      {
+        "groesse": 8,
+        "spieltag": 29,
+        "kbl_spieltag": 15,
+        "auslosung": "2027-03-24T19:00:00Z"
+      },
+      {
+        "groesse": 4,
+        "spieltag": 31,
+        "kbl_spieltag": 17,
+        "auslosung": "2027-04-14T18:00:00Z"
+      },
+      {
+        "groesse": 2,
+        "spieltag": 33,
+        "kbl_spieltag": 19,
+        "auslosung": "2027-04-28T18:00:00Z"
+      }
+    ],
+    "128": [
+      {
+        "groesse": 128,
+        "spieltag": 21,
+        "kbl_spieltag": 7,
+        "auslosung": "2027-01-17T19:00:00Z"
+      },
+      {
+        "groesse": 64,
+        "spieltag": 23,
+        "kbl_spieltag": 9,
+        "auslosung": "2027-02-17T19:00:00Z"
+      },
+      {
+        "groesse": 32,
+        "spieltag": 25,
+        "kbl_spieltag": 11,
+        "auslosung": "2027-03-03T19:00:00Z"
+      },
+      {
+        "groesse": 16,
+        "spieltag": 27,
+        "kbl_spieltag": 13,
+        "auslosung": "2027-03-10T19:00:00Z"
+      },
+      {
+        "groesse": 8,
+        "spieltag": 29,
+        "kbl_spieltag": 15,
+        "auslosung": "2027-03-24T19:00:00Z"
+      },
+      {
+        "groesse": 4,
+        "spieltag": 31,
+        "kbl_spieltag": 17,
+        "auslosung": "2027-04-14T18:00:00Z"
+      },
+      {
+        "groesse": 2,
+        "spieltag": 33,
+        "kbl_spieltag": 19,
+        "auslosung": "2027-04-28T18:00:00Z"
+      }
+    ],
+    "256": [
+      {
+        "groesse": 256,
+        "spieltag": 19,
+        "kbl_spieltag": 5,
+        "auslosung": "2027-01-17T19:00:00Z"
+      },
+      {
+        "groesse": 128,
+        "spieltag": 21,
+        "kbl_spieltag": 7,
+        "auslosung": "2027-02-03T19:00:00Z"
+      },
+      {
+        "groesse": 64,
+        "spieltag": 23,
+        "kbl_spieltag": 9,
+        "auslosung": "2027-02-17T19:00:00Z"
+      },
+      {
+        "groesse": 32,
+        "spieltag": 25,
+        "kbl_spieltag": 11,
+        "auslosung": "2027-03-03T19:00:00Z"
+      },
+      {
+        "groesse": 16,
+        "spieltag": 27,
+        "kbl_spieltag": 13,
+        "auslosung": "2027-03-10T19:00:00Z"
+      },
+      {
+        "groesse": 8,
+        "spieltag": 29,
+        "kbl_spieltag": 15,
+        "auslosung": "2027-03-24T19:00:00Z"
+      },
+      {
+        "groesse": 4,
+        "spieltag": 31,
+        "kbl_spieltag": 17,
+        "auslosung": "2027-04-14T18:00:00Z"
+      },
+      {
+        "groesse": 2,
+        "spieltag": 33,
+        "kbl_spieltag": 19,
+        "auslosung": "2027-04-28T18:00:00Z"
+      }
+    ]
+  }
+}
