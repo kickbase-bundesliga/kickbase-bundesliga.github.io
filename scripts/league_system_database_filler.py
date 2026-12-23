@@ -18,6 +18,13 @@ def fill_database(system, matchday_real, season):
     if ohne_wertung:
         print(f"🚫 Spieltag {matchday_real} wird in Saison {season['name']} nicht gewertet - alle bekommen 0 Punkte.")
 
+    # Ligen, in denen dieser Spieltag schon eingespielt ist (= erneuter Abruf, z. B. Nachkontrolle)
+    schon_da = set()
+    for d in database.values():
+        sd = d.get(season["name"]) if isinstance(d, dict) else None
+        if isinstance(sd, dict) and matchday_kbl and matchday_kbl < len(sd.get("MdPlace") or []) and sd["MdPlace"][matchday_kbl]:
+            schon_da.add(sd.get("League"))
+
     # Loop over all leagues and managers
     gesehen = {}
     gewechselt = {}   # Manager-ID -> Liga dieser Saison (hat die Liga nach Saisonende schon gewechselt)
@@ -38,6 +45,13 @@ def fill_database(system, matchday_real, season):
                     # z. B. Umzug zum Saisonstart noch nicht fertig: es zaehlt die zuletzt gelesene Liga
                     print(f"⚠️  {manager.n} ({manager_id}) ist in mehreren Ligen: {gesehen[manager_id]} und {league.name}.")
                 gesehen[manager_id] = league.name
+
+                sd_alt = (database.get(manager_id) or {}).get(season["name"]) or {}
+                if manager_id != adm_id and league.name in schon_da and not sd_alt.get("League"):
+                    # Erneuter Abruf: neu in der Liga -> gehoert zur naechsten Saison bzw. kommt mit dem
+                    # naechsten Spieltag dazu, nicht nachtraeglich in einen schon abgerechneten.
+                    print(f"↪️  {manager.n} ({manager_id}) ist neu in {league.name} - beim erneuten Abruf uebersprungen.")
+                    continue
 
                 # If it's not the admin, extract data from API
                 if manager_id != adm_id:
@@ -67,6 +81,12 @@ def fill_database(system, matchday_real, season):
                         manager_mdPoints = 0
                         manager_mdPlace = 17
                         print("   Exception, no data found, adding 0 points and last place")
+
+                    if league.name in schon_da and zurueckgesetzt(
+                            sd_alt, matchday_kbl, manager_total_points, manager_mdPoints):
+                        print(f"   🛡️  {manager.n} ({manager_id}): Kickbase liefert keine Punkte mehr (Liga "
+                              f"zurueckgesetzt?) - gespeicherte Daten bleiben unveraendert.")
+                        continue
 
                     if ohne_wertung:
                         manager_mdPoints = 0
@@ -107,6 +127,21 @@ def liga_gewechselt(database, manager_id, season_name, liga):
     if alt and alt != liga and any(d.get("MdPoints") or []):
         return alt
     return None
+
+
+def zurueckgesetzt(sd, matchday_kbl, neu_gesamt, neu_md):
+    """Reset-Schutz beim erneuten Abruf: True, wenn die Liga offenbar schon zurueckgesetzt ist (Hard Reset
+    vor der neuen Saison). Dann duerfen die gespeicherten Punkte nicht mit Nullen ueberschrieben werden."""
+    punkte = sd.get("MdPoints") or []
+    if not any(punkte):
+        return False
+    alt_md = punkte[matchday_kbl] if matchday_kbl < len(punkte) else 0
+    if alt_md and not neu_md:
+        return True
+    if not neu_gesamt:
+        return True
+    summe = sum(p or 0 for p in punkte)
+    return summe > 1000 and (neu_gesamt or 0) < summe / 2
 
 
 def rank_managers_by_total_mdpoints(database, leagues, valid_league_names, season_name, matchday_kbl, kickbase,

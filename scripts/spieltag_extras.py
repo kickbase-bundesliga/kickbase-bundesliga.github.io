@@ -264,6 +264,27 @@ def hole_spieltag(api, system, bl_md, ligen, admin, spieler, log=print):
     }
 
 
+def reset_schutz(alt, neu, log=print):
+    """Erneuter Abruf eines Spieltags: False = alten Datensatz behalten, weil Ligen schon zurueckgesetzt
+    oder umgeschichtet sind. Sonst werden nur Manager, die ihre Liga verlassen haben, aus dem alten
+    Datensatz uebernommen (sonst verschwaenden sie rueckwirkend aus dem Spieltag)."""
+    if not alt or not alt.get("managers"):
+        return True
+    a, n = alt["managers"], neu["managers"]
+    weg = [u for u in a if u not in n]
+    kaputt = [u for u in a if u in n and (n[u]["l"] != a[u]["l"] or (a[u].get("mdp") and not n[u].get("mdp")))]
+    dazu = [u for u in n if u not in a]
+    if kaputt or len(weg) > max(3, 0.1 * len(a)):
+        log("   🛡️  Ligen schon zurueckgesetzt oder umgeschichtet (%d Manager) - gespeicherter Spieltag bleibt."
+            % (len(kaputt) + len(weg)))
+        return False
+    for u in dazu:
+        del n[u]
+    for u in weg:
+        n[u] = a[u]
+    return True
+
+
 def run(system, bl_spieltage, log=print):
     """bl_spieltage: Liste von Bundesliga-Spieltagen der aktuellen Saison."""
     config = utils.read_json("config/%s" % system)
@@ -292,6 +313,9 @@ def run(system, bl_spieltage, log=print):
             continue
         if daten.get("leer"):
             log("   ⚠️  Alle Spieltagspunkte sind 0 - Spieltag noch nicht gespielt? Nicht gespeichert.")
+            continue
+        if not reset_schutz(saison["md"].get(str(md)), daten, log):
+            ok = True
             continue
         saison["md"][str(md)] = daten
         schreibe_json(saison_pfad, saison)
