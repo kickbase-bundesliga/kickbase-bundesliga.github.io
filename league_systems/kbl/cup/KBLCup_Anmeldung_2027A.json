@@ -1,7 +1,8 @@
 {
   "saison": "2027A",
   "ab": "2026-09-04T18:30:00Z",
-  "schluss": "2027-01-12T17:30:00Z",
+  "schluss": "2027-01-15T19:30:00Z",
+  "schluss_spieltag": 3,
   "auslosung": "2027-01-17T19:00:00Z",
   "formular": "https://docs.google.com/forms/d/e/1FAIpQLSdF1famBYsLVh4Nc47lTD3xdyeargOER8suXr2i8fSVUa6fHQ/viewform",
   "csv": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ_xlQdRRh_nwQt-VRMssLFqwYuezFSUFtgZ7NCRDG7c4EkahX7_ZJ7M6Xz97JHj4D-0EBgIYOzlqo_/pub?gid=236768903&single=true&output=csv",
