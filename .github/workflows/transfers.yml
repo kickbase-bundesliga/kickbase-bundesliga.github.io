@@ -36,6 +36,11 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+          cache: pip
+          cache-dependency-path: .github/requirements-ci.txt
+
+      - name: Pakete installieren
+        run: pip install -r .github/requirements-ci.txt
 
       - name: Transfers abholen (KBL)
         env:
