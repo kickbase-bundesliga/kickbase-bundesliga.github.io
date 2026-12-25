@@ -44,6 +44,15 @@
         }
     ],
     "seasons": [
+        {
+            "name": "2027A",
+            "matchday_number": "13",
+            "first_matchday": "14",
+            "last_matchday": "26",
+            "leagues": [
+                {}
+            ]
+        },
  	  {
             "name": "2026B",
             "matchday_number": "13",
