@@ -524,6 +524,7 @@ def build_system(system):
         # Pokal-Faktoren je Saison (fuer die Leiste "Liga-Faktor" in der Pokal-Ansicht)
         "cup_factors": {s: {str(int(lc["level"])): utils.pokal_faktor(config, saison=s, ebene=int(lc["level"]))
                             for lc in config["leagues"]} for s in sorted(set(cups) | {current})},
+        "transfers": export_transfers(system, config, out_dir),
     }
     with open(os.path.join(out_dir, "index.json"), "w", encoding="utf8") as fp:
         json.dump(index, fp, ensure_ascii=False, separators=(",", ":"))
@@ -717,6 +718,40 @@ MW_LIGEN = [("bundesliga", "Bundesliga"), ("2-bundesliga", "2. Bundesliga"),
             ("la-liga", "La Liga"), ("frauen-bundesliga", "Frauen-Bundesliga")]
 MW_TAGE = [1, 3, 7, 14]
 MW_POS = {"1": "Tor", "2": "Abwehr", "3": "Mittelfeld", "4": "Sturm"}
+
+
+def export_transfers(system, config, out_dir):
+    """Transfers der aktuellen Saison (scripts/transfers_sammeln.py) als data/<system>/transfers.json.
+    Zeile: [Zeit, Liga kurz, Spieler-ID, Spieler, Verein, Preis, von, an] (von/an leer = Kickbase-Markt)."""
+    if not (config.get("transfers") or {}).get("automatik"):
+        return None
+    saison = config["seasons"][0]["name"]
+    pfad = os.path.join("league_systems", system, "transfers", saison + ".json")
+    if not os.path.exists(pfad):
+        return None
+    with open(pfad, encoding="utf8") as fp:
+        d = json.load(fp)
+    # Verein je Spieler aus dem neuesten Marktwert-Stand der Liga
+    verein = {}
+    ordner = os.path.join(MW_ORDNER, config.get("marktwerte") or "bundesliga")
+    tage = sorted(f for f in os.listdir(ordner) if f.endswith(".csv")) if os.path.isdir(ordner) else []
+    if tage:
+        verein = {pid: (z.get("Verein") or "") for pid, z in _mw_zeilen(os.path.join(ordner, tage[-1])).items()}
+    zeilen = sorted(d.get("transfers", {}).values(), key=lambda t: t["dt"], reverse=True)
+    out = [[t["dt"], short_league(t["l"]), t["pi"], t["pn"], verein.get(t["pi"], ""), t.get("trp") or 0,
+            t.get("von") or "", t.get("an") or ""] for t in zeilen]
+    ligen = [{"l": short_league(i["name"]), "reset": i.get("reset")} for i in d.get("ligen", {}).values()]
+    with open(os.path.join(out_dir, "transfers.json"), "w", encoding="utf8") as fp:
+        json.dump({"saison": saison, "stand": d.get("stand"), "ligen": ligen, "t": out}, fp,
+                  ensure_ascii=False, separators=(",", ":"))
+    return {"saison": saison, "stand": d.get("stand"), "anzahl": len(out),
+            "gestartet": sum(1 for l in ligen if l["reset"]), "ligen": len(ligen)}
+
+
+def _mw_zeilen(pfad):
+    import csv
+    with open(pfad, encoding="utf8") as fp:
+        return {z["Spieler-ID"]: z for z in csv.DictReader(fp, delimiter=";")}
 
 
 def _mw_lesen(pfad):

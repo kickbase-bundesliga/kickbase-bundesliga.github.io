@@ -499,6 +499,8 @@ footer{max-width:1080px;margin:0 auto;padding:0 16px 32px;color:var(--muted);fon
   .bigball{width:92px;height:92px}
   .drawbar-row button{margin-left:0}
 }
+.tr-kopf{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-bottom:8px}.tr-kopf h2{margin:0}
+.tr-kb{color:var(--muted);font-style:italic}.nowrap{white-space:nowrap}
 </style>
 
 <header class="top">
@@ -515,6 +517,7 @@ footer{max-width:1080px;margin:0 auto;padding:0 16px 32px;color:var(--muted);fon
     <a href="#ewig" data-view="ewig">Ewige Tabelle</a>
     <a href="#statistik" data-view="statistik">Statistik</a>
     <a href="#manager" data-view="manager">Manager</a>
+    <a href="#transfers" data-view="transfers" hidden>Transfers</a>
     <a href="#marktwerte" data-view="marktwerte">Spieler-Marktwerte</a>
     <a href="#info" data-view="info">Info</a>
   </nav>
@@ -536,7 +539,7 @@ async function getJSON(path){ if(!cache[path]) cache[path] = fetch(path).then(r 
 const state = { systems: [], sys: null, idx: null, view: 'tabellen', season: null, league: null, md: null, stTab: 'ueberblick', stSeason: 'all', stLevel: 'all', stMd: null, stDaySeason: null, stX: 10,
   cupSeason: null, cupRound: null, manager: null, scoreFilter: '', ewigLevel: 1, query: '', hofSeason: null,
   xSeason: null, xMd: null, mgrXSeason: null, mgrMd: null,
-  mwLiga: null, mwTage: 1, mwZeit: '2j', mwPos: '', mwVerein: '', mwQ: '', mwSort: { key: 5, dir: 'descending' } };
+  trZeit: '24', trLiga: '', trSpieler: '', mwLiga: null, mwTage: 1, mwZeit: '2j', mwPos: '', mwVerein: '', mwQ: '', mwSort: { key: 5, dir: 'descending' } };
 const app = document.getElementById('app');
 
 function roundName(n){ return ({2:'Finale',4:'Halbfinale',8:'Viertelfinale',16:'Achtelfinale'})[n] || `Runde der letzten ${n}`; }
@@ -2026,12 +2029,78 @@ function zaehlen(){
   try { gc.count({ path, title: `${state.sys.toUpperCase()} · ${state.view}` }); } catch (e) {}
 }
 
+// ------------------------------------------------------------ Transfers
+// Daten: data/<sys>/transfers.json {stand, saison, ligen:[{l, reset}], t:[[Zeit, Liga, Spieler-ID, Spieler, Verein, Preis, von, an]]}
+// von/an leer = Kickbase-Markt. Abruf einmal pro Nacht, je Liga ab ihrem Reset für die neue Saison.
+const TR_ZEIT = [['12', 'Letzte 12 h'], ['24', 'Letzte 24 h'], ['168', '7 Tage'], ['alle', 'Ganze Saison']];
+function trZeitDE(iso){ const d = new Date(iso); return d.toLocaleDateString('de-DE', { weekday: 'short', day: '2-digit', month: '2-digit' }) + ' ' + d.toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' }); }
+async function viewTransfers(){
+  const meta = state.idx.transfers;
+  let d = null;
+  try { d = await getJSON(`data/${state.sys}/transfers.json`); } catch (e) {}
+  const kopf = `<section class="headline"><div><div class="eyebrow">Saison ${esc((meta && meta.saison) || state.idx.current)}${d && d.stand ? ' · Stand ' + esc(trZeitDE(d.stand)) : ''}</div><h1>Transfers</h1>
+    <p class="lede">Alle Käufe und Verkäufe je Liga – von Manager zu Manager oder mit dem Kickbase-Markt. Abgeholt einmal pro Nacht (ca. 4 Uhr), je Liga ab ihrem Reset für die neue Saison.</p></div>`;
+  if (!d || !d.ligen.some(l => l.reset)) {
+    app.innerHTML = kopf + `</section><div class="empty">Noch keine Transfers. Sobald eine Liga für die neue Saison zurückgesetzt ist, holt der nächste Nachtlauf ihre Transfers.</div>`;
+    return;
+  }
+  // Manager-Namen -> Profil (wenn der Name eindeutig zu einem Manager passt)
+  const nachName = {};
+  Object.entries(state.idx.managers || {}).forEach(([id, m]) => { const k = (m.n || '').toLowerCase(); nachName[k] = nachName[k] === undefined ? id : null; });
+  const wer = n => !n ? '<span class="tr-kb">Kickbase</span>' : (nachName[n.toLowerCase()] ? nameBtnInline(nachName[n.toLowerCase()]) : esc(n));
+  const reihenfolge = [];
+  (state.idx.structure || []).forEach(s => s.leagues.forEach(l => reihenfolge.push(l)));
+  const ord = l => { const i = reihenfolge.indexOf(l); return i < 0 ? 999 : i; };
+  const ligen = d.ligen.slice().sort((a, b) => ord(a.l) - ord(b.l));
+  const spieler = [...new Map(d.t.map(r => [r[2], r[3]])).entries()].sort((a, b) => a[1].localeCompare(b[1], 'de'));
+  const stand = new Date(d.stand).getTime();
+  const grenze = state.trZeit === 'alle' ? 0 : stand - Number(state.trZeit) * 3600e3;
+  const art = r => !r[6] ? 'kauf' : !r[7] ? 'verkauf' : 'tausch';
+  const zeile = (r, mitLiga) => `<tr><td class="lg nowrap">${esc(trZeitDE(r[0]))}</td>${mitLiga ? `<td>${esc(r[1])}</td>` : ''}<td><b>${esc(r[3])}</b></td><td class="lg">${esc(r[4])}</td>
+    <td>${wer(r[6])}</td><td class="lg c">→</td><td>${wer(r[7])}</td><td class="pts nowrap">${euro(r[5])}</td></tr>`;
+  const thead = mitLiga => `<thead><tr><th>Zeit</th>${mitLiga ? '<th>Liga</th>' : ''}<th>Spieler</th><th>Verein</th><th>Von</th><th></th><th>An</th><th class="r">Preis</th></tr></thead>`;
+  let inhalt = '';
+  if (state.trSpieler) {
+    const alle = d.t.filter(r => r[2] === state.trSpieler);
+    const name = (spieler.find(([k]) => k === state.trSpieler) || [])[1] || '';
+    const letzte = ligen.map(l => alle.find(r => r[1] === l.l)).filter(Boolean);
+    inhalt = `<section class="panel"><h2>${esc(name)} – letzter Transfer je Liga</h2>
+      ${letzte.length ? `<div class="scroll"><table>${thead(true)}<tbody>${letzte.map(r => zeile(r, true)).join('')}</tbody></table></div>` : '<div class="empty">Kein Transfer gespeichert.</div>'}</section>
+      ${alle.length > letzte.length ? `<section class="panel"><h2>Alle Transfers von ${esc(name)}</h2><div class="scroll"><table>${thead(true)}<tbody>${alle.map(r => zeile(r, true)).join('')}</tbody></table></div></section>` : ''}`;
+  } else {
+    const sicht = d.t.filter(r => new Date(r[0]).getTime() > grenze && (!state.trLiga || r[1] === state.trLiga));
+    const zeigen = ligen.filter(l => !state.trLiga || l.l === state.trLiga);
+    inhalt = zeigen.map(l => {
+      const rs = sicht.filter(r => r[1] === l.l);
+      const k = rs.filter(r => art(r) === 'kauf').length, v = rs.filter(r => art(r) === 'verkauf').length, t = rs.length - k - v;
+      return `<section class="panel"><div class="tr-kopf"><h2>${esc(l.l)}</h2><span class="lg">${!l.reset ? 'noch nicht zurückgesetzt – startet nach dem Reset' : rs.length ? `${rs.length} Transfer${rs.length === 1 ? '' : 's'} · ${k}× vom Markt gekauft · ${v}× an den Markt · ${t}× zwischen Managern` : 'keine Transfers im Zeitraum'}</span></div>
+        ${rs.length ? `<div class="scroll"><table>${thead(false)}<tbody>${rs.map(r => zeile(r, false)).join('')}</tbody></table></div>` : ''}</section>`;
+    }).join('');
+  }
+  const sichtAlle = d.t.filter(r => new Date(r[0]).getTime() > grenze);
+  const teuer = sichtAlle.length ? sichtAlle.reduce((a, b) => b[5] > a[5] ? b : a) : null;
+  app.innerHTML = kopf + `<div class="facts"><div class="fact"><b>${fmt(sichtAlle.length)}</b><span>Transfers im Zeitraum</span></div>
+      ${teuer ? `<div class="fact"><b>${esc(teuer[3])}</b><span>Teuerster: ${euro(teuer[5])} (${esc(teuer[1])})</span></div>` : ''}</div></section>
+  <section class="controls">
+    <div class="field"><label for="trLiga">Liga</label><select id="trLiga"><option value="">Alle Ligen</option>${ligen.map(l => `<option ${l.l === state.trLiga ? 'selected' : ''}>${esc(l.l)}</option>`).join('')}</select></div>
+    <div class="field"><label for="trSpieler">Spieler</label><input type="search" id="trSpieler" list="trSpielerListe" placeholder="Spieler auswählen" value="${esc(state.trSpieler ? ((spieler.find(([k]) => k === state.trSpieler) || [])[1] || '') : '')}">
+      <datalist id="trSpielerListe">${spieler.map(([, n]) => `<option value="${esc(n)}">`).join('')}</datalist></div>
+  </section>
+  ${state.trSpieler ? '' : `<section class="chip-group" aria-label="Zeitraum">${TR_ZEIT.map(([k, t]) => `<button type="button" class="chip" data-trzeit="${k}" aria-pressed="${k === state.trZeit}">${t}</button>`).join('')}</section>`}
+  ${inhalt}`;
+  app.querySelectorAll('[data-trzeit]').forEach(b => b.addEventListener('click', () => { state.trZeit = b.dataset.trzeit; render(); }));
+  app.querySelector('#trLiga').addEventListener('change', e => { state.trLiga = e.target.value; render(); });
+  const sp = app.querySelector('#trSpieler');
+  sp.addEventListener('change', () => { const v = sp.value.trim().toLowerCase(); const f = spieler.find(([, n]) => n.toLowerCase() === v); state.trSpieler = f ? f[0] : ''; render(); });
+  sp.addEventListener('search', () => { if (!sp.value) { state.trSpieler = ''; render(); } });
+}
+
 async function render(){
   zaehlen();
   document.querySelectorAll('#nav a').forEach(a => a.setAttribute('aria-current', a.dataset.view === state.view ? 'page' : 'false'));
   if (state.view !== 'auslosung' && drawLoop) { clearInterval(drawLoop); drawLoop = null; }
   updateDrawBar();
-  const views = { auslosung: viewDraw, tabellen: viewTables, spieltag: viewMatchday, pokal: viewCup, ruhmeshalle: viewHall, score: viewScore, ewig: viewEwig, statistik: viewStats, manager: viewManager, marktwerte: viewMarktwerte, info: viewInfo };
+  const views = { auslosung: viewDraw, tabellen: viewTables, spieltag: viewMatchday, pokal: viewCup, ruhmeshalle: viewHall, score: viewScore, ewig: viewEwig, statistik: viewStats, manager: viewManager, marktwerte: viewMarktwerte, transfers: viewTransfers, info: viewInfo };
   try { await (views[state.view] || viewTables)(); }
   catch (e) { console.error(e); app.innerHTML = `<div class="empty">Diese Ansicht konnte nicht geladen werden (${esc(e.message)}). Lade die Seite neu.</div>`; }
 }
@@ -2045,6 +2114,9 @@ async function selectSystem(id){
   document.documentElement.dataset.sys = id;
   document.getElementById('brand').innerHTML = `${s.icon ? `<img src="data/${esc(id)}/logo_icon.png" alt="">` : ''}${esc(s.short)} <small>${esc(s.name)}</small>`;
   document.querySelector('#nav a[data-view="score"]').textContent = `${s.short}-Score`;
+  document.querySelector('#nav a[data-view="transfers"]').hidden = !state.idx.transfers;
+  if (state.view === 'transfers' && !state.idx.transfers) state.view = 'tabellen';
+  state.trLiga = ''; state.trSpieler = '';
   document.querySelectorAll('#sysSwitch button').forEach(b => b.setAttribute('aria-pressed', b.dataset.sys === id));
   document.getElementById('foot').textContent = `Datenstand: ${state.idx.generated} · Saison ${state.idx.current}`;
   render();

@@ -1,0 +1,58 @@
+# Transfers: einmal pro Nacht je KBL-Liga den Kickbase-Aktivitaetsfeed holen (rund 25 Abfragen),
+# neue Transfers speichern und die Webseite neu bauen. Je Liga erst ab ihrem Reset fuer die neue Saison.
+# Manuell: Reiter "Actions" -> "Transfers" -> "Run workflow" ("Nur pruefen" speichert nichts).
+name: Transfers
+
+on:
+  schedule:
+    - cron: "7 3 * * *"      # taeglich ca. 4:07 Uhr Winterzeit / 5:07 Uhr Sommerzeit (wenig Betrieb; GitHub startet oft spaeter)
+  workflow_dispatch:
+    inputs:
+      pruefen:
+        description: "Nur pruefen (nichts speichern)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daten-transfers
+  cancel-in-progress: false
+
+jobs:
+  sammeln:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      geaendert: ${{ steps.speichern.outputs.geaendert }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Transfers abholen (KBL)
+        env:
+          KBL_EMAIL: ${{ secrets.KBL_EMAIL }}
+          KBL_PASSWORT: ${{ secrets.KBL_PASSWORT }}
+          PRUEFEN: ${{ inputs.pruefen }}
+          PYTHONUNBUFFERED: "1"
+          PYTHONIOENCODING: utf-8
+        run: |
+          if [ "$PRUEFEN" = "true" ]; then python scripts/transfers_sammeln.py kbl --pruefen; else python scripts/transfers_sammeln.py kbl; fi
+
+      - name: Neue Daten speichern
+        id: speichern
+        if: ${{ inputs.pruefen != true }}
+        run: bash .github/speichern.sh "Transfers $(date -u +%F)"
+
+  webseite:
+    needs: sammeln
+    if: needs.sammeln.outputs.geaendert == 'true'
+    uses: ./.github/workflows/webseite.yml
