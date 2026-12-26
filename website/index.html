@@ -1206,11 +1206,20 @@ function trophyArt(kind, season, name){
 }
 function fitTrophies(root){
   // Lange Namen schmaler setzen, damit sie auf Plakette bzw. Band passen
+  // Text auf einem Bogen (textPath): textLength wirkt dort in Chrome nicht, ueberstehende Buchstaben fallen
+  // vom Pfad und verschwinden (z. B. "lienrobbe" statt "Alienrobben") -> dort die Schriftgroesse verkleinern.
   const run = () => root.querySelectorAll('.tro svg text[data-max]').forEach(t => {
-    const max = +t.dataset.max, tp = t.querySelector('textPath'), el = tp || t;
-    el.removeAttribute('textLength');
+    const max = +t.dataset.max, tp = t.querySelector('textPath');
+    if (tp) {
+      if (!t.dataset.size) t.dataset.size = t.getAttribute('font-size');
+      t.setAttribute('font-size', t.dataset.size);
+      let len = 0; try { len = t.getComputedTextLength(); } catch (e) { return; }
+      if (len > max) t.setAttribute('font-size', (t.dataset.size * max / len).toFixed(1));
+      return;
+    }
+    t.removeAttribute('textLength');
     let len = 0; try { len = t.getComputedTextLength(); } catch (e) { return; }
-    if (len > max) { el.setAttribute('textLength', max); el.setAttribute('lengthAdjust', 'spacingAndGlyphs'); }
+    if (len > max) { t.setAttribute('textLength', max); t.setAttribute('lengthAdjust', 'spacingAndGlyphs'); }
   });
   run();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(run);
