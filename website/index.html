@@ -1276,17 +1276,30 @@ function viewHall(){
 }
 
 /* ---------- KBL-Score ---------- */
+/* Trend in Ewiger Tabelle und Score: Veraenderung gegenueber dem Stand OHNE die juengste Saison mit Punkten.
+   Zwischen den Saisons = Bewegung durch die abgelaufene Saison; ab dem 1. Spieltag der neuen Saison zaehlt diese
+   (Pfeile starten dann neu). Gleichstand = gleicher Rang, damit Punktgleiche nicht hin und her springen. */
+function rangVon(werte){ const sortiert = Object.values(werte).sort((a, b) => b - a); const r = {}; for (const [id, v] of Object.entries(werte)) r[id] = 1 + sortiert.findIndex(x => x === v); return r; }
+function trendZelle(jetzt, vorher){
+  if (vorher == null) return '<span class="up" title="neu in der Tabelle">neu</span>';
+  const d = vorher - jetzt;
+  return d > 0 ? `<span class="up">▲ ${d}</span>` : d < 0 ? `<span class="down">▼ ${-d}</span>` : '<span>–</span>';
+}
 function viewScore(){
   const idx = state.idx; const ks = idx.kbl_score; const seasons = ks.seasons.slice().reverse();
   const q = state.scoreFilter.toLowerCase();
-  const rows = ks.rows.map((r, i) => ({ ...r, rank: i + 1 })).filter(r => !q || mgr(r.id).n.toLowerCase().includes(q));
+  const bezug = seasons.find(s => ks.rows.some(r => r.seasons[s] && (r.seasons[s][0] || r.seasons[s][1])));
+  const jetztW = {}, vorW = {};
+  ks.rows.forEach(r => { jetztW[r.id] = r.total; const b = bezug && r.seasons[bezug] ? (r.seasons[bezug][0] || 0) + (r.seasons[bezug][1] || 0) : 0; if (r.total - b > 0 || !bezug || !r.seasons[bezug]) vorW[r.id] = r.total - b; });
+  const rJ = rangVon(jetztW), rV = rangVon(vorW);
+  const rows = ks.rows.map((r, i) => ({ ...r, rank: i + 1, tr: bezug ? trendZelle(rJ[r.id], rV[r.id]) : '' })).filter(r => !q || mgr(r.id).n.toLowerCase().includes(q));
   app.innerHTML = `
   <section class="headline"><div><div class="eyebrow">Rangliste über alle Saisons</div><h1>${idx.short}-Score</h1>
-    <p class="lede">Punkte für die Platzierung in der Liga plus Bonus für das Pokal-Abschneiden (in Klammern). Die laufende Saison zählt mit dem aktuellen Tabellenplatz. Der Score entscheidet über Freilose im Pokal.</p></div>
+    <p class="lede">Punkte für die Platzierung in der Liga plus Bonus für das Pokal-Abschneiden (in Klammern). Die laufende Saison zählt mit dem aktuellen Tabellenplatz. Der Score entscheidet über Freilose im Pokal.${bezug ? ` Trend: Veränderung durch die Saison ${esc(bezug)}.` : ''}</p></div>
     <div class="field" style="flex:1;justify-content:flex-end"><label for="scoreQ">Suche</label><input type="search" id="scoreQ" placeholder="Manager suchen" value="${esc(state.scoreFilter)}"></div></section>
   <section class="panel scroll"><table>
-    <thead><tr><th class="c">#</th><th>Manager</th><th>Liga</th><th class="r">Gesamt</th>${seasons.map(s => `<th class="r">${s}</th>`).join('')}</tr></thead>
-    <tbody>${rows.slice(0, 400).map(r => `<tr><td class="pl">${r.rank}</td><td><div class="mgr">${nameBtn(r.id)}</div></td><td class="lg">${esc(mgr(r.id).league || '–')}</td>
+    <thead><tr><th class="c">#</th><th class="trend">Trend</th><th>Manager</th><th>Liga</th><th class="r">Gesamt</th>${seasons.map(s => `<th class="r">${s}</th>`).join('')}</tr></thead>
+    <tbody>${rows.slice(0, 400).map(r => `<tr><td class="pl">${r.rank}</td><td class="trend">${r.tr}</td><td><div class="mgr">${nameBtn(r.id)}</div></td><td class="lg">${esc(mgr(r.id).league || '–')}</td>
       <td class="pts">${fmt(r.total)}</td>${seasons.map(s => { const v = r.seasons[s]; return `<td class="md">${v ? `${v[0]}${v[1] ? ` <span class="lg">(${v[1]})</span>` : ''}` : ''}</td>`; }).join('')}</tr>`).join('')}</tbody>
   </table>${rows.length ? '' : '<div class="empty">Kein Manager gefunden.</div>'}</section>`;
   const inp = document.getElementById('scoreQ');
@@ -1300,20 +1313,25 @@ function viewEwig(){
   const levels = [...new Set(Object.values(idx.managers).flatMap(m => m.career.filter(c => !c.q).map(c => c.level)))].sort((a, b) => a - b);
   if (!levels.includes(state.ewigLevel)) state.ewigLevel = levels[0];
   const rows = [];
+  const bezug = (idx.seasons.find(s => !s.quali && (mdOf[s.name] || 0) > 0) || {}).name;
+  const vorW = {};
   for (const [id, m] of Object.entries(idx.managers)) {
     const cs = m.career.filter(c => !c.q && c.level === state.ewigLevel && c.points);
     if (!cs.length) continue;
     const pts = cs.reduce((a, c) => a + c.points, 0), md = cs.reduce((a, c) => a + (mdOf[c.s] || 0), 0);
+    const ohne = cs.filter(c => c.s !== bezug);
+    if (ohne.length) vorW[id] = ohne.reduce((a, c) => a + c.points, 0);
     rows.push({ id, pts, md, n: cs.length, avg: md ? Math.round(pts / md) : 0 });
   }
   rows.sort((a, b) => b.pts - a.pts);
+  const rJ = rangVon(Object.fromEntries(rows.map(r => [r.id, r.pts]))), rV = rangVon(vorW);
   app.innerHTML = `
   <section><div class="eyebrow">Alle Saisons zusammengezählt</div><h1>Ewige Tabelle</h1>
-    <p class="lede">Gesamtpunkte aller Saisons, die ein Manager in dieser Ligaebene gespielt hat. Bei Liga 4 und tiefer sind alle Staffeln zusammengefasst.</p></section>
+    <p class="lede">Gesamtpunkte aller Saisons, die ein Manager in dieser Ligaebene gespielt hat. Bei Liga 4 und tiefer sind alle Staffeln zusammengefasst.${bezug ? ` Trend: Veränderung durch die Saison ${esc(bezug)}.` : ''}</p></section>
   <section class="chips">${levels.map(l => `<button type="button" class="chip" data-level="${l}" aria-pressed="${l === state.ewigLevel}">${idx.short} ${l}</button>`).join('')}</section>
   <section class="panel scroll"><table>
-    <thead><tr><th class="c">#</th><th>Manager</th><th>Aktuelle Liga</th><th class="r">Saisons</th><th class="r">Spieltage</th><th class="r">Ø je Spieltag</th><th class="r">Punkte</th></tr></thead>
-    <tbody>${rows.map((r, i) => `<tr><td class="pl">${i + 1}</td><td><div class="mgr">${nameBtn(r.id)}${badges(r.id)}</div></td><td class="lg">${esc(mgr(r.id).league || '–')}</td>
+    <thead><tr><th class="c">#</th><th class="trend">Trend</th><th>Manager</th><th>Aktuelle Liga</th><th class="r">Saisons</th><th class="r">Spieltage</th><th class="r">Ø je Spieltag</th><th class="r">Punkte</th></tr></thead>
+    <tbody>${rows.map((r, i) => `<tr><td class="pl">${i + 1}</td><td class="trend">${bezug ? trendZelle(rJ[r.id], rV[r.id]) : ''}</td><td><div class="mgr">${nameBtn(r.id)}${badges(r.id)}</div></td><td class="lg">${esc(mgr(r.id).league || '–')}</td>
       <td class="md">${r.n}</td><td class="md">${r.md}</td><td class="md">${fmt(r.avg)}</td><td class="pts">${fmt(r.pts)}</td></tr>`).join('')}</tbody>
   </table></section>`;
   app.querySelectorAll('[data-level]').forEach(b => b.addEventListener('click', () => { state.ewigLevel = +b.dataset.level; render(); }));
