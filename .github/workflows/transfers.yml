@@ -5,7 +5,7 @@ name: Transfers
 
 on:
   schedule:
-    - cron: "7 3 * * *"      # taeglich ca. 4:07 Uhr Winterzeit / 5:07 Uhr Sommerzeit (wenig Betrieb; GitHub startet oft spaeter)
+    - cron: "7 1 * * *"      # taeglich ca. 2:07 Uhr Winterzeit / 3:07 Uhr Sommerzeit (GitHub startet oft spaeter)
   workflow_dispatch:
     inputs:
       pruefen:
