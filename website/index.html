@@ -663,7 +663,7 @@ async function viewTables(){
   </section>
   <section class="panel">
     <div class="scroll"><table>
-      <thead><tr><th class="c">Pl.</th><th class="trend">Trend</th><th>Manager</th>${x > 0 && !final ? '<th class="r">ST</th>' : ''}${anyCorr ? '<th class="r" title="Admin-Korrektur">Korr.</th>' : ''}<th class="r">Punkte</th></tr></thead>
+      <thead><tr><th class="c">Pl.</th><th class="trend">Trend</th><th>Manager</th>${x > 0 && !onlyFinal ? '<th class="r">ST</th>' : ''}${anyCorr ? '<th class="r" title="Admin-Korrektur">Korr.</th>' : ''}<th class="r">Punkte</th></tr></thead>
       <tbody>${rows.map(r => {
         const z = zc[r.place - 1];
         const tr = r.trend == null ? '' : r.trend > 0 ? `<span class="up">▲ ${r.trend}</span>` : r.trend < 0 ? `<span class="down">▼ ${-r.trend}</span>` : '<span>–</span>';
@@ -671,7 +671,7 @@ async function viewTables(){
           <td class="pl" style="--zone:var(--z${z ?? 3})">${r.place || '–'}</td>
           <td class="trend">${tr}</td>
           <td><div class="mgr">${nameBtn(r.id)}${movement(r.id, meta.name)}${badges(r.id, meta.name)}</div></td>
-          ${x > 0 && !final ? `<td class="md">${fmt(r.md)}</td>` : ''}
+          ${x > 0 && !onlyFinal ? `<td class="md">${fmt(r.md)}</td>` : ''}
           ${anyCorr ? `<td class="corr ${r.corr < 0 ? 'neg' : ''}">${r.corr ? (r.corr > 0 ? '+' : '') + fmt(r.corr) : ''}</td>` : ''}
           <td class="pts">${fmt(r.total)}</td></tr>`; }).join('')}</tbody>
     </table></div>
