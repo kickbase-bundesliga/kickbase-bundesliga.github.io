@@ -296,6 +296,7 @@ def build_system(system):
             "matchdays": int(scfg["matchday_number"]),
             "last_md": last_md,
             **({"unscored": ohne} if ohne else {}),
+            **({"verteilt_ab": int(scfg["statistik_bis_spieltag"]) + 1} if scfg.get("statistik_bis_spieltag") else {}),
             "leagues": league_list,
             **({"provisional": provisional} if provisional else {}),
         }

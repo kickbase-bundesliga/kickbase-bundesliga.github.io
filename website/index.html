@@ -639,7 +639,7 @@ async function viewTables(){
 
   const mdOpts = [];
   const prov = season.provisional && season.provisional.md === x ? season.provisional : null;
-  for (let i = season.last_md; i >= 0; i--) mdOpts.push(`<option value="${i}" ${i === x ? 'selected' : ''}>${i === 0 ? 'Vor Saisonstart' : `Spieltag ${i}`}${season.provisional && season.provisional.md === i ? ' (vorläufig)' : ''}${(season.unscored || []).includes(i) ? ' (ohne Wertung)' : ''}</option>`);
+  for (let i = season.last_md; i >= 0; i--) mdOpts.push(`<option value="${i}" ${i === x ? 'selected' : ''}>${i === 0 ? 'Vor Saisonstart' : `Spieltag ${i}`}${season.provisional && season.provisional.md === i ? ' (vorläufig)' : ''}${(season.unscored || []).includes(i) ? ' (ohne Wertung)' : ''}${season.verteilt_ab && i >= season.verteilt_ab ? ' (Durchschnittswerte)' : ''}</option>`);
   const realMd = x > 0 ? season.first_matchday + x - 1 : null;
   const leader = rows[0];
 
@@ -680,6 +680,7 @@ async function viewTables(){
     ${(() => { const mx = Math.max(0, ...league.rows.map(r => r.place || 0)); return mx > rows.length ? `<div class="note">Für diese Saison sind nur ${rows.length} von mindestens ${mx} Managern in der Datenbank erfasst. Fehlende Plätze sind nicht aufgeführt.</div>` : ''; })()}
     ${meta.gaps ? `<div class="note">Für ${meta.gaps.map(l => `Liga ${l}`).join(' und ')} liegen aus der Saison ${esc(meta.name)} keine Tabellen mehr vor.</div>` : ''}
     ${meta.quali ? `<div class="note">Qualifikationssaison vor dem Start der ${idx.short}. Sie wird zur Erinnerung gezeigt und zählt nicht für Titel, ${idx.short}-Score und Ewige Tabelle.</div>` : ''}
+    ${!onlyFinal && season.verteilt_ab && x >= season.verteilt_ab ? `<div class="note">Ab Spieltag ${season.verteilt_ab} lagen für diese Saison keine Einzeldaten vor, sondern nur die finalen Punkte. Die Spieltagspunkte ab hier sind Durchschnittswerte: die restlichen Punkte gleichmäßig auf die verbleibenden Spieltage verteilt. In der Statistik zählen diese Spieltage nicht mit.</div>` : ''}
     ${onlyFinal ? `<div class="note">Für diese Liga liegt nur die Abschlusstabelle vor, keine Spieltagsdaten.</div>`
       : final ? `<div class="note">Abschlusstabelle mit den offiziellen Platzierungen und Gesamtpunkten aus Kickbase. Mit der Spieltag-Auswahl kannst du frühere Stände ansehen.</div>` : ''}
   </section>`;
