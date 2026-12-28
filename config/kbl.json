@@ -347,6 +347,8 @@
         },
         {
             "name": "2021B",
+            "statistik_bis_spieltag": 6,
+            "_statistik": "Ab Spieltag 7 nur gleichmaessig verteilte Restpunkte (keine echten Einzelwerte) - Statistik nur ST 1-6",
             "matchday_number": "17",
             "first_matchday": "1",
             "last_matchday": "17",

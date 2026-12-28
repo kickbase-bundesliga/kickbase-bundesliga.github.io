@@ -1436,6 +1436,34 @@ function stFilters(stats, withLevel){
   </section>`;
 }
 
+/* Saison-Rekorde (Ueberblick): Bestenlisten je Saison und Manager, gefiltert nach Saison und Ebene.
+   Zeile: [Saison, Manager, Ebene, Liga, Siege, Letzte, 1000+, bester ST, an ST, Schnitt, Saisonpunkte, ueber Schnitt %, Siegserie, Spieltage] */
+function stSaisonRekorde(stats, sel){
+  const alle = (stats.season_mgr || []).filter(r => (!sel || r[0] === sel.s) && (state.stLevel === 'all' || String(r[2]) === String(state.stLevel)));
+  if (!alle.length) return '';
+  const mitS = !sel;   // bei "Alle Saisons" die Saison mit anzeigen
+  const maxMd = {}; alle.forEach(r => maxMd[r[0]] = Math.max(maxMd[r[0]] || 0, r[13]));
+  const genug = r => r[13] >= Math.max(5, Math.ceil(0.7 * maxMd[r[0]]));   // fuer Schnitt/Quote: mind. 70 % der Spieltage
+  const liste = (titel, idx, fmtW, filt, extra, note, min = 1) => {
+    const rs = alle.filter(r => (!filt || filt(r)) && (r[idx] || 0) >= min).sort((a, b) => b[idx] - a[idx] || b[10] - a[10]).slice(0, 10);
+    const rows = rs.map((r, i) => rankRow(i, `<td><div class="mgr">${nameBtn(r[1])}</div></td><td class="lg">${esc(r[3])}${mitS ? ' · ' + esc(r[0]) : ''}</td><td class="stnum">${fmtW(r[idx], r)}</td>${extra ? `<td class="lg">${extra(r)}</td>` : ''}`));
+    return stBox(titel, stTable([['#', 'c'], ['Manager'], ['Liga'], ['', 'r'], ...(extra ? [['']] : [])], rows, 'Keine Einträge.'), note);
+  };
+  const titel = sel ? `Saison-Rekorde ${esc(sel.s)}` : 'Saison-Rekorde (beste Einzelsaisons)';
+  return `<section class="panel stbox"><h2>${titel}${state.stLevel === 'all' ? ' · alle Ligen' : ' · ' + esc(lvName(state.stLevel))}</h2>
+    <p class="note" style="margin-top:0">Bestenlisten für die Saison-Zusammenfassung – über Saison und Ebene oben filterbar.</p></section>
+  <div class="stgrid">
+    ${liste('Meiste Spieltagssiege', 4, v => fmt(v), null, r => `${r[13]} Spieltage`, 'Spieltagssieg = höchste Punktzahl der eigenen Liga an dem Spieltag (bei Gleichstand zählen alle).')}
+    ${liste('Meiste 1.000+-Spieltage', 6, v => fmt(v), null, r => `${r[13]} Spieltage`)}
+    ${liste('Höchster Spieltag', 7, v => fmt(v), null, r => `Spieltag ${r[8]}`)}
+    ${liste('Meiste Saisonpunkte', 10, v => fmt(v), null, null, 'Saisonpunkte aus der Tabelle (inkl. Korrekturen).')}
+    ${liste('Bester Punkteschnitt', 9, v => fmt(v), genug, r => `${r[13]} Spieltage`, 'Ø je Spieltag, nur wer mindestens 70 % der Spieltage gespielt hat.')}
+    ${liste('Längste Siegserie', 12, v => fmt(v), null, null, 'Spieltagssiege in Folge innerhalb der Saison.', 2)}
+    ${liste('Am häufigsten über dem Ligaschnitt', 11, v => v + ' %', genug, r => `${r[13]} Spieltage`, 'Anteil der Spieltage über dem Schnitt der eigenen Liga (mind. 70 % der Spieltage gespielt).')}
+    ${liste('Rote Laterne (meiste Spieltags-Letzte)', 5, v => fmt(v), null, r => `${r[13]} Spieltage`)}
+  </div>`;
+}
+
 function stOverview(stats){
   const sel = state.stSeason === 'all' ? null : stats.seasons.find(s => s.s === state.stSeason);
   const base = sel ? sel : stats.total, lv = base.levels || {};
@@ -1457,6 +1485,7 @@ function stOverview(stats){
       `Spieltagspunkte lagen für ${fmt(sel.mgr_md)} von ${fmt(sel.mgr)} Managern vor${sel.md < sel.md_soll ? ` (${sel.md} von ${sel.md_soll} Spieltagen gespielt)` : ''}.`);
   }
   return `${kp}
+  ${stSaisonRekorde(stats, sel)}
   <div class="stgrid">
     ${stBox(sel ? `Ebenen ${esc(sel.s)}` : 'Ebenen über alle Saisons', stTable(lvHead, lvRows), sel ? 'Ø/Median Saison = Saisonpunkte der Manager mit Spieltagsdaten. Ø/Median ST = je Spieltag.' : 'Alle Spieltagswerte ohne Quali-Saison.')}
     ${stBox('Ø je Spieltag im Zeitverlauf', trendChart(stats), 'Schnitt der Spieltagspunkte je Ligaebene und Saison. Die laufende Saison zählt bis zum letzten gespielten Spieltag.')}

@@ -59,6 +59,9 @@ def build(system, seasons_cfg, quali, managers, league_level, short_league, out_
             if not isinstance(d, dict) or not d.get("League") or d["League"] not in league_level:
                 continue
             md = [p if (p or 0) > 0 else 0 for p in (d.get("MdPoints") or [])[1:]]
+            bis = cfg_of[s].get("statistik_bis_spieltag")
+            if bis:   # danach keine echten Einzelwerte (z. B. 2021B ab ST 7 nur gleichmaessig verteilte Restpunkte)
+                md = md[:int(bis)]
             rs.append((mid, d["League"], league_level[d["League"]], md, d.get("Points"), d.get("Place")))
         rows[s] = rs
         last_md[s] = max([i + 1 for r in rs for i, p in enumerate(r[3]) if p] or [0])
@@ -145,6 +148,7 @@ def build(system, seasons_cfg, quali, managers, league_level, short_league, out_
     glueck = []
     ueber_schnitt = {}        # (mid, s) -> [bool je Spieltag oder None]
     sieg_reihe = {}           # (mid, s) -> [bool je Spieltag oder None]
+    letzte_s = {}             # (mid, s) -> Anzahl Spieltags-Letzte
     for s in names:
         if s in quali or not last_md[s]:
             continue
@@ -171,6 +175,7 @@ def build(system, seasons_cfg, quali, managers, league_level, short_league, out_
                         _push(glueck, [p, mid, s, k + 1, short_league(liga), round(schnitt)], key=lambda x: -x[0], n=15)
                     if p == tief:
                         letzte[mid] = letzte.get(mid, 0) + 1
+                        letzte_s[(mid, s)] = letzte_s.get((mid, s), 0) + 1
 
     # Pech: hoechste Punktzahl ohne Spieltagssieg - je Liga-Spieltag nur der Zweite zaehlt
     pech = []
@@ -214,6 +219,24 @@ def build(system, seasons_cfg, quali, managers, league_level, short_league, out_
             n = serie(p >= 1000 for p in r[3][:last_md[s]])
             if n >= 2:
                 _push(serie_1000, [n, r[0], s, short_league(r[1])], key=lambda x: x[0], n=15)
+
+    # Saison-Rekorde: je Saison und Manager eine Zeile (fuer Rekorde am Saisonende, filterbar nach Saison/Ebene)
+    # [Saison, Manager, Ebene, Liga, Siege, Letzte, 1000+, bester ST, an ST, Schnitt, Saisonpunkte, ueber Schnitt %, laengste Siegserie, Spieltage]
+    saison_mgr = []
+    for s in names:
+        if s in quali or not last_md[s]:
+            continue
+        for r in rows[s]:
+            ws = [p for p in r[3][:last_md[s]] if p]
+            if not ws:
+                continue
+            best = max(ws)
+            fl_s = sieg_reihe.get((r[0], s)) or []
+            fl_u = [f for f in (ueber_schnitt.get((r[0], s)) or []) if f is not None]
+            saison_mgr.append([s, r[0], r[2], short_league(r[1]), sum(1 for f in fl_s if f), letzte_s.get((r[0], s), 0),
+                               sum(1 for p in ws if p >= 1000), best, r[3].index(best) + 1, round(sum(ws) / len(ws)),
+                               r[4] or 0, round(100.0 * sum(fl_u) / len(fl_u)) if fl_u else None,
+                               serie(fl_s) if fl_s else 0, len(ws)])
 
     plaetze = []
     for mid, n in md_n.items():
@@ -347,6 +370,7 @@ def build(system, seasons_cfg, quali, managers, league_level, short_league, out_
                      "streak_1000": serie_1000},
         "moves": {"by_level": wechsel, "level_mean": ebene_schnitt, "down_high": ab_mit_schnitt,
                   "up_low": auf_mit_schnitt},
+        "season_mgr": saison_mgr,
         "min_md": MIN_MD_KONSTANZ,
     }
     with open(os.path.join(out_dir, "stats.json"), "w", encoding="utf8") as fp:
