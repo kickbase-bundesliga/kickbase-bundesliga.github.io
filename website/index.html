@@ -279,7 +279,7 @@ td.lg.l{font-size:13px}
 .reg .lbl{font:700 12px/1 var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
 a.cta{display:inline-block;background:var(--accent);color:var(--on-accent,#fff);text-decoration:none;border-radius:999px;padding:9px 18px;font:800 16px/1.2 var(--display);letter-spacing:.03em}
 a.cta:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
-.st-ok{color:var(--good)}.st-no{color:var(--bad)}.st-q{color:var(--muted)}
+.st-ok{color:var(--good)}.st-no{color:var(--bad)}.st-q{color:var(--muted)}.st-neu{color:var(--muted);font-style:italic}
 .plan{display:flex;flex-wrap:wrap;gap:8px}
 .plan .pr{border:1px solid var(--line);background:var(--surface);border-radius:var(--radius);padding:8px 10px;min-width:150px}
 .plan .pr b{display:block;font:800 15px/1.2 var(--display)}
@@ -787,7 +787,7 @@ function regCheck(reg, list){
       const nm = String(name || '').trim().toLowerCase();
       const bekannt = nm && Object.values(reg.members).some(x => (x[0] || '').toLowerCase() === nm);
       if (bekannt) out.push({ id, n: name, l: '', st: 'no', why: 'ID passt nicht zum Namen – Tippfehler?' });
-      else if (!reg.leagues_known) out.push({ id, n: name, l: '', st: 'q', why: 'neu in der KBL? Wird nach dem 1. Spieltag geprüft' });
+      else if (!reg.leagues_known) out.push({ id, n: name, l: '', st: 'neu', why: 'neu in der KBL? Wird nach dem 1. Spieltag geprüft (zählt bis dahin nicht mit)' });
       else out.push({ id, n: name, l: '', st: 'no', why: 'ID nicht gefunden' });
     }
     else if (!reg.leagues_known || m[2] == null) out.push({ id, n: m[0] || name, l: m[1], st: 'q', why: reg.leagues_known ? 'in dieser Saison noch keiner Liga' : 'Liga wird nach dem 1. Spieltag geprüft' });
@@ -843,7 +843,7 @@ async function regHTML(idx){
   const now = Date.now(), until = Date.parse(reg.until), open = now < until;
   const { src, list } = await regEntries(reg);
   const rows = regCheck(reg, list);
-  const ok = rows.filter(r => r.st !== 'no').length;
+  const ok = rows.filter(r => r.st === 'ok' || r.st === 'q').length;
   const size = ok > 1 ? 2 ** Math.ceil(Math.log2(ok)) : null;
   const plan = size && reg.plans[String(size)];
   const q = (state.regQ || '').toLowerCase();
