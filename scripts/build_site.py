@@ -138,13 +138,18 @@ def pokal_anmeldung(system, config, saison, cups, managers, league_cfg):
     from scripts.pokal_auto import liga_kurz
     faktor = {n: utils.pokal_faktor(config, n, saison) for n in league_cfg}
     mitglieder, liga_bekannt = {}, False
+    # Vorsaison: Wer dort in einer Liga war (z. B. Aufsteiger aus Liga 6, die beim Anlegen der neuen Saison
+    # noch keinen Eintrag bekommen haben), ist bis zum 1. Spieltag "Liga wird geprueft" statt "ID nicht gefunden".
+    namen = [x["name"] for x in config["seasons"]]
+    vorsaison = namen[namen.index(saison) + 1] if saison in namen and namen.index(saison) + 1 < len(namen) else None
     for mid, m in managers.items():
         d = m.get(saison) if isinstance(m.get(saison), dict) else {}
         liga = d.get("League")
         if liga:
             liga_bekannt = True
             mitglieder[mid] = [m.get("Username") or "", liga_kurz(system, liga), 1 if faktor.get(liga) else 0]
-        elif (m.get("Info") or {}).get("League"):
+        elif (m.get("Info") or {}).get("League") or (vorsaison and isinstance(m.get(vorsaison), dict)
+                                                     and m[vorsaison].get("League")):
             mitglieder[mid] = [m.get("Username") or "", "", None]
     angemeldet = None
     if an.get("csv"):
