@@ -787,7 +787,7 @@ function regCheck(reg, list){
       const nm = String(name || '').trim().toLowerCase();
       const bekannt = nm && Object.values(reg.members).some(x => (x[0] || '').toLowerCase() === nm);
       if (bekannt) out.push({ id, n: name, l: '', st: 'no', why: 'ID passt nicht zum Namen – Tippfehler?' });
-      else if (!reg.leagues_known) out.push({ id, n: name, l: '', st: 'neu', why: 'neu in der KBL? Wird nach dem 1. Spieltag geprüft (zählt bis dahin nicht mit)' });
+      else if (!reg.leagues_known) out.push({ id, n: name, l: '', st: 'neu', why: `neu in der ${(state.systems.find(x => x.id === state.sys) || {}).short || 'KBL'}? Wird nach dem 1. Spieltag geprüft (zählt bis dahin nicht mit)` });
       else out.push({ id, n: name, l: '', st: 'no', why: 'ID nicht gefunden' });
     }
     else if (!reg.leagues_known || m[2] == null) out.push({ id, n: m[0] || name, l: m[1], st: 'q', why: reg.leagues_known ? 'in dieser Saison noch keiner Liga' : 'Liga wird nach dem 1. Spieltag geprüft' });
