@@ -783,7 +783,13 @@ function regCheck(reg, list){
     if (!id) { out.push({ id: raw, n: name, l: '', st: 'no', why: 'keine gültige ID' }); return; }
     if (seen.has(id)) return; seen.add(id);
     const m = reg.members[id];
-    if (!m) out.push({ id, n: name, l: '', st: 'no', why: 'ID nicht gefunden' });
+    if (!m) {
+      const nm = String(name || '').trim().toLowerCase();
+      const bekannt = nm && Object.values(reg.members).some(x => (x[0] || '').toLowerCase() === nm);
+      if (bekannt) out.push({ id, n: name, l: '', st: 'no', why: 'ID passt nicht zum Namen – Tippfehler?' });
+      else if (!reg.leagues_known) out.push({ id, n: name, l: '', st: 'q', why: 'neu in der KBL? Wird nach dem 1. Spieltag geprüft' });
+      else out.push({ id, n: name, l: '', st: 'no', why: 'ID nicht gefunden' });
+    }
     else if (!reg.leagues_known || m[2] == null) out.push({ id, n: m[0] || name, l: m[1], st: 'q', why: reg.leagues_known ? 'in dieser Saison noch keiner Liga' : 'Liga wird nach dem 1. Spieltag geprüft' });
     else if (m[2]) out.push({ id, n: m[0], l: m[1], st: 'ok', why: '' });
     else out.push({ id, n: m[0], l: m[1], st: 'no', why: `${m[1]} spielt nicht im Pokal` });
