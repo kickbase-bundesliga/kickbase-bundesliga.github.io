@@ -2075,7 +2075,12 @@ async function viewMarktwerte(){
 
 /* ---------- Gerüst ---------- */
 function on(sel, ev, fn){ const el = app.querySelector(sel); if (el) el.addEventListener(ev, fn); }
-function go(view){ state.view = view; if (location.hash !== '#' + view) history.replaceState(null, '', '#' + view); render(); window.scrollTo(0, 0); }
+/* Links je Ligasystem: #k2bl/pokal, #kwbl/tabellen ... (alte Links wie #pokal gelten fuer das zuletzt gewaehlte System) */
+function hashLesen(){ const h = decodeURIComponent(location.hash.slice(1)); const m = h.match(/^([a-z0-9]+)\/(.*)$/i);
+  const sys = m && state.systems && state.systems.find(x => x.id === m[1].toLowerCase()) ? m[1].toLowerCase() : null;
+  return { sys, view: sys ? m[2] : h }; }
+function hashSetzen(){ const h = '#' + state.sys + '/' + state.view; if (location.hash !== h) history.replaceState(null, '', h); }
+function go(view){ state.view = view; hashSetzen(); render(); window.scrollTo(0, 0); }
 
 // Besucherzählung je Ligasystem und Reiter, z. B. /kbl/pokal (Managerprofile zusammengefasst als /kbl/manager)
 let lastCount = '', countTries = 0;
@@ -2182,6 +2187,8 @@ async function selectSystem(id){
   state.trLiga = ''; state.trSpieler = '';
   document.querySelectorAll('#sysSwitch button').forEach(b => b.setAttribute('aria-pressed', b.dataset.sys === id));
   document.getElementById('foot').textContent = `Datenstand: ${state.idx.generated} · Saison ${state.idx.current}`;
+  document.querySelectorAll('#nav a[data-view]').forEach(a => a.setAttribute('href', `#${id}/${a.dataset.view}`));
+  hashSetzen();
   render();
 }
 
@@ -2192,7 +2199,7 @@ document.addEventListener('click', e => {
 document.getElementById('drawBar').addEventListener('click', async e => {
   const b = e.target.closest('[data-draw]'); if (!b) return;
   state.drawShift = 0;
-  if (b.dataset.draw !== state.sys) { state.view = 'auslosung'; history.replaceState(null, '', '#auslosung'); await selectSystem(b.dataset.draw); window.scrollTo(0, 0); }
+  if (b.dataset.draw !== state.sys) { state.view = 'auslosung'; await selectSystem(b.dataset.draw); window.scrollTo(0, 0); }
   else go('auslosung');
 });
 setInterval(updateDrawBar, 1000);
@@ -2213,16 +2220,20 @@ document.getElementById('nav').addEventListener('click', e => {
   if (a.dataset.view === 'manager') state.manager = null;
   go(a.dataset.view);
 });
-window.addEventListener('hashchange', () => { const v = location.hash.slice(1); if (v && v !== state.view) { state.view = v; render(); } });
+window.addEventListener('hashchange', () => {
+  const { sys, view } = hashLesen();
+  if (sys && sys !== state.sys) { if (view) state.view = view; selectSystem(sys); return; }
+  if (view && view !== state.view) { state.view = view; render(); }
+});
 
 (async () => {
   try {
     state.systems = await (await fetch(`data/systems.json?t=${Date.now()}`, { cache: 'no-store' })).json();
     document.getElementById('sysSwitch').innerHTML = state.systems.map(s => `<button type="button" data-sys="${s.id}">${esc(s.short)}</button>`).join('');
     document.getElementById('sysSwitch').addEventListener('click', e => { const b = e.target.closest('[data-sys]'); if (b && b.dataset.sys !== state.sys) selectSystem(b.dataset.sys); });
-    const v = location.hash.slice(1); if (v) state.view = v;
+    const { sys, view } = hashLesen(); if (view) state.view = view;
     const saved = store.get('kbl.sys');
-    await selectSystem(state.systems.find(s => s.id === saved) ? saved : state.systems[0].id);
+    await selectSystem(sys || (state.systems.find(s => s.id === saved) ? saved : state.systems[0].id));
   } catch (e) { console.error(e); app.innerHTML = '<div class="empty">Die Daten konnten nicht geladen werden. Wenn du die Datei direkt geöffnet hast: starte im Projektordner <code>python -m http.server -d docs</code> und öffne http://localhost:8000.</div>'; }
 })();
 })();
